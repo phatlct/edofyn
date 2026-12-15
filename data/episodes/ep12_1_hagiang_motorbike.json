@@ -1,0 +1,398 @@
+{
+  "id": "ep12_1_hagiang_motorbike",
+  "city": "Hà Giang",
+  "title": "Bài 12.1 · Thuê Xe Máy Phượt Đèo",
+  "level": 4,
+  "ambient": "mountain_mist",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "hagiang_rental_dung",
+      "label": "Anh Dũng"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hagiang_km0_road.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/hagiang_rental_dung.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "We'd like to rent two motorbikes for three days.",
+      "phonetic": "Quii-đ lai-k tu ren-t tuu mâu-tơ-bai-k-x pho th-rii đây-z.",
+      "vi": "Tụi mình muốn thuê hai chiếc xe máy trong ba ngày.",
+      "tip": "'We'd like to rent + [xe] + for [thời gian]' là mẫu câu thuê xe chuẩn chỉnh và lịch sự nhất."
+    },
+    {
+      "en": "Are the brakes and tires in good condition?",
+      "phonetic": "A đơ b-rếch-x en tai-ơ-z in gút cần-đí-sần?",
+      "vi": "Phanh và lốp xe có còn trong tình trạng tốt không ạ?",
+      "tip": "Câu kiểm tra an toàn bắt buộc trước khi nhận xe đi đèo: 'in good condition'."
+    },
+    {
+      "en": "I prefer a semi-automatic motorbike!",
+      "phonetic": "Ai p-ri-phơ ơ xé-mi ó-tơ-má-tịch mâu-tơ-bai-k!",
+      "vi": "Mình thích chạy xe số bán tự động hơn!",
+      "tip": "'Semi-automatic motorbike' = xe số (Wave, Future...) rất an toàn khi đổ dốc nhờ phanh động cơ."
+    },
+    {
+      "en": "Can we book a local driver too?",
+      "phonetic": "Ken quy búc-k ơ lâu-cồ đ-rai-vơ tuu?",
+      "vi": "Tụi mình đặt thêm tài xế bản địa chở nữa được không ạ?",
+      "tip": "Ở Hà Giang, dịch vụ tài xế bản địa chở khách ngắm cảnh gọi là 'Easy Rider' hoặc 'local driver'."
+    },
+    {
+      "en": "Do we need to leave a deposit?",
+      "phonetic": "Đu quy nii-đ tu lii-v ơ đi-pó-zịt?",
+      "vi": "Tụi mình có cần để lại tiền đặt cọc không ạ?",
+      "tip": "'Leave a deposit' = để lại tiền cọc (thường được hoàn lại khi trả xe nguyên vẹn)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi thuê hai chiếc xe máy trong ba ngày:",
+      "target_en": "We'd like to rent two motorbikes for three days.",
+      "options": [
+        {
+          "en": "We'd like to rent two motorbikes for three days.",
+          "vi": "Tụi mình muốn thuê hai chiếc xe máy trong ba ngày.",
+          "correct": true
+        },
+        {
+          "en": "Are the brakes and tires in good condition?",
+          "vi": "Phanh và lốp xe có còn trong tình trạng tốt không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Do we need to leave a deposit?",
+          "vi": "Tụi mình có cần để lại tiền đặt cọc không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi: 'Tụi mình có cần để lại tiền đặt cọc không ạ?'",
+      "target_tokens": [
+        "Do",
+        "we",
+        "need",
+        "to",
+        "leave",
+        "a",
+        "deposit?"
+      ],
+      "distractors": [
+        "brakes"
+      ],
+      "translation_vi": "Tụi mình có cần để lại tiền đặt cọc không ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu hỏi kiểm tra an toàn phanh và lốp xe rồi chọn đáp án đúng:",
+      "target_en": "Are the brakes and tires in good condition?",
+      "options": [
+        {
+          "en": "Are the brakes and tires in good condition?",
+          "vi": "Phanh và lốp xe có còn trong tình trạng tốt không ạ?",
+          "correct": true
+        },
+        {
+          "en": "I prefer a semi-automatic motorbike!",
+          "vi": "Mình thích chạy xe số bán tự động hơn!",
+          "correct": false
+        },
+        {
+          "en": "Can we book a local driver too?",
+          "vi": "Tụi mình đặt thêm tài xế bản địa chở nữa được không ạ?",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "We'd like to rent two motorbikes for three days.",
+      "vi": "Tụi mình muốn thuê hai chiếc xe máy trong ba ngày."
+    },
+    {
+      "en": "Are the brakes and tires in good condition?",
+      "vi": "Phanh và lốp xe có còn trong tình trạng tốt không ạ?"
+    },
+    {
+      "en": "I prefer a semi-automatic motorbike!",
+      "vi": "Mình thích chạy xe số bán tự động hơn!"
+    },
+    {
+      "en": "Can we book a local driver too?",
+      "vi": "Tụi mình đặt thêm tài xế bản địa chở nữa được không ạ?"
+    },
+    {
+      "en": "Do we need to leave a deposit?",
+      "vi": "Tụi mình có cần để lại tiền đặt cọc không ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_hagiang_motorbike",
+    "name": "Con Dấu Cung Đường Hà Giang",
+    "subtitle": "Chặng 12 · Hà Giang (Bài 12.1)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chào Chặng Cuối Hà Giang",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_vi": "Chào mừng đến chặng cuối cùng hùng vĩ nhất của Season 3 — Chặng 12 · Hà Giang! Sáng sớm se lạnh sương mù vờn quanh những đỉnh núi đá vôi xanh thẳm, {{call}}, Kenji và Bé Dofyn ghé tiệm thuê xe gỗ ấm cúng của Anh Dũng chuẩn bị chinh phục Hà Giang Loop!",
+      "next": "b02_dung_hi"
+    },
+    {
+      "id": "b02_dung_hi",
+      "type": "dialogue",
+      "speaker": "hagiang_rental_dung",
+      "speaker_label": "Anh Dũng · Chủ Tiệm Thuê Xe Hà Giang",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_en": "Welcome to Ha Giang! Crisp mountain air, right? Ready to start the famous Ha Giang Loop today?",
+      "text_vi": "Chào mừng tới Hà Giang nha! Không khí núi rừng se lạnh sảng khoái quá đúng không? Sẵn sàng khởi hành cung đường Hà Giang Loop trứ danh hôm nay chưa nào?",
+      "voice_en": "assets/audio/ep12_1/b01_dung_hi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏍️ Hà Giang Loop!",
+      "next": "b03_choice_rent"
+    },
+    {
+      "id": "b03_choice_rent",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "prompt": "{{call}} nói với Anh Dũng là tụi mình muốn thuê hai chiếc xe máy trong ba ngày nhé:",
+      "options": [
+        {
+          "label": "We'd like to rent two motorbikes for three days.",
+          "sub": "Tụi mình muốn thuê hai chiếc xe máy trong ba ngày.",
+          "speak_en": "We'd like to rent two motorbikes for three days.",
+          "correct": true,
+          "next": "b04_dung_options"
+        },
+        {
+          "label": "Do we need to leave a deposit?",
+          "sub": "Tụi mình có cần để lại tiền đặt cọc không ạ?",
+          "speak_en": "Do we need to leave a deposit?",
+          "correct": false,
+          "wrong_msg": "Mình báo số lượng xe và số ngày thuê ('We'd like to rent two motorbikes for three days.') trước rồi mới hỏi tiền cọc nha {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b04_dung_options",
+      "type": "dialogue",
+      "speaker": "hagiang_rental_dung",
+      "speaker_label": "Anh Dũng · Chủ Tiệm Thuê Xe Hà Giang",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_en": "You got it! Three days is perfect for Dong Van and Ma Pi Leng Pass. Would you like to ride semi-automatic bikes yourselves, or add an experienced local driver?",
+      "text_vi": "Ok luôn! Ba ngày là vừa đẹp để đi Đồng Văn và đèo Mã Pí Lèng. Hai bạn muốn tự chạy xe số hay đặt thêm tài xế bản địa giàu kinh nghiệm chở cho khỏe?",
+      "voice_en": "assets/audio/ep12_1/b02_dung_options.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_dofyn_helmet"
+    },
+    {
+      "id": "b05_dofyn_helmet",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Phượt Thủ Nhí",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_vi": "Trong lúc người lớn bàn chọn xe, Bé Dofyn tò mò với tay chạm vào chiếc mũ bảo hiểm trẻ em màu vàng chanh siêu nhẹ trên kệ, đội thử lên đầu tròn xoe như trái bưởi nhỏ rồi cười tít mắt làm Anh Dũng và Kenji cười nghiêng ngả!",
+      "comic_badge": "⛑️ Phượt Thủ Nhí Dofyn!",
+      "next": "b06_branch_bike"
+    },
+    {
+      "id": "b06_branch_bike",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "prompt": "{{call}} chọn cách đi đèo Hà Giang mà mình thích nhất nhé (cả 2 đều đúng!):",
+      "options": [
+        {
+          "label": "I prefer a semi-automatic motorbike!",
+          "sub": "Mình thích chạy xe số bán tự động hơn!",
+          "speak_en": "I prefer a semi-automatic motorbike!",
+          "next": "b07a_dung_semi"
+        },
+        {
+          "label": "Can we book a local driver too?",
+          "sub": "Tụi mình đặt thêm tài xế bản địa chở nữa được không ạ?",
+          "speak_en": "Can we book a local driver too?",
+          "next": "b07b_dung_driver"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b07a_dung_semi",
+      "type": "dialogue",
+      "speaker": "hagiang_rental_dung",
+      "speaker_label": "Anh Dũng · Chủ Tiệm Thuê Xe Hà Giang",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_en": "Smart choice for mountain passes! Semi-automatic gears give you strong engine braking on steep downhill slopes.",
+      "text_vi": "Chọn quá chuẩn cho đường đèo! Xe số giúp bạn hãm tốc bằng động cơ cực kỳ an toàn khi đổ những con dốc cao.",
+      "voice_en": "assets/audio/ep12_1/b03a_dung_semi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_kenji_safety"
+    },
+    {
+      "id": "b07b_dung_driver",
+      "type": "dialogue",
+      "speaker": "hagiang_rental_dung",
+      "speaker_label": "Anh Dũng · Chủ Tiệm Thuê Xe Hà Giang",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_en": "Super relaxing choice! Our local Easy Rider knows every curve and viewpoint, so you and baby Dofyn can just enjoy the mountain scenery safely!",
+      "text_vi": "Lựa chọn siêu thư thái luôn! Các anh Easy Rider bản địa thuộc từng khúc cua và điểm ngắm cảnh đẹp nhất, nên {{call}} và Bé Dofyn cứ yên tâm ngắm núi rừng an toàn!",
+      "voice_en": "assets/audio/ep12_1/b03b_dung_driver.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_kenji_safety"
+    },
+    {
+      "id": "b08_kenji_safety",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_en": "Safety first on steep mountain roads! Ask Dung to double-check the brakes and tires before we roll out!",
+      "text_vi": "Đi đường đèo dốc là an toàn trên hết nha {{call}}! Hỏi Anh Dũng kiểm tra kỹ lại phanh và lốp xe trước khi mình xuất phát nhé!",
+      "voice_en": "assets/audio/ep12_1/b06_kenji_safety.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b09_choice_brakes"
+    },
+    {
+      "id": "b09_choice_brakes",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "prompt": "Kenji cẩn thận quá! {{call}} hỏi Anh Dũng xem phanh và lốp xe có còn tốt không nhé:",
+      "options": [
+        {
+          "label": "Are the brakes and tires in good condition?",
+          "sub": "Phanh và lốp xe có còn trong tình trạng tốt không ạ?",
+          "speak_en": "Are the brakes and tires in good condition?",
+          "correct": true,
+          "next": "b10_dung_brakes"
+        },
+        {
+          "label": "We'd like to rent two motorbikes for three days.",
+          "sub": "Tụi mình muốn thuê hai chiếc xe máy trong ba ngày.",
+          "speak_en": "We'd like to rent two motorbikes for three days.",
+          "correct": false,
+          "wrong_msg": "Mình chọn xe xong rồi mà {{call}}! Giờ hỏi kiểm tra phanh và lốp xe ('Are the brakes and tires in good condition?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b10_dung_brakes",
+      "type": "dialogue",
+      "speaker": "hagiang_rental_dung",
+      "speaker_label": "Anh Dũng · Chủ Tiệm Thuê Xe Hà Giang",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_en": "Freshly serviced this morning! Brand-new brake pads, grippy mountain tires, plus free rain ponchos and bungee cords for your backpacks!",
+      "text_vi": "Mới bảo dưỡng sáng nay luôn! Má phanh mới tinh, lốp bám đường núi cực tốt, anh còn tặng kèm áo mưa và dây ràng balo miễn phí nữa!",
+      "voice_en": "assets/audio/ep12_1/b04_dung_brakes.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_deposit"
+    },
+    {
+      "id": "b11_kenji_deposit",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "text_en": "Awesome service! Hey, should we ask if he needs a cash deposit or just a photo of our passport?",
+      "text_vi": "Dịch vụ quá xịn luôn! À {{call}} ơi, mình hỏi xem anh ấy có cần đặt cọc tiền mặt hay chỉ cần chụp ảnh giấy tờ thôi nhé?",
+      "voice_en": "assets/audio/ep12_1/b07_kenji_deposit.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b12_choice_deposit"
+    },
+    {
+      "id": "b12_choice_deposit",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Thuê Xe Máy · Thành Phố Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_bike_shop.webp?v=12.0.2",
+      "prompt": "{{call}} hỏi Anh Dũng xem có cần để lại tiền đặt cọc trước khi nhận xe không nhé:",
+      "options": [
+        {
+          "label": "Do we need to leave a deposit?",
+          "sub": "Tụi mình có cần để lại tiền đặt cọc không ạ?",
+          "speak_en": "Do we need to leave a deposit?",
+          "correct": true,
+          "next": "b13_dung_deposit"
+        },
+        {
+          "label": "Are the brakes and tires in good condition?",
+          "sub": "Phanh và lốp xe có còn trong tình trạng tốt không ạ?",
+          "speak_en": "Are the brakes and tires in good condition?",
+          "correct": false,
+          "wrong_msg": "Anh Dũng vừa bảo dưỡng phanh và lốp xong rồi! Giờ hỏi vụ đặt cọc ('Do we need to leave a deposit?') nha {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b13_dung_deposit",
+      "type": "dialogue",
+      "speaker": "hagiang_rental_dung",
+      "speaker_label": "Anh Dũng · Chủ Tiệm Thuê Xe Hà Giang",
+      "location_badge": "Cung Đường Hạnh Phúc · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_km0_road.webp?v=12.0.2",
+      "text_en": "Just a quick photo of your ID and a small refundable deposit. Take this paper map, ride slowly around curves, and enjoy Ha Giang!",
+      "text_vi": "Chỉ cần chụp nhanh giấy tờ tùy thân và đặt cọc nhẹ (trả xe là hoàn lại đủ) thôi. Cầm thêm tấm bản đồ giấy này, đi chậm khi ôm cua và tận hưởng Hà Giang thật đẹp nha!",
+      "voice_en": "assets/audio/ep12_1/b05_dung_deposit.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌸 Hoa Tam Giác Mạch!",
+      "next": "b14_dofyn_start"
+    },
+    {
+      "id": "b14_dofyn_start",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khởi Hành Lên Đèo",
+      "location_badge": "Cung Đường Hạnh Phúc · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_km0_road.webp?v=12.0.2",
+      "text_vi": "Rời cột mốc Km 0 tiến vào cung đường đèo uốn lượn rực rỡ sắc hoa tam giác mạch hồng phớt hai bên, Bé Dofyn ngồi êm ái trong địu chắn gió ấm áp, mắt tròn xoe ngắm những tia nắng vàng xuyên qua biển mây núi đá!",
+      "next": "b15_outro"
+    },
+    {
+      "id": "b15_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Bài 12.1",
+      "location_badge": "Cung Đường Hạnh Phúc · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_km0_road.webp?v=12.0.2",
+      "text_vi": "Tuyệt vời quá {{call}} ơi! {{call}} vừa mở màn Chặng 12 Hà Giang và nhận Con Dấu Cung Đường Hà Giang! Ôn nhanh 5 câu thuê xe thực chiến trước khi chạy tiếp lên đèo nha!"
+    }
+  ]
+}

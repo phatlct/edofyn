@@ -1,0 +1,342 @@
+{
+  "id": "ep01_hanoi",
+  "city": "Hà Nội",
+  "title": "Buổi Sáng Phố Cổ",
+  "level": 0,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_hanoi.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hanoi.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_pho_shop.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_egg_coffee.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/npcs/vendor_hanoi.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_hanoi",
+    "name": "Con Dấu Phở Cổ",
+    "subtitle": "Hoàn thành Bài 1.1 · Phố Cổ Hà Nội"
+  },
+  "reward_items": [
+    "outfit_nonla",
+    "title_pho_lover"
+  ],
+  "learn_cards": [
+    {
+      "en": "One pho, please.",
+      "phonetic": "Quăn phở, pơ-li-z",
+      "vi": "Cho một tô phở ạ.",
+      "tip": "Thêm 'please' ở cuối câu giúp câu gọi món cực kỳ lịch sự."
+    },
+    {
+      "en": "No chili, please!",
+      "phonetic": "Nâu chi-li, pơ-li-z",
+      "vi": "Đừng cho ớt nhé!",
+      "tip": "'No + [tên thứ không ăn]' = Không ăn món đó (ví dụ: No chili, No ice)."
+    },
+    {
+      "en": "Water, please!",
+      "phonetic": "Quo-tơ, pơ-li-z",
+      "vi": "Cho xin nước uống ạ!",
+      "tip": "Cứ nói tên món/đồ cần + 'please' là người nước ngoài hiểu ngay."
+    },
+    {
+      "en": "It is delicious!",
+      "phonetic": "Ít i-z đi-li-sớt",
+      "vi": "Món này ngon tuyệt!",
+      "tip": "Công thức khen ngắn gọn nhất: 'It is + [từ khen]'."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chạm đúng câu tiếng Anh bạn vừa học:",
+      "target_en": "One pho, please.",
+      "options": [
+        {
+          "en": "One pho, please.",
+          "vi": "Cho một tô phở ạ.",
+          "correct": true
+        },
+        {
+          "en": "Water, please!",
+          "vi": "Cho xin nước uống ạ!",
+          "correct": false
+        },
+        {
+          "en": "No chili, please!",
+          "vi": "Đừng cho ớt nhé!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói câu: 'Món này ngon tuyệt!'",
+      "target_tokens": [
+        "It",
+        "is",
+        "delicious!"
+      ],
+      "distractors": [
+        "No"
+      ],
+      "translation_vi": "Món này ngon tuyệt!"
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "One pho, please.",
+      "vi": "Cho một tô phở ạ."
+    },
+    {
+      "en": "No chili, please!",
+      "vi": "Đừng cho ớt nhé!"
+    },
+    {
+      "en": "Water, please!",
+      "vi": "Cho xin nước uống ạ!"
+    },
+    {
+      "en": "One hot egg coffee, please.",
+      "vi": "Cho một ly cà phê trứng nóng ạ."
+    },
+    {
+      "en": "It is delicious!",
+      "vi": "Món này ngon tuyệt!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_meet_tourist",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_hanoi.webp?v=12.0.2",
+      "location_badge": "Ngã tư Phố Cổ Hà Nội",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây ham ăn)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "ĐÓI RỒI!",
+      "text_en": "Good morning! My stomach is singing. What should we eat first?",
+      "text_vi": "Chào buổi sáng {{call}}! Bụng mình đang hát réo rồi đây — sáng nay tụi mình ăn gì ở Phố Cổ nhỉ?",
+      "voice_en": "assets/audio/ep01/b01_leo_en.mp3?v=12.0.2",
+      "next": "b02_branch_choice"
+    },
+    {
+      "id": "b02_branch_choice",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_hanoi.webp?v=12.0.2",
+      "location_badge": "Ngã tư Phố Cổ Hà Nội",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "{{call}} dẫn anh bạn Leo đi đâu mở bát sáng nay? (Chuyển cảnh theo lựa chọn!)",
+      "is_story_branch": true,
+      "options": [
+        {
+          "label": "Bước vào Quán Phở Bò bốc khói",
+          "sub": "Gặp cô chủ quán xởi lởi & thử thách lọ ớt đỏ",
+          "set_flag": {
+            "hanoi_branch": "pho"
+          },
+          "next": "b03a_pho_welcome"
+        },
+        {
+          "label": "Lên gác gỗ Quán Cà Phê Trứng",
+          "sub": "Ngắm mái ngói phố cổ & gọi ly cà phê béo ngậy",
+          "set_flag": {
+            "hanoi_branch": "coffee"
+          },
+          "next": "b03b_coffee_welcome"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b03a_pho_welcome",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_pho_shop.webp?v=12.0.2",
+      "location_badge": "Quán Phở Bò Gia Truyền",
+      "speaker": "vendor",
+      "speaker_label": "Cô Lan (Chủ quán phở)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "THƠM PHỨC!",
+      "text_en": "Good morning! What would you like?",
+      "text_vi": "Chào buổi sáng {{call}} và bạn Tây nhé! Hai cháu ăn phở gì nào?",
+      "voice_en": "assets/audio/ep01/b03a_vendor_en.mp3?v=12.0.2",
+      "next": "b04a_pho_quiz"
+    },
+    {
+      "id": "b04a_pho_quiz",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_pho_shop.webp?v=12.0.2",
+      "location_badge": "Quán Phở Bò Gia Truyền",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Gọi giúp Leo 1 tô phở thật mượt nào:",
+      "grammar_tip": {
+        "title": "Bí kíp gọi món 3 giây",
+        "explain": "Chỉ cần ghép [Số lượng + Tên món + please] là cực kỳ lịch sự và ai cũng hiểu ngay."
+      },
+      "options": [
+        {
+          "label": "One pho, please.",
+          "sub": "Cho một tô phở ạ.",
+          "correct": true,
+          "speak_en": "One pho, please.",
+          "next": "b05a_chili_choice"
+        },
+        {
+          "label": "Water, goodbye!",
+          "sub": "Nước uống, tạm biệt!",
+          "correct": false,
+          "wrong_msg": "Haha, chưa kịp ăn mà đã 'goodbye' đi về rồi sao {{call}}? Chọn lại nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05a_chili_choice",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_pho_shop.webp?v=12.0.2",
+      "location_badge": "Quán Phở Bò Gia Truyền",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây ham ăn)",
+      "comic_badge": "ỚT ĐỎ AU!",
+      "prompt": "Nguy rồi! Leo tưởng lọ ớt tươi là... tương cà chua ngọt nên định múc cả thìa đầy! {{call}} cản hay xúi đây?",
+      "is_story_branch": true,
+      "options": [
+        {
+          "label": "No chili, please!",
+          "sub": "Cản ngay: Đừng cho ớt nhé! (An toàn)",
+          "speak_en": "No chili, please!",
+          "set_flag": {
+            "hanoi_food": "mild_pho"
+          },
+          "next": "b06a_mild"
+        },
+        {
+          "label": "More chili, please!",
+          "sub": "Trêu Leo: Cho thêm ớt vào! (Cực tếu)",
+          "speak_en": "More chili, please!",
+          "set_flag": {
+            "hanoi_food": "spicy_pho"
+          },
+          "next": "b06a_spicy"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b06a_mild",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_pho_shop.webp?v=12.0.2",
+      "location_badge": "Quán Phở Bò Gia Truyền",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây ham ăn)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "HÚ HỒN!",
+      "text_en": "Phew! It is delicious! Thank you so much!",
+      "text_vi": "Hú hồn! Tí nữa là mình phun lửa như rồng luôn rồi! Phở ấm bụng mà ngon xuất sắc luôn {{call}} ơi!",
+      "voice_en": "assets/audio/ep01/b06a_mild_en.mp3?v=12.0.2",
+      "next": "b07_reward"
+    },
+    {
+      "id": "b06a_spicy",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_pho_shop.webp?v=12.0.2",
+      "location_badge": "Quán Phở Bò Gia Truyền",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây ham ăn)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "PHUN LỬA!",
+      "text_en": "WHOA! It is SO spicy! Water, please!",
+      "text_vi": "ÁI CHÀ {{call}} ƠI! Tai mình bốc khói luôn rồi! Cứu mình ly nước lọc với!! (Cô Lan ở quầy cười ngất: 'Ớt Hà Nội nhỏ mà có võ lắm con ơi!')",
+      "voice_en": "assets/audio/ep01/b06a_spicy_en.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Nhấn mạnh cảm xúc bằng chữ 'SO'",
+        "explain": "Thêm 'so' trước từ miêu tả (so spicy = cay quá trời, so good = ngon quá trời) giúp câu nói tự nhiên và giàu cảm xúc hơn hẳn."
+      },
+      "next": "b07_reward"
+    },
+    {
+      "id": "b03b_coffee_welcome",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_egg_coffee.webp?v=12.0.2",
+      "location_badge": "Gác Gỗ Cà Phê Trứng",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây ham ăn)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "XỊN QUÁ!",
+      "text_en": "Whoa! This balcony is amazing! Hot or iced egg coffee?",
+      "text_vi": "Trời ơi quán ban công này đẹp như phim luôn {{call}} ơi! Mà người ta hỏi mình uống cà phê trứng nóng hay đá kìa!",
+      "voice_en": "assets/audio/ep01/b03b_coffee_en.mp3?v=12.0.2",
+      "next": "b04b_coffee_quiz"
+    },
+    {
+      "id": "b04b_coffee_quiz",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_egg_coffee.webp?v=12.0.2",
+      "location_badge": "Gác Gỗ Cà Phê Trứng",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Gió sáng Hà Nội se lạnh, chọn gọi 1 ly cà phê trứng nóng nhé:",
+      "grammar_tip": {
+        "title": "Trật tự từ Nóng (Hot) + Tên món",
+        "explain": "Trong tiếng Anh, chữ miêu tả đứng TRƯỚC tên món: 'Hot egg coffee' (cà phê trứng nóng)."
+      },
+      "options": [
+        {
+          "label": "One hot egg coffee, please.",
+          "sub": "Cho một ly cà phê trứng nóng ạ.",
+          "correct": true,
+          "speak_en": "One hot egg coffee, please.",
+          "set_flag": {
+            "hanoi_food": "egg_coffee"
+          },
+          "next": "b05b_coffee_funny"
+        },
+        {
+          "label": "No chili, goodbye!",
+          "sub": "Không ớt, tạm biệt!",
+          "correct": false,
+          "wrong_msg": "Hihi, cà phê trứng mà bỏ ớt chắc thành món mới quá {{call}}! Chọn lại nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05b_coffee_funny",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_egg_coffee.webp?v=12.0.2",
+      "location_badge": "Gác Gỗ Cà Phê Trứng",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây ham ăn)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "RIA MÉP KEM!",
+      "text_en": "Oops! Cream on my nose! Haha, it is delicious!",
+      "text_vi": "Ối! Uống hăng quá kem trứng dính thành bộ ria mép trên mũi mình rồi {{call}} ơi! Haha, đúng kiểu 'bánh kem uống được', ngon mê ly!",
+      "voice_en": "assets/audio/ep01/b05b_coffee_en.mp3?v=12.0.2",
+      "next": "b07_reward"
+    },
+    {
+      "id": "b07_reward",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_hanoi.webp?v=12.0.2",
+      "location_badge": "Hoàn thành Phố Cổ",
+      "speaker": "dofyn",
+      "text_vi": "Hoan hô {{call}}! Hoàn thành xuất sắc Bài 1.1 Phố Cổ Hà Nội! Bé Dofyn đóng Con Dấu Phở Cổ, mở khóa Góc Ôn Bài Hồ Gươm và tặng Nón Lá Phố Cổ cho {{call}} nhé!"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "vendor",
+      "label": "Cô Phở"
+    }
+  ]
+}

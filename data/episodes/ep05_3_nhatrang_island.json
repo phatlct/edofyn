@@ -1,0 +1,308 @@
+{
+  "id": "ep05_3_nhatrang_island",
+  "city": "Nha Trang",
+  "title": "Đi Tàu Đảo & Thuê Kính Lặn",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_nhatrang_honmun_boat.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_nhatrang_honmun_boat.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_nhatrang_honmun_coral.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/dive_guide_dung.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Do we need to wear life jackets?",
+      "phonetic": "Đu wi ni-đ tu que lai-f chék-kịt-x?",
+      "vi": "Tụi mình có cần mặc áo phao không ạ?",
+      "tip": "'Life jacket' = áo phao cứu sinh; đi tàu gỗ hay cano ra đảo luôn hỏi câu này để đảm bảo an toàn."
+    },
+    {
+      "en": "Can I borrow a snorkel mask?",
+      "phonetic": "Ken ai bó-râu ơ x-no-cồ mát-x-k?",
+      "vi": "Mình có thể mượn một bộ kính lặn ống thở không ạ?",
+      "tip": "'Borrow' = mượn dùng rồi trả lại; 'snorkel mask' = kính lặn có ống thở ngắm san hô."
+    },
+    {
+      "en": "This mask is a little too tight.",
+      "phonetic": "Đít mát-x-k iz ơ lí-tồ tu tai-t.",
+      "vi": "Cái kính này hơi chật một chút ạ.",
+      "tip": "'A little too tight' = hơi chật một chút (dùng cho kính lặn, giày dép, mũ bảo hiểm hay quần áo đều chuẩn!)."
+    },
+    {
+      "en": "Where can we see the coral reef?",
+      "phonetic": "Que ken wi xi đơ co-rồ ri-f?",
+      "vi": "Tụi mình có thể ngắm rạn san hô ở chỗ nào ạ?",
+      "tip": "'Coral reef' = rạn san hô; Đảo Hòn Mun là khu bảo tồn san hô nổi tiếng nhất Nha Trang."
+    },
+    {
+      "en": "Look at all the colorful fish!",
+      "phonetic": "Lúc ét o đơ că-lơ-fồ fi-sh!",
+      "vi": "Nhìn kìa, bao nhiêu là cá đầy màu sắc!",
+      "tip": "'Fish' vừa là số ít vừa là số nhiều — không thêm 's' khi nói chung về đàn cá!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi mượn kính lặn ống thở:",
+      "target_en": "Can I borrow a snorkel mask?",
+      "options": [
+        {
+          "en": "Can I borrow a snorkel mask?",
+          "vi": "Mình có thể mượn một bộ kính lặn ống thở không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Do we need to wear life jackets?",
+          "vi": "Tụi mình có cần mặc áo phao không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Where can we see the coral reef?",
+          "vi": "Tụi mình có thể ngắm rạn san hô ở chỗ nào ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói kính lặn hơi chật: 'Cái kính này hơi chật một chút ạ.'",
+      "target_tokens": [
+        "This",
+        "mask",
+        "is",
+        "a",
+        "little",
+        "too",
+        "tight."
+      ],
+      "distractors": [
+        "fish"
+      ],
+      "translation_vi": "Cái kính này hơi chật một chút ạ."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_island_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Ra Đảo Hòn Mun",
+      "location_badge": "Season 2 · Tàu Du Lịch Vịnh Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_boat.webp?v=12.0.2",
+      "text_vi": "Sáng nay trời Nha Trang nắng đẹp mê ly! {{call}}, Mia và Bé Dofyn vừa bước lên tàu gỗ ra Đảo Hòn Mun lặn ngắm san hô. Anh Dũng hướng dẫn viên đang phát áo phao và kính lặn trên boong tàu kìa!",
+      "next": "b02_dung_welcome"
+    },
+    {
+      "id": "b02_dung_welcome",
+      "type": "dialogue",
+      "speaker": "dive_guide_dung",
+      "speaker_label": "Anh Dũng · Hướng Dẫn Viên Đảo Hòn Mun",
+      "location_badge": "Tàu Du Lịch · Hướng Ra Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_boat.webp?v=12.0.2",
+      "text_en": "Welcome aboard! We are heading to Hon Mun Island today. Please put on your life jackets.",
+      "text_vi": "Chào mừng {{call}} và Mia lên tàu! Hôm nay tụi mình sẽ ra Đảo Hòn Mun ngắm san hô nhé!",
+      "voice_en": "assets/audio/ep05_3/b01_dung_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🚤 Lên Tàu Ra Đảo Thôi!",
+      "next": "b02b_choice_lifejacket"
+    },
+    {
+      "id": "b02b_choice_lifejacket",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi Anh Dũng về áo phao",
+      "location_badge": "Tàu Tham Quan Đảo Hòn Mun · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_boat.webp?v=12.0.2",
+      "prompt": "Tàu sắp rời bến ra Đảo Hòn Mun! {{call}} hỏi Anh Dũng giúp cả nhóm xem có cần mặc áo phao không nhé:",
+      "options": [
+        {
+          "label": "Do we need to wear life jackets?",
+          "sub": "Tụi mình có cần mặc áo phao không ạ?",
+          "speak_en": "Do we need to wear life jackets?",
+          "correct": true,
+          "next": "b03_mia_snorkel"
+        },
+        {
+          "label": "Look at all the colorful fish!",
+          "sub": "Nhìn đàn cá đầy màu sắc kìa!",
+          "speak_en": "Look at all the colorful fish!",
+          "correct": false,
+          "wrong_msg": "Mình mới lên tàu chưa lặn ngắm cá đâu — hỏi về áo phao an toàn ('Do we need to wear life jackets?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b03_mia_snorkel",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Tàu Du Lịch · Hướng Ra Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_boat.webp?v=12.0.2",
+      "text_en": "So exciting! Can I borrow a snorkel mask before we jump in?",
+      "text_vi": "Háo hức quá đi! Cho mình mượn một bộ kính lặn ống thở trước khi xuống nước nhé?",
+      "voice_en": "assets/audio/ep05_3/b02_mia_snorkel.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🤿 Sẵn Sàng Lặn Biển!",
+      "next": "b04_choice_coral"
+    },
+    {
+      "id": "b04_choice_coral",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi vị trí rạn san hô",
+      "location_badge": "Vịnh San Hô · Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_coral.webp?v=12.0.2",
+      "prompt": "Tàu đã neo đậu bên cầu gỗ nổi ở Đảo Hòn Mun, nước trong thấy tận đáy! {{call}} hỏi Anh Dũng xem rạn san hô nằm ở đâu nhé:",
+      "options": [
+        {
+          "label": "Where can we see the coral reef?",
+          "sub": "Tụi mình có thể ngắm rạn san hô ở chỗ nào ạ?",
+          "speak_en": "Where can we see the coral reef?",
+          "correct": true,
+          "explain": "Chuẩn luôn! Hỏi trước vị trí rạn san hô giúp mình bơi đúng khu vực đẹp và an toàn.",
+          "next": "b05_dung_coral"
+        },
+        {
+          "label": "Do we need to wear life jackets?",
+          "sub": "Tụi mình có cần mặc áo phao không ạ?",
+          "speak_en": "Do we need to wear life jackets?",
+          "correct": false,
+          "wrong_msg": "Tụi mình đã mặc áo phao từ lúc lên tàu rồi — giờ hỏi vị trí rạn san hô ('coral reef') nhé!"
+        },
+        {
+          "label": "This mask is a little too tight.",
+          "sub": "Cái kính này hơi chật một chút ạ.",
+          "speak_en": "This mask is a little too tight.",
+          "correct": false,
+          "wrong_msg": "Mình chưa thử kính lặn đâu — hỏi Anh Dũng chỗ ngắm rạn san hô trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b05_dung_coral",
+      "type": "dialogue",
+      "speaker": "dive_guide_dung",
+      "speaker_label": "Anh Dũng · Hướng Dẫn Viên Đảo Hòn Mun",
+      "location_badge": "Vịnh San Hô · Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_coral.webp?v=12.0.2",
+      "text_en": "Of course! Try this one on. The coral reef is right over there in the clear water.",
+      "text_vi": "Được chứ! Em đeo thử cái này xem. Rạn san hô nằm ngay phía kia trong làn nước trong vắt đó.",
+      "voice_en": "assets/audio/ep05_3/b03_dung_coral.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_mia_tight"
+    },
+    {
+      "id": "b06_mia_tight",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Vịnh San Hô · Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_coral.webp?v=12.0.2",
+      "text_en": "Hmm, this mask is a little too tight. Could I try a bigger size, please?",
+      "text_vi": "{{call}} ơi, kính lặn này hơi chật một chút. Anh Dũng ơi cho em đổi cái rộng hơn được không ạ?",
+      "voice_en": "assets/audio/ep05_3/b04_mia_tight.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🔄 Đổi Kính Vừa Mặt!",
+      "next": "b07_choice_fish"
+    },
+    {
+      "id": "b07_choice_fish",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} trầm trồ ngắm đàn cá",
+      "location_badge": "Vịnh San Hô · Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_coral.webp?v=12.0.2",
+      "prompt": "Đổi kính vừa vặn xong, cả nhóm úp mặt xuống làn nước xanh ngọc — cá sọc vàng, cá xanh bơi lượn tung tăng quanh san hô! {{call}} reo lên chỉ cho Mia xem nào:",
+      "options": [
+        {
+          "label": "Look at all the colorful fish!",
+          "sub": "Nhìn kìa, bao nhiêu là cá đầy màu sắc!",
+          "speak_en": "Look at all the colorful fish!",
+          "correct": true,
+          "explain": "Tuyệt vời! Nhớ nhé: 'fish' khi chỉ nhiều con cá vẫn giữ nguyên là 'fish' chứ không thêm 's'.",
+          "next": "b08_mia_fish"
+        },
+        {
+          "label": "Can I borrow a snorkel mask?",
+          "sub": "Mình có thể mượn một bộ kính lặn ống thở không ạ?",
+          "speak_en": "Can I borrow a snorkel mask?",
+          "correct": false,
+          "wrong_msg": "Mình đang đeo kính lặn ngắm cá rồi — chọn câu khen đàn cá đầy màu sắc nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_fish",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Vịnh San Hô · Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_coral.webp?v=12.0.2",
+      "text_en": "Whoa, look at all the colorful fish! This water is crystal clear!",
+      "text_vi": "Ôi trời ơi, nhìn bao nhiêu là cá đầy màu sắc kìa! Nước biển ở đây trong như pha lê vậy!",
+      "voice_en": "assets/audio/ep05_3/b05_mia_fish.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🐠 San Hô Hòn Mun Đẹp Xỉu!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu San Hô",
+      "location_badge": "Hoàn Thành Bài 5.3 · Đảo Hòn Mun",
+      "bg": "assets/images/backgrounds/bg_nhatrang_honmun_coral.webp?v=12.0.2",
+      "text_vi": "Quá đỉnh {{call}} ơi! Hỏi áo phao, mượn kính lặn, báo kính hơi chật, hỏi vị trí san hô — đi tour biển đảo ở đâu cũng dùng mượt mà luôn! Nhận Con Dấu San Hô rồi chuẩn bị quay về bờ kè thưởng thức hải sản tươi Nha Trang ở bài 5.4 nhé!",
+      "grammar_tip": "Combo đi tour đảo thực chiến: 'wear life jackets' · 'borrow a snorkel mask' · 'a little too tight' · 'Where can we see the coral reef?'",
+      "set_flag": {
+        "completed_ep05_3_nhatrang_island": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Do we need to wear life jackets?",
+      "vi": "Tụi mình có cần mặc áo phao không ạ?"
+    },
+    {
+      "en": "Can I borrow a snorkel mask?",
+      "vi": "Mình có thể mượn một bộ kính lặn ống thở không ạ?"
+    },
+    {
+      "en": "This mask is a little too tight.",
+      "vi": "Cái kính này hơi chật một chút ạ."
+    },
+    {
+      "en": "Where can we see the coral reef?",
+      "vi": "Tụi mình có thể ngắm rạn san hô ở chỗ nào ạ?"
+    },
+    {
+      "en": "Look at all the colorful fish!",
+      "vi": "Nhìn kìa, bao nhiêu là cá đầy màu sắc!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_nhatrang_coral",
+    "name": "Con Dấu San Hô",
+    "subtitle": "Season 2 · Bài 5.3 Đảo Hòn Mun"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "dive_guide_dung",
+      "label": "Anh Dũng"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "ep04_2_benthanh_market",
+  "city": "Chợ Bến Thành",
+  "title": "Mặc Cả & Chọn Quà Miền Nam",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_saigon_benthanh_outside.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_saigon_benthanh_outside.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+    "assets/images/npcs/vendor_tu_saigon.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Do you have a smaller size?",
+      "phonetic": "Đu diu hév ơ x-mo-lơ xai-z?",
+      "vi": "Cô có cỡ nhỏ hơn không ạ?",
+      "tip": "'Smaller' = nhỏ hơn; thay bằng 'bigger' (to hơn) để dùng ở mọi cửa hàng quần áo hay quà lưu niệm!"
+    },
+    {
+      "en": "Which one is better quality?",
+      "phonetic": "Quít-ch quăn iz bé-tơ quó-lơ-ti?",
+      "vi": "Cái nào chất lượng tốt hơn ạ?",
+      "tip": "'Better quality' = chất lượng tốt hơn — cực hữu ích khi đứng trước nhiều loại cà phê hoặc lụa."
+    },
+    {
+      "en": "Can I pay by card?",
+      "phonetic": "Ken ai pây bai cạc?",
+      "vi": "Mình trả bằng thẻ được không?",
+      "tip": "'Pay by card' (trả thẻ) · 'pay in cash' (trả tiền mặt) — nhớ dùng đúng giới từ 'by' và 'in' nhé!"
+    },
+    {
+      "en": "Could you give me a little discount?",
+      "phonetic": "Cút diu ghív mi ơ lí-tồ đít-x-cao-t?",
+      "vi": "Cô bớt cho cháu một chút được không ạ?",
+      "tip": "'A little discount' = giảm giá một chút — cách mặc cả vui vẻ, lịch sự khiến người bán dễ gật đầu!"
+    },
+    {
+      "en": "Please wrap it as a gift.",
+      "phonetic": "Pli-z rép ít ét-z ơ ghíp-t.",
+      "vi": "Nhờ cô gói lại làm quà giúp cháu nhé.",
+      "tip": "Chữ 'w' trong 'wrap' câm, đọc gọn là 'rép'! Dùng khi mua quà tặng người thân, bạn bè."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi thanh toán bằng thẻ:",
+      "target_en": "Can I pay by card?",
+      "options": [
+        {
+          "en": "Can I pay by card?",
+          "vi": "Mình trả bằng thẻ được không?",
+          "correct": true
+        },
+        {
+          "en": "Do you have a smaller size?",
+          "vi": "Cô có cỡ nhỏ hơn không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Please wrap it as a gift.",
+          "vi": "Nhờ cô gói lại làm quà giúp cháu nhé.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nhờ gói quà: 'Nhờ cô gói lại làm quà giúp cháu nhé.'",
+      "target_tokens": [
+        "Please",
+        "wrap",
+        "it",
+        "as",
+        "a",
+        "gift."
+      ],
+      "distractors": [
+        "card"
+      ],
+      "translation_vi": "Nhờ cô gói lại làm quà giúp cháu nhé."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_benthanh_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Cửa Nam · Chợ Bến Thành Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_outside.webp?v=12.0.2",
+      "text_vi": "Uống cà phê tỉnh táo rồi, mình ghé ngay biểu tượng Sài Gòn — Chợ Bến Thành! Trong chợ rộn ràng tiếng cười nói, thơm phức mùi cà phê rang xay và ngập tràn khăn lụa. Dì Tư chủ sạp đang cười tươi chào đón {{call}} và Leo kìa!",
+      "next": "b02_tu_welcome"
+    },
+    {
+      "id": "b02_tu_welcome",
+      "type": "dialogue",
+      "speaker": "vendor_tu_saigon",
+      "speaker_label": "Dì Tư · Chủ Sạp Chợ Bến Thành",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "text_en": "Welcome to Ben Thanh Market! Looking for Saigon coffee or silk gifts today?",
+      "text_vi": "Chào mừng {{call}} và Leo tới Chợ Bến Thành! Hôm nay hai cháu tìm cà phê Sài Gòn hay quà lụa vậy?",
+      "voice_en": "assets/audio/ep04_2/b01_tu_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🛍️ Chợ Bến Thành Rộn Ràng!",
+      "next": "b02b_choice_shop"
+    },
+    {
+      "id": "b02b_choice_shop",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Gian hàng Dì Tư nhiều hộp cà phê và khăn lụa quá! {{call}} chọn câu hỏi giúp Leo chọn quà nhé:",
+      "options": [
+        {
+          "label": "Which one is better quality?",
+          "sub": "Chú trọng chất lượng: Loại nào chất lượng tốt hơn ạ?",
+          "speak_en": "Which one is better quality?",
+          "set_flag": {
+            "benthanh_ask": "quality"
+          },
+          "next": "b03_leo_quality"
+        },
+        {
+          "label": "Do you have a smaller size?",
+          "sub": "Sợ vali chật: Dì có cỡ nhỏ hơn không ạ?",
+          "speak_en": "Do you have a smaller size?",
+          "set_flag": {
+            "benthanh_ask": "size"
+          },
+          "next": "b03_leo_quality"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành"
+    },
+    {
+      "id": "b03_leo_quality",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "text_en": "Both! Which one is better quality for my family back home?",
+      "text_vi": "Cả hai luôn ạ! Loại nào chất lượng tốt hơn để cháu mang về tặng gia đình?",
+      "voice_en": "assets/audio/ep04_2/b02_leo_quality.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_tu_blend"
+    },
+    {
+      "id": "b04_tu_blend",
+      "type": "dialogue",
+      "speaker": "vendor_tu_saigon",
+      "speaker_label": "Dì Tư · Chủ Sạp Chợ Bến Thành",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "text_en": "This pure Arabica blend smells wonderful! And we have smaller gift boxes too.",
+      "text_vi": "Loại Arabica nguyên chất này thơm tuyệt vời luôn {{call}} ơi! Nhà dì còn có hộp quà cỡ nhỏ hơn nữa đó.",
+      "voice_en": "assets/audio/ep04_2/b03_tu_blend.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_discount"
+    },
+    {
+      "id": "b05_choice_discount",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} xin giảm giá nhẹ với Dì Tư",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "prompt": "Mua hẳn 2 hộp cà phê làm quà! {{call}} vui vẻ hỏi Dì Tư bớt giá một chút nhé:",
+      "options": [
+        {
+          "label": "Could you give me a little discount?",
+          "sub": "Cô bớt cho cháu một chút được không ạ?",
+          "speak_en": "Could you give me a little discount?",
+          "correct": true,
+          "explain": "Khéo lắm! 'Could you give me a little discount?' lịch sự, dễ thương, đi chợ nào cũng dễ được bớt giá!",
+          "next": "b06_leo_discount"
+        },
+        {
+          "label": "Do you have a smaller size?",
+          "sub": "Cô có cỡ nhỏ hơn không ạ?",
+          "speak_en": "Do you have a smaller size?",
+          "correct": false,
+          "wrong_msg": "Dì Tư vừa bảo có hộp nhỏ rồi — giờ mình đang muốn xin bớt giá nhẹ ('Could you give me a little discount?') nè!"
+        },
+        {
+          "label": "Which one is better quality?",
+          "sub": "Cái nào chất lượng tốt hơn ạ?",
+          "speak_en": "Which one is better quality?",
+          "correct": false,
+          "wrong_msg": "Leo vừa hỏi chất lượng xong rồi — chọn câu xin giảm giá nhẹ nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b06_leo_discount",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "text_en": "Awesome! If I buy two boxes, could you give me a little discount?",
+      "text_vi": "Tuyệt quá! Nếu cháu mua hai hộp, dì bớt cho cháu một chút được không ạ?",
+      "voice_en": "assets/audio/ep04_2/b04_leo_discount.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_tu_card"
+    },
+    {
+      "id": "b07_tu_card",
+      "type": "dialogue",
+      "speaker": "vendor_tu_saigon",
+      "speaker_label": "Dì Tư · Chủ Sạp Chợ Bến Thành",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "text_en": "Sure, ten percent off for you! You can pay by card, and I'll wrap it as a gift!",
+      "text_vi": "Được luôn, giảm 10% cho {{call}} và Leo! Trả bằng thẻ được nhé, dì gói lại thành quà đẹp cho!",
+      "voice_en": "assets/audio/ep04_2/b05_tu_card.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎁 Giảm 10% & Gói Quà!",
+      "next": "b08_choice_wrap"
+    },
+    {
+      "id": "b08_choice_wrap",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} thanh toán thẻ với Dì Tư",
+      "location_badge": "Gian Hàng Đặc Sản · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_stall.webp?v=12.0.2",
+      "prompt": "Dì Tư đã giảm hẳn 10%! {{call}} chốt khâu thanh toán hoặc nhờ dì gói quà thật đẹp nhé:",
+      "options": [
+        {
+          "label": "Can I pay by card?",
+          "sub": "Quẹt thẻ cho tiện: Cháu thanh toán bằng thẻ được không ạ?",
+          "speak_en": "Can I pay by card?",
+          "set_flag": {
+            "benthanh_checkout": "card"
+          },
+          "next": "b09_stamp"
+        },
+        {
+          "label": "Please wrap it as a gift.",
+          "sub": "Mang tặng người thân: Dì gói lại như hộp quà giúp cháu nhé!",
+          "speak_en": "Please wrap it as a gift.",
+          "set_flag": {
+            "benthanh_checkout": "gift_wrap"
+          },
+          "next": "b09_stamp"
+        }
+      ],
+      "branch_choice": true,
+      "is_story_branch": true
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Bài 4.2 · Chợ Bến Thành",
+      "bg": "assets/images/backgrounds/bg_saigon_benthanh_outside.webp?v=12.0.2",
+      "text_vi": "Mua sắm cực khéo {{call}} ơi! {{call}} vừa nắm gọn bộ câu so sánh chất lượng, hỏi cỡ nhỏ hơn, xin giảm giá, trả thẻ và nhờ gói quà rồi. Nhận Con Dấu Chợ Bến Thành rồi mai sớm mình xuôi về Chợ Nổi Cái Răng nhé!",
+      "grammar_tip": "Mẹo nhớ nhanh: So sánh chất lượng dùng 'Which one is better quality?' · Xin giảm giá dùng 'Could you give me a little discount?' · Thanh toán dùng 'pay by card' / 'pay in cash'.",
+      "set_flag": {
+        "completed_ep04_2_benthanh_market": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Do you have a smaller size?",
+      "vi": "Cô có cỡ nhỏ hơn không ạ?"
+    },
+    {
+      "en": "Which one is better quality?",
+      "vi": "Cái nào chất lượng tốt hơn ạ?"
+    },
+    {
+      "en": "Can I pay by card?",
+      "vi": "Mình trả bằng thẻ được không?"
+    },
+    {
+      "en": "Could you give me a little discount?",
+      "vi": "Cô bớt cho cháu một chút được không ạ?"
+    },
+    {
+      "en": "Please wrap it as a gift.",
+      "vi": "Nhờ cô gói lại làm quà giúp cháu nhé."
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_benthanh",
+    "name": "Con Dấu Chợ Bến Thành",
+    "subtitle": "Hoàn thành Bài 4.2 · Mặc Cả & Chọn Quà Miền Nam"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "vendor_tu_saigon",
+      "label": "Dì Tư"
+    }
+  ]
+}

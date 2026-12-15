@@ -1,0 +1,306 @@
+{
+  "id": "ep08_2_sapa_weather",
+  "city": "Sa Pa",
+  "title": "Hỏi Thời Tiết & Săn Mây Sáng",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_sapa_cloud_lookout.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/sapa_guide_pao.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What is the weather like today?",
+      "phonetic": "Quót i-z đơ que-đơ lai-k tư-đây?",
+      "vi": "Thời tiết hôm nay thế nào ạ?",
+      "tip": "Câu hỏi thời tiết chuẩn mực và tự nhiên nhất trong tiếng Anh hàng ngày — dùng ở đâu cũng được!"
+    },
+    {
+      "en": "Is it going to rain later?",
+      "phonetic": "I-z ít gâu-ing tu rây-n lây-tơ?",
+      "vi": "Lát nữa trời có mưa không ạ?",
+      "tip": "'Is it going to + động từ?' dùng để hỏi dự đoán gần ('rain later' = lát nữa mưa)."
+    },
+    {
+      "en": "How cold is it this morning?",
+      "phonetic": "Hao câu-đ i-z ít đít-x mo-ning?",
+      "vi": "Sáng nay trời lạnh cỡ bao nhiêu độ ạ?",
+      "tip": "'How cold / hot is it?' = Trời lạnh / nóng cỡ nào? Rất dễ dùng khi đi du lịch vùng núi hoặc biển."
+    },
+    {
+      "en": "When is the best time to see the clouds?",
+      "phonetic": "Quen i-z đơ bé-xt tai-m tu xi đơ k-lao-đ-z?",
+      "vi": "Lúc nào là đẹp nhất để ngắm biển mây ạ?",
+      "tip": "'When is the best time to...?' = Lúc nào là thời điểm đẹp nhất để...? (see the sunrise, visit the market...)."
+    },
+    {
+      "en": "The morning view is amazing!",
+      "phonetic": "Đơ mo-ning viu i-z ơ-mây-zing!",
+      "vi": "Khung cảnh buổi sáng đẹp tuyệt vời luôn!",
+      "tip": "'View' = khung cảnh / tầm nhìn; 'amazing' = tuyệt vời, ấn tượng cực mạnh."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi thời tiết hôm nay thế nào:",
+      "target_en": "What is the weather like today?",
+      "options": [
+        {
+          "en": "What is the weather like today?",
+          "vi": "Thời tiết hôm nay thế nào ạ?",
+          "correct": true
+        },
+        {
+          "en": "Is it going to rain later?",
+          "vi": "Lát nữa trời có mưa không ạ?",
+          "correct": false
+        },
+        {
+          "en": "How cold is it this morning?",
+          "vi": "Sáng nay trời lạnh cỡ bao nhiêu độ ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi dự báo mưa: 'Lát nữa trời có mưa không ạ?'",
+      "target_tokens": [
+        "Is",
+        "it",
+        "going",
+        "to",
+        "rain",
+        "later?"
+      ],
+      "distractors": [
+        "clouds"
+      ],
+      "translation_vi": "Lát nữa trời có mưa không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_catcat_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 8 Sa Pa",
+      "location_badge": "Season 2 · Bản Cát Cát",
+      "bg": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+      "text_vi": "Sáng sớm ở Bản Cát Cát yên bình quá {{call}} ơi! Tiếng suối chảy róc rách bên guồng nước tre, nắng bình minh bắt đầu ló dạng sau dãy núi xanh rì. Tụi mình gặp Anh Páo — hướng dẫn viên bản địa thân thiện — để hỏi thời tiết hôm nay và tìm đài ngắm biển mây đẹp nhất nhé!",
+      "next": "b02_pao_morning"
+    },
+    {
+      "id": "b02_pao_morning",
+      "type": "dialogue",
+      "speaker": "sapa_guide_pao",
+      "speaker_label": "Anh Páo · Hướng Dẫn Viên Bản Cát Cát",
+      "location_badge": "Bản Cát Cát · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+      "text_en": "Good morning! Welcome to Cat Cat Village. Ready to see the morning clouds?",
+      "text_vi": "Chào buổi sáng {{call}} và Mia tới Bản Cát Cát! Sẵn sàng đi săn mây sáng chưa nào?",
+      "voice_en": "assets/audio/ep08_2/b01_pao_morning.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌄 Săn Mây Cát Cát!",
+      "next": "b03_choice_weather"
+    },
+    {
+      "id": "b03_choice_weather",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi thời tiết hôm nay thế nào",
+      "location_badge": "Bản Cát Cát · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+      "prompt": "Trước khi đi bộ lên đài ngắm mây, {{call}} hỏi Anh Páo xem thời tiết hôm nay thế nào nhé:",
+      "options": [
+        {
+          "label": "What is the weather like today?",
+          "sub": "Thời tiết hôm nay thế nào ạ?",
+          "speak_en": "What is the weather like today?",
+          "correct": true,
+          "explain": "Chuẩn không cần chỉnh! 'What is the weather like today?' là câu mở đầu cuộc trò chuyện cực kỳ tự nhiên ở mọi nơi.",
+          "next": "b04_mia_weather"
+        },
+        {
+          "label": "The morning view is amazing!",
+          "sub": "Khung cảnh buổi sáng đẹp tuyệt vời luôn!",
+          "speak_en": "The morning view is amazing!",
+          "correct": false,
+          "wrong_msg": "Mình chưa lên đài ngắm mây đâu — hỏi thời tiết hôm nay trước nhé!"
+        },
+        {
+          "label": "When is the best time to see the clouds?",
+          "sub": "Lúc nào là đẹp nhất để ngắm biển mây ạ?",
+          "speak_en": "When is the best time to see the clouds?",
+          "correct": false,
+          "wrong_msg": "Hỏi thời tiết hôm nay thế nào trước để xem có mưa không nha!"
+        }
+      ]
+    },
+    {
+      "id": "b04_mia_weather",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Bản Cát Cát · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+      "text_en": "Good morning! What is the weather like today? Is it going to rain later?",
+      "text_vi": "Chào anh! Thời tiết hôm nay thế nào ạ? Lát nữa trời có mưa không ạ?",
+      "voice_en": "assets/audio/ep08_2/b02_mia_weather.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04b_choice_rain_cold"
+    },
+    {
+      "id": "b04b_choice_rain_cold",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi thời tiết cùng Anh Páo",
+      "location_badge": "Bản Cát Cát · Sa Pa",
+      "prompt": "Sương mù Sa Pa dày đẹp quá! {{call}} hỏi thêm Anh Páo để chuẩn bị áo mưa hay áo ấm nhé (cả 2 đều chuẩn):",
+      "options": [
+        {
+          "label": "Is it going to rain later?",
+          "sub": "Lát nữa trời có mưa không anh?",
+          "speak_en": "Is it going to rain later?",
+          "correct": true,
+          "next": "b05_pao_forecast"
+        },
+        {
+          "label": "How cold is it this morning?",
+          "sub": "Sáng nay trời lạnh khoảng bao nhiêu độ ạ?",
+          "speak_en": "How cold is it this morning?",
+          "correct": true,
+          "next": "b05_pao_forecast"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2"
+    },
+    {
+      "id": "b05_pao_forecast",
+      "type": "dialogue",
+      "speaker": "sapa_guide_pao",
+      "speaker_label": "Anh Páo · Hướng Dẫn Viên Bản Cát Cát",
+      "location_badge": "Bản Cát Cát · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+      "text_en": "No rain today! It is about fifteen degrees this morning, and the sky will be sunny soon.",
+      "text_vi": "Hôm nay không mưa đâu! Sáng nay khoảng mười lăm độ, lát nữa trời sẽ nắng đẹp ngay thôi.",
+      "voice_en": "assets/audio/ep08_2/b03_pao_forecast.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "☀️ 15°C Trời Trong Xanh!",
+      "next": "b06_choice_clouds"
+    },
+    {
+      "id": "b06_choice_clouds",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi lúc nào đẹp nhất để ngắm biển mây",
+      "location_badge": "Bản Cát Cát · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_catcat_village.webp?v=12.0.2",
+      "prompt": "Trời đẹp quá trời! {{call}} hỏi Anh Páo xem lúc nào là thời điểm đẹp nhất để ngắm biển mây nhé:",
+      "options": [
+        {
+          "label": "When is the best time to see the clouds?",
+          "sub": "Lúc nào là đẹp nhất để ngắm biển mây ạ?",
+          "speak_en": "When is the best time to see the clouds?",
+          "correct": true,
+          "explain": "Tuyệt vời! 'When is the best time to...?' dùng để hỏi giờ vàng đi ngắm cảnh ở bất kỳ địa điểm du lịch nào.",
+          "next": "b07_mia_clouds"
+        },
+        {
+          "label": "Is it going to rain later?",
+          "sub": "Lát nữa trời có mưa không ạ?",
+          "speak_en": "Is it going to rain later?",
+          "correct": false,
+          "wrong_msg": "Anh Páo vừa báo hôm nay không mưa rồi — giờ hỏi lúc nào ngắm mây đẹp nhất nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_mia_clouds",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Đài Ngắm Mây · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_cloud_lookout.webp?v=12.0.2",
+      "text_en": "That sounds great! When is the best time to see the clouds?",
+      "text_vi": "Nghe tuyệt quá! Lúc nào là đẹp nhất để ngắm biển mây ạ?",
+      "voice_en": "assets/audio/ep08_2/b04_mia_clouds.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_pao_view"
+    },
+    {
+      "id": "b08_pao_view",
+      "type": "dialogue",
+      "speaker": "sapa_guide_pao",
+      "speaker_label": "Anh Páo · Hướng Dẫn Viên Bản Cát Cát",
+      "location_badge": "Đài Ngắm Mây · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_cloud_lookout.webp?v=12.0.2",
+      "text_en": "Right now! Follow this path to the wooden deck. The morning view is amazing!",
+      "text_vi": "Ngay lúc này luôn {{call}} ơi! Đi theo lối gỗ này ra sàn ngắm cảnh — biển mây sáng nay đẹp tuyệt!",
+      "voice_en": "assets/audio/ep08_2/b05_pao_view.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Biển Mây Bình Minh!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Sa Pa",
+      "location_badge": "Hoàn Thành Bài 8.2 · Bản Cát Cát",
+      "bg": "assets/images/backgrounds/bg_sapa_cloud_lookout.webp?v=12.0.2",
+      "text_vi": "Biển mây trắng bồng bềnh dưới ánh nắng vàng đẹp nức lòng luôn {{call}} ơi! Bạn đã nắm gọn bộ câu hỏi thời tiết, dự báo mưa và giờ đẹp ngắm cảnh rồi — nhận ngay Con Dấu Bản Mây nhé!",
+      "grammar_tip": "Combo hỏi thời tiết: 'What is the weather like today?' · 'Is it going to rain later?' · 'When is the best time to see the clouds?'",
+      "set_flag": {
+        "completed_ep08_2_sapa_weather": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What is the weather like today?",
+      "vi": "Thời tiết hôm nay thế nào ạ?"
+    },
+    {
+      "en": "Is it going to rain later?",
+      "vi": "Lát nữa trời có mưa không ạ?"
+    },
+    {
+      "en": "How cold is it this morning?",
+      "vi": "Sáng nay trời lạnh cỡ bao nhiêu độ ạ?"
+    },
+    {
+      "en": "When is the best time to see the clouds?",
+      "vi": "Lúc nào là đẹp nhất để ngắm biển mây ạ?"
+    },
+    {
+      "en": "The morning view is amazing!",
+      "vi": "Khung cảnh buổi sáng đẹp tuyệt vời luôn!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_sapa_cloud",
+    "name": "Con Dấu Bản Mây",
+    "subtitle": "Season 2 · Bài 8.2 Bản Cát Cát"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "sapa_guide_pao",
+      "label": "Anh Páo"
+    }
+  ]
+}

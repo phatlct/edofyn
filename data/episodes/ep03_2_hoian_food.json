@@ -1,0 +1,303 @@
+{
+  "id": "ep03_2_hoian_food",
+  "city": "Tiệm Cao Lầu & Bánh Mì",
+  "title": "Bữa Tối Phố Cổ",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hoian_dinner_table.webp?v=12.0.2",
+    "assets/images/npcs/chef_ba_hoian.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What is your specialty here?",
+      "phonetic": "Quót iz do x-pé-sồ-ti hia?",
+      "vi": "Món đặc sản ở đây là gì ạ?",
+      "tip": "'Specialty' = món đặc sản tủ của quán; hỏi câu này ở bất cứ nhà hàng nào trên thế giới cũng cực ghi điểm!"
+    },
+    {
+      "en": "I'd like a bowl of Cao Lau.",
+      "phonetic": "Ai-đ lai-k ơ bâu ợp Cao Lầu.",
+      "vi": "Cho mình một tô Cao Lầu nhé.",
+      "tip": "'I'd like a bowl of...' = Cho mình một tô... (lịch sự hơn 'I want')."
+    },
+    {
+      "en": "Extra herbs, please!",
+      "phonetic": "Éc-x-tra hớp-z, pli-z!",
+      "vi": "Cho thêm rau thơm nhé!",
+      "tip": "'Extra + món' dùng để xin thêm bất cứ thứ gì (extra ice, extra sauce, extra herbs)."
+    },
+    {
+      "en": "No chili for me, please.",
+      "phonetic": "Nâu chí-li pho mi, pli-z.",
+      "vi": "Đừng bỏ ớt cho mình nhé.",
+      "tip": "'No + nguyên liệu + for me, please' là mẫu câu siêu gọn để dặn quán bỏ bớt ớt, hành, đá..."
+    },
+    {
+      "en": "Could we have the bill, please?",
+      "phonetic": "Cút qui hév đơ biu, pli-z?",
+      "vi": "Cho tụi mình xin hóa đơn nhé?",
+      "tip": "Ở Mỹ hay dùng 'the check', ở Anh/Úc hay dùng 'the bill' — câu này dùng ở đâu cũng hiểu và rất lịch sự!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi món đặc sản của quán:",
+      "target_en": "What is your specialty here?",
+      "options": [
+        {
+          "en": "What is your specialty here?",
+          "vi": "Món đặc sản ở đây là gì ạ?",
+          "correct": true
+        },
+        {
+          "en": "Could we have the bill, please?",
+          "vi": "Cho tụi mình xin hóa đơn nhé?",
+          "correct": false
+        },
+        {
+          "en": "No chili for me, please.",
+          "vi": "Đừng bỏ ớt cho mình nhé.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để gọi tính tiền thật lịch sự: 'Cho tụi mình xin hóa đơn nhé?'",
+      "target_tokens": [
+        "Could",
+        "we",
+        "have",
+        "the",
+        "bill,",
+        "please?"
+      ],
+      "distractors": [
+        "chili"
+      ],
+      "translation_vi": "Cho tụi mình xin hóa đơn nhé?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_caolau_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Tiệm Cao Lầu & Bánh Mì · Phố Cổ Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+      "text_vi": "Dạo phố đèn lồng xong bụng đói meo rồi {{call}} ơi! Mùi thịt xá xíu, bánh mì nóng giòn và nước dùng Cao Lầu thơm nức cả góc phố. Cô Ba chủ quán đang vẫy tay mời chúng ta vào bàn kìa!",
+      "next": "b02_ba_welcome"
+    },
+    {
+      "id": "b02_ba_welcome",
+      "type": "dialogue",
+      "speaker": "chef_ba_hoian",
+      "speaker_label": "Cô Ba · Chủ Tiệm Cao Lầu",
+      "location_badge": "Tiệm Cao Lầu & Bánh Mì Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+      "text_en": "Good evening! Hungry after walking? What would you like for dinner?",
+      "text_vi": "Chào buổi tối {{call}} và Leo! Đi bộ xong đói bụng rồi phải không? Hai cháu muốn ăn gì cho bữa tối nào?",
+      "voice_en": "assets/audio/ep03_2/b01_ba_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍜 Cao Lầu Nóng Hổi!",
+      "next": "b02b_choice_specialty"
+    },
+    {
+      "id": "b02b_choice_specialty",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Cô Ba hỏi tối nay ăn gì. {{call}} mở lời hỏi món đặc sản nổi tiếng nhất của quán nhé:",
+      "options": [
+        {
+          "label": "What is your specialty here?",
+          "sub": "Món đặc sản ở đây là gì ạ?",
+          "speak_en": "What is your specialty here?",
+          "correct": true,
+          "next": "b03_leo_spec"
+        },
+        {
+          "label": "Could we have the bill, please?",
+          "sub": "Cho tụi cháu xin hóa đơn ạ?",
+          "speak_en": "Could we have the bill, please?",
+          "correct": false,
+          "wrong_msg": "Haha, mình mới ngồi vào bàn chưa gọi món mà {{call}}! Hỏi món đặc sản ('What is your specialty here?') trước nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+      "location_badge": "Tiệm Cao Lầu & Bánh Mì Hội An"
+    },
+    {
+      "id": "b03_leo_spec",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Tiệm Cao Lầu & Bánh Mì Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+      "text_en": "Everything smells amazing! What is your specialty here?",
+      "text_vi": "Món nào cũng thơm nức mũi luôn! Món đặc sản ở đây là gì ạ?",
+      "voice_en": "assets/audio/ep03_2/b02_leo_spec.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_ba_caolau"
+    },
+    {
+      "id": "b04_ba_caolau",
+      "type": "dialogue",
+      "speaker": "chef_ba_hoian",
+      "speaker_label": "Cô Ba · Chủ Tiệm Cao Lầu",
+      "location_badge": "Tiệm Cao Lầu & Bánh Mì Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+      "text_en": "Our famous Cao Lau noodles and crispy banh mi! Do you eat spicy food?",
+      "text_vi": "Mì Cao Lầu trứ danh và bánh mì giòn rụm nhà cô đó! {{call}} và Leo có ăn được đồ cay không?",
+      "voice_en": "assets/audio/ep03_2/b03_ba_caolau.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_order"
+    },
+    {
+      "id": "b05_choice_order",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} gọi món với Cô Ba",
+      "location_badge": "Tiệm Cao Lầu & Bánh Mì Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_caolau_shop.webp?v=12.0.2",
+      "prompt": "Cô Ba hỏi khẩu vị ăn Cao Lầu! {{call}} chọn kiểu dặn riêng theo đúng gu của mình nhé:",
+      "options": [
+        {
+          "label": "No chili for me, please.",
+          "sub": "Không ăn cay: Đừng bỏ ớt cho cháu nhé ạ.",
+          "speak_en": "No chili for me, please.",
+          "set_flag": {
+            "caolau_taste": "no_chili"
+          },
+          "next": "b06_leo_order"
+        },
+        {
+          "label": "Extra herbs, please!",
+          "sub": "Mê rau sống Hội An: Cho cháu thêm nhiều rau thơm ạ!",
+          "speak_en": "Extra herbs, please!",
+          "set_flag": {
+            "caolau_taste": "extra_herbs"
+          },
+          "next": "b06_leo_order"
+        }
+      ],
+      "branch_choice": true,
+      "is_story_branch": true
+    },
+    {
+      "id": "b06_leo_order",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Bàn Ăn Bên Sông Hoài · Đêm Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_dinner_table.webp?v=12.0.2",
+      "text_en": "I'd like a bowl of Cao Lau with extra herbs, please! No chili for me.",
+      "text_vi": "Cho cháu một tô Cao Lầu thêm nhiều rau thơm nhé! Đừng bỏ ớt cho cháu ạ.",
+      "voice_en": "assets/audio/ep03_2/b04_leo_order.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥖 Bánh Mì & Trà Mót!",
+      "next": "b07_ba_enjoy"
+    },
+    {
+      "id": "b07_ba_enjoy",
+      "type": "dialogue",
+      "speaker": "chef_ba_hoian",
+      "speaker_label": "Cô Ba · Chủ Tiệm Cao Lầu",
+      "location_badge": "Bàn Ăn Bên Sông Hoài · Đêm Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_dinner_table.webp?v=12.0.2",
+      "text_en": "Coming right up! Enjoy your warm Hoi An dinner!",
+      "text_vi": "Có ngay đây! Chúc {{call}} và Leo ăn bữa tối Hội An thật ấm bụng nhé!",
+      "voice_en": "assets/audio/ep03_2/b05_ba_enjoy.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_choice_bill"
+    },
+    {
+      "id": "b08_choice_bill",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} gọi tính tiền sau bữa tối",
+      "location_badge": "Bàn Ăn Bên Sông Hoài · Đêm Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_dinner_table.webp?v=12.0.2",
+      "prompt": "Ăn no căng bụng rồi! {{call}} gọi Cô Ba xin hóa đơn thanh toán nào:",
+      "options": [
+        {
+          "label": "Could we have the bill, please?",
+          "sub": "Cho tụi mình xin hóa đơn nhé?",
+          "speak_en": "Could we have the bill, please?",
+          "correct": true,
+          "explain": "Tuyệt vời! 'Could we have the bill, please?' là câu tính tiền lịch sự chuẩn bản xứ.",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "What is your specialty here?",
+          "sub": "Món đặc sản ở đây là gì ạ?",
+          "speak_en": "What is your specialty here?",
+          "correct": false,
+          "wrong_msg": "Mình ăn xong rồi, giờ cần xin hóa đơn ('Could we have the bill, please?') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Bài 3.2 · Tiệm Cao Lầu & Bánh Mì",
+      "bg": "assets/images/backgrounds/bg_hoian_dinner_table.webp?v=12.0.2",
+      "text_vi": "No nê quá {{call}} ơi! Từ giờ đi ăn quán ở đâu {{call}} cũng tự tin hỏi đặc sản, gọi thêm rau, dặn bớt ớt và xin hóa đơn cực mượt rồi. Nhận ngay Con Dấu Cao Lầu để chuẩn bị thẳng tiến Đại Nội Huế nhé!",
+      "grammar_tip": "Mẹo nhớ nhanh: Xin thêm dùng 'Extra + món, please!' · Bỏ bớt dùng 'No + món + for me, please.' · Tính tiền lịch sự dùng 'Could we have the bill, please?'",
+      "set_flag": {
+        "completed_ep03_2_hoian_food": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What is your specialty here?",
+      "vi": "Món đặc sản ở đây là gì ạ?"
+    },
+    {
+      "en": "I'd like a bowl of Cao Lau.",
+      "vi": "Cho mình một tô Cao Lầu nhé."
+    },
+    {
+      "en": "Extra herbs, please!",
+      "vi": "Cho thêm rau thơm nhé!"
+    },
+    {
+      "en": "No chili for me, please.",
+      "vi": "Đừng bỏ ớt cho mình nhé."
+    },
+    {
+      "en": "Could we have the bill, please?",
+      "vi": "Cho tụi mình xin hóa đơn nhé?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_caolau",
+    "name": "Con Dấu Cao Lầu",
+    "subtitle": "Hoàn thành Bài 3.2 · Bữa Tối Phố Cổ Hội An"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "chef_ba_hoian",
+      "label": "Cô Ba"
+    }
+  ]
+}

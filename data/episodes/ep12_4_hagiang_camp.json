@@ -1,0 +1,385 @@
+{
+  "id": "ep12_4_hagiang_camp",
+  "city": "Hà Giang",
+  "title": "Bài 12.4 · Đêm Lửa Trại Đồng Văn",
+  "level": 4,
+  "ambient": "mountain_mist",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "hagiang_host_may",
+      "label": "Chị Mây"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_hagiang_dongvan_quarter.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hagiang_dongvan_quarter.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/hagiang_host_may.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_hagiang.webp?v=12.0.2"
+  ],
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đêm Phố Cổ Đồng Văn",
+      "location_badge": "Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_dongvan_quarter.webp?v=12.0.2",
+      "text_vi": "Hoàng hôn buông xuống Phố Cổ Đồng Văn rực ánh đèn lồng đỏ ấm áp. {{call}}, Kenji và Bé Dofyn dừng xe trước sân đá của homestay cổ — nơi Chị Mây chủ nhà đã nhóm sẵn đống lửa trại tí tách và cả cô bạn Emma gặp ở Cổng Trời cũng vừa ghé tới chung vui!",
+      "next": "b02_may_hi"
+    },
+    {
+      "id": "b02_may_hi",
+      "type": "dialogue",
+      "speaker": "hagiang_host_may",
+      "speaker_label": "Chị Mây · Chủ Homestay Đồng Văn",
+      "location_badge": "Sân Đá Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_dongvan_quarter.webp?v=12.0.2",
+      "text_en": "Welcome to Dong Van Old Quarter! Come warm your hands by the fire. Even your friend Emma from Heaven's Gate just arrived!",
+      "text_vi": "Chào mừng đến Phố Cổ Đồng Văn! Lại sưởi ấm tay bên bếp lửa đi mọi người. Ngay cả bạn Emma gặp ở Cổng Trời cũng vừa tới rồi kìa!",
+      "next": "b03_choice_thanks",
+      "voice_en": "assets/audio/ep12_4/b01_may_hi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b03_choice_thanks",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Sân Đá Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_dongvan_quarter.webp?v=12.0.2",
+      "options": [
+        {
+          "label": "Thanks for hosting such a cozy campfire!",
+          "sub": "Cảm ơn chị đã tổ chức một buổi lửa trại thật ấm cúng!",
+          "speak_en": "Thanks for hosting such a cozy campfire!",
+          "correct": true,
+          "next": "b04_may_welcome"
+        },
+        {
+          "label": "Can we rent two motorbikes here?",
+          "sub": "Tụi mình thuê hai chiếc xe máy ở đây được không?",
+          "speak_en": "Can we rent two motorbikes here?",
+          "correct": false,
+          "wrong_msg": "Câu đó là hỏi thuê xe máy ở bài 12.1 rồi! Mình chọn câu cảm ơn Chị Mây tổ chức lửa trại ấm cúng ('Thanks for hosting such a cozy campfire!') nha!"
+        }
+      ],
+      "prompt": "Gió cao nguyên se lạnh mà thấy bếp lửa ấm rực thế này thích quá! {{call}} cảm ơn Chị Mây đã tổ chức buổi lửa trại ấm cúng nhé:"
+    },
+    {
+      "id": "b04_may_welcome",
+      "type": "dialogue",
+      "speaker": "hagiang_host_may",
+      "speaker_label": "Chị Mây · Chủ Homestay Đồng Văn",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_en": "My pleasure! After riding all those mountain passes, nothing beats crackling firewood and crisp highland stars. How do you feel reaching the northern tip of Vietnam?",
+      "text_vi": "Không có chi! Sau khi vượt qua bao nhiêu cung đèo, chẳng gì tuyệt bằng tiếng củi cháy tí tách dưới bầu trời sao cao nguyên. Cảm giác chạm tới cực Bắc Việt Nam thế nào?",
+      "next": "b05_choice_journey",
+      "voice_en": "assets/audio/ep12_4/b02_may_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b05_choice_journey",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "options": [
+        {
+          "label": "What a wonderful end to our journey!",
+          "sub": "Thật là một cái kết tuyệt vời cho hành trình của tụi mình!",
+          "speak_en": "What a wonderful end to our journey!",
+          "correct": true,
+          "next": "b06_kenji_proud"
+        },
+        {
+          "label": "Please fill up the tank!",
+          "sub": "Làm ơn đổ đầy bình xăng giúp con!",
+          "speak_en": "Please fill up the tank!",
+          "correct": false,
+          "wrong_msg": "Đang ngồi lửa trại chill mà kêu đổ xăng là Kenji bật cười đó! Chọn câu cảm thán 'What a wonderful end to our journey!' nha!"
+        }
+      ],
+      "prompt": "Nhìn lại 12 chặng đường xuyên Việt từ Hà Nội tới tận cực Bắc Hà Giang thật xúc động! {{call}} đáp lời Chị Mây nhé:"
+    },
+    {
+      "id": "b06_kenji_proud",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Xuyên Việt",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_en": "Seriously! From our very first pho bowl in Hanoi all the way to Ninh Binh, Da Nang, Mui Ne, and now Ha Giang, we made it across all of Vietnam!",
+      "text_vi": "Thật sự luôn! Từ tô phở đầu tiên ở Hà Nội cho tới Ninh Bình, Đà Nẵng, Mũi Né và giờ là Hà Giang, tụi mình đã đi trọn một vòng Việt Nam rồi!",
+      "next": "b07_dofyn_campfire",
+      "voice_en": "assets/audio/ep12_4/b06_kenji_proud.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b07_dofyn_campfire",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khán Giả Nhí Bên Lửa Trại",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_vi": "Nghe Kenji nhắc lại 12 chặng, Bé Dofyn mặc áo thổ cẩm nhỏ xíu ngồi trong lòng {{call}} liền vỗ tay bôm bốp, mắt tròn xoe phản chiếu ánh lửa bập bùng rồi chỉ tay lên dải Ngân Hà lấp lánh trên đỉnh núi đá!",
+      "next": "b08_may_activity"
+    },
+    {
+      "id": "b08_may_activity",
+      "type": "dialogue",
+      "speaker": "hagiang_host_may",
+      "speaker_label": "Chị Mây · Chủ Homestay Đồng Văn",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_en": "Baby Dofyn loves the campfire! I have fresh highland sweet corn ready to roast, and my guitar is tuned. How should we kick off tonight's celebration?",
+      "text_vi": "Bé Dofyn thích lửa trại quá kìa! Chị có sẵn ngô ngọt cao nguyên tươi để nướng, đàn guitar cũng lên dây xong rồi. Mình mở màn đêm tiệc tối nay bằng gì nào?",
+      "next": "b09_branch_night",
+      "voice_en": "assets/audio/ep12_4/b03_may_activity.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b09_branch_night",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "options": [
+        {
+          "label": "Let's roast sweet corn by the fire!",
+          "sub": "Tụi mình nướng ngô ngọt bên bếp lửa đi!",
+          "speak_en": "Let's roast sweet corn by the fire!",
+          "next": "b10a_may_corn"
+        },
+        {
+          "label": "Let's sing a song under the stars!",
+          "sub": "Tụi mình cùng hát một bài dưới bầu trời sao đi!",
+          "speak_en": "Let's sing a song under the stars!",
+          "next": "b10b_may_sing"
+        }
+      ],
+      "branch_choice": true,
+      "prompt": "Đêm chia tay Season 3 ở Đồng Văn, {{call}} muốn mở màn bằng hoạt động nào trước? (Chọn cả hai hướng đều học được câu cực hay!)"
+    },
+    {
+      "id": "b10a_may_corn",
+      "type": "dialogue",
+      "speaker": "hagiang_host_may",
+      "speaker_label": "Chị Mây · Nướng Ngô Cao Nguyên",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_en": "Smell that smoky highland corn! Turn the skewers slowly over the glowing embers. Nothing tastes sweeter on a chilly Dong Van night!",
+      "text_vi": "Nghe mùi ngô cao nguyên thơm mùi khói chưa! Xoay xiên ngô chậm rãi trên than hồng nhé. Không gì ngọt bằng trong đêm Đồng Văn se lạnh đâu!",
+      "next": "b11_kenji_english",
+      "voice_en": "assets/audio/ep12_4/b04a_may_corn.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b10b_may_sing",
+      "type": "dialogue",
+      "speaker": "hagiang_host_may",
+      "speaker_label": "Chị Mây · Đàn Guitar Dưới Sao",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_en": "Yes! Let's strum a warm acoustic melody together while the Milky Way sparkles right above the limestone peaks!",
+      "text_vi": "Tuyệt luôn! Mình cùng dạo một giai điệu acoustic ấm áp trong khi dải Ngân Hà lấp lánh ngay trên những đỉnh núi đá vôi nhé!",
+      "next": "b11_kenji_english",
+      "voice_en": "assets/audio/ep12_4/b04b_may_sing.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b11_kenji_english",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Nhìn Lại Hành Trình Tiếng Anh",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_en": "You know what amazed me most across twelve stops? Watching you order food, bargain, surf, rent bikes, and make international friends in English without even hesitating!",
+      "text_vi": "Biết điều gì làm mình bất ngờ nhất qua 12 chặng không? Là nhìn bạn gọi món, trả giá, lướt ván, thuê xe và kết bạn quốc tế bằng tiếng Anh mà chẳng còn ngập ngừng chút nào nữa!",
+      "next": "b12_choice_confident",
+      "voice_en": "assets/audio/ep12_4/b07_kenji_english.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b12_choice_confident",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "options": [
+        {
+          "label": "I feel so much more confident in English now!",
+          "sub": "Giờ mình cảm thấy tự tin hơn rất nhiều khi nói tiếng Anh rồi!",
+          "speak_en": "I feel so much more confident in English now!",
+          "correct": true,
+          "next": "b13_may_toast"
+        },
+        {
+          "label": "Could you check the back tire pressure?",
+          "sub": "Chú kiểm tra áp suất lốp sau giúp con được không ạ?",
+          "speak_en": "Could you check the back tire pressure?",
+          "correct": false,
+          "wrong_msg": "Xe dựng yên bên hiên rồi! Chọn câu chia sẻ sự tự tin tiếng Anh ('I feel so much more confident in English now!') nhé!"
+        }
+      ],
+      "prompt": "Từ những câu chào đầu tiên ở Level 0 đến nay đã nói chuyện tự nhiên suốt 50 bài! {{call}} chia sẻ cảm nhận tự tin của mình với Kenji và Chị Mây nhé:"
+    },
+    {
+      "id": "b13_may_toast",
+      "type": "dialogue",
+      "speaker": "hagiang_host_may",
+      "speaker_label": "Chị Mây · Nâng Ly Trà Gừng Ấm",
+      "location_badge": "Sân Lửa Trại Dưới Sao · Đồng Văn",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_en": "Raise your warm ginger tea cups! Here's to your confidence, to new friendships, and to every adventure waiting ahead!",
+      "text_vi": "Nâng ly trà gừng nóng lên nào! Chúc cho sự tự tin của bạn, cho những tình bạn mới và cho mọi chuyến phiêu lưu đang chờ phía trước!",
+      "next": "b14_outro",
+      "voice_en": "assets/audio/ep12_4/b05_may_toast.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce"
+    },
+    {
+      "id": "b14_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành 50/50 Bài Xuyên Việt!",
+      "location_badge": "Đêm Lửa Trại Đồng Văn · Grand Finale Season 3",
+      "bg": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+      "text_vi": "Cụng ly trà gừng thật ấm áp! Bé Dofyn giơ bình sữa nhỏ xíu cụng ké cùng {{call}}, Kenji, Chị Mây và Emma rồi cười tít mắt trao Con Dấu Đêm Lửa Trại Đồng Văn! Luyện nhanh 5 câu tổng kết cuối cùng để mở ★ Góc Ôn Tập Chặng 12 Hà Giang và hoàn thành 100% Hành Trình Xuyên Việt nha!"
+    }
+  ],
+  "learn_cards": [
+    {
+      "en": "Thanks for hosting such a cozy campfire!",
+      "phonetic": "Theng-k-x fo hâu-x-ting xắt-ch ơ câu-di kem-fai-ơ!",
+      "vi": "Cảm ơn chị đã tổ chức một buổi lửa trại thật ấm cúng!",
+      "tip": "'Thanks for hosting...' = Cảm ơn vì đã đứng ra tổ chức / tiếp đón rất tự nhiên."
+    },
+    {
+      "en": "What a wonderful end to our journey!",
+      "phonetic": "Quót ơ quăn-đơ-phồ en-đ tu au-ơ giơ-ni!",
+      "vi": "Thật là một cái kết tuyệt vời cho hành trình của tụi mình!",
+      "tip": "Cấu trúc cảm thán 'What a + tính từ + danh từ!' dùng để khen đầy cảm xúc."
+    },
+    {
+      "en": "Let's roast sweet corn by the fire!",
+      "phonetic": "Lét-x râu-x-t x-quít co-n bai đơ fai-ơ!",
+      "vi": "Tụi mình nướng ngô ngọt bên bếp lửa đi!",
+      "tip": "'By the fire' = bên cạnh bếp lửa; 'roast' = nướng trên lửa than."
+    },
+    {
+      "en": "Let's sing a song under the stars!",
+      "phonetic": "Lét-x xinh ơ xoong ăn-đơ đơ x-ta-z!",
+      "vi": "Tụi mình cùng hát một bài dưới bầu trời sao đi!",
+      "tip": "'Under the stars' = dưới bầu trời đầy sao (cụm từ rất thơ khi đi cắm trại)."
+    },
+    {
+      "en": "I feel so much more confident in English now!",
+      "phonetic": "Ai phiu xâu mắt-ch mo kon-fi-đờn-t in Ing-lịt-s nao!",
+      "vi": "Giờ mình cảm thấy tự tin hơn rất nhiều khi nói tiếng Anh rồi!",
+      "tip": "'So much more + tính từ' = hơn rất nhiều (nhấn mạnh sự tiến bộ rõ rệt)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu cảm ơn chủ nhà đã tổ chức buổi lửa trại ấm cúng:",
+      "target_en": "Thanks for hosting such a cozy campfire!",
+      "options": [
+        {
+          "en": "Thanks for hosting such a cozy campfire!",
+          "vi": "Cảm ơn chị đã tổ chức một buổi lửa trại thật ấm cúng!",
+          "correct": true
+        },
+        {
+          "en": "What a wonderful end to our journey!",
+          "vi": "Thật là một cái kết tuyệt vời cho hành trình của tụi mình!",
+          "correct": false
+        },
+        {
+          "en": "Let's roast sweet corn by the fire!",
+          "vi": "Tụi mình nướng ngô ngọt bên bếp lửa đi!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để rủ mọi người: 'Tụi mình cùng hát một bài dưới bầu trời sao đi!'",
+      "target_tokens": [
+        "Let's",
+        "sing",
+        "a",
+        "song",
+        "under",
+        "the",
+        "stars!"
+      ],
+      "distractors": [
+        "corn"
+      ],
+      "translation_vi": "Tụi mình cùng hát một bài dưới bầu trời sao đi!"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu chia sẻ sự tự tin khi nói tiếng Anh rồi chọn đáp án đúng:",
+      "target_en": "I feel so much more confident in English now!",
+      "options": [
+        {
+          "en": "I feel so much more confident in English now!",
+          "vi": "Giờ mình cảm thấy tự tin hơn rất nhiều khi nói tiếng Anh rồi!",
+          "correct": true
+        },
+        {
+          "en": "Let's sing a song under the stars!",
+          "vi": "Tụi mình cùng hát một bài dưới bầu trời sao đi!",
+          "correct": false
+        },
+        {
+          "en": "What a wonderful end to our journey!",
+          "vi": "Thật là một cái kết tuyệt vời cho hành trình của tụi mình!",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Thanks for hosting such a cozy campfire!",
+      "vi": "Cảm ơn chị đã tổ chức một buổi lửa trại thật ấm cúng!"
+    },
+    {
+      "en": "What a wonderful end to our journey!",
+      "vi": "Thật là một cái kết tuyệt vời cho hành trình của tụi mình!"
+    },
+    {
+      "en": "Let's roast sweet corn by the fire!",
+      "vi": "Tụi mình nướng ngô ngọt bên bếp lửa đi!"
+    },
+    {
+      "en": "Let's sing a song under the stars!",
+      "vi": "Tụi mình cùng hát một bài dưới bầu trời sao đi!"
+    },
+    {
+      "en": "I feel so much more confident in English now!",
+      "vi": "Giờ mình cảm thấy tự tin hơn rất nhiều khi nói tiếng Anh rồi!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_hagiang_camp",
+    "name": "Con Dấu Đêm Lửa Trại Đồng Văn",
+    "subtitle": "Chặng 12 · Hà Giang (Bài 12.4 · Grand Finale)"
+  }
+}

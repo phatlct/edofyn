@@ -1,0 +1,399 @@
+{
+  "id": "ep11_4_muine_dunes",
+  "city": "Mũi Né",
+  "title": "Bài 11.4 · Đồi Cát Bay Đón Bình Minh",
+  "level": 4,
+  "ambient": "beach_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "muine_driver_hung",
+      "label": "Chú Hùng"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_muine_dunes_predawn.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_muine_dunes_predawn.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/muine_driver_hung.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_muine.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "This sunrise view takes my breath away!",
+      "phonetic": "Đít-x xăn-rai-z viu tếch-x mai b-rét-th ơ-quây!",
+      "vi": "Cảnh bình minh này đẹp đến nín thở luôn!",
+      "tip": "Thành ngữ khen cảnh siêu tự nhiên: 'take someone's breath away' = đẹp choáng ngợp."
+    },
+    {
+      "en": "I feel so peaceful and energized here!",
+      "phonetic": "Ai fiu sâu píi-x-fồ en én-nơ-giai-z-đ hia!",
+      "vi": "Mình thấy vừa bình yên vừa tràn đầy năng lượng ở đây!",
+      "tip": "Kết hợp 2 tính từ cảm xúc ('peaceful and energized') giúp câu kể cảm xúc sâu sắc hơn."
+    },
+    {
+      "en": "Let's try sliding down the sand dune!",
+      "phonetic": "Lét-x t-rai x-lai-đing đao-n đơ xan-đ đuu-n!",
+      "vi": "Tụi mình thử trượt cát xuống đồi đi!",
+      "tip": "'Try + V-ing' = thử làm một trải nghiệm mới ('try sliding down')."
+    },
+    {
+      "en": "Let's take a sunrise photo together!",
+      "phonetic": "Lét-x tếch ơ xăn-rai-z phâu-tâu tơ-ghé-đơ!",
+      "vi": "Tụi mình chụp một tấm ảnh bình minh cùng nhau đi!",
+      "tip": "'Take a photo together' = chụp ảnh kỷ niệm chung cả nhóm."
+    },
+    {
+      "en": "Next, we're planning to visit Ha Giang!",
+      "phonetic": "Néc-x-t, quia p-lán-ning tu ví-zịt Hà Giang!",
+      "vi": "Tiếp theo, tụi mình dự định sẽ đi Hà Giang!",
+      "tip": "Dùng 'we're planning to + V' để chia sẻ dự định sắp tới cực chuẩn."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu khen cảnh bình minh đẹp đến nín thở:",
+      "target_en": "This sunrise view takes my breath away!",
+      "options": [
+        {
+          "en": "This sunrise view takes my breath away!",
+          "vi": "Cảnh bình minh này đẹp đến nín thở luôn!",
+          "correct": true
+        },
+        {
+          "en": "I feel so peaceful and energized here!",
+          "vi": "Mình thấy vừa bình yên vừa tràn đầy năng lượng ở đây!",
+          "correct": false
+        },
+        {
+          "en": "Next, we're planning to visit Ha Giang!",
+          "vi": "Tiếp theo, tụi mình dự định sẽ đi Hà Giang!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để kể dự định: 'Tiếp theo, tụi mình dự định sẽ đi Hà Giang!'",
+      "target_tokens": [
+        "Next,",
+        "we're",
+        "planning",
+        "to",
+        "visit",
+        "Ha",
+        "Giang!"
+      ],
+      "distractors": [
+        "dune"
+      ],
+      "translation_vi": "Tiếp theo, tụi mình dự định sẽ đi Hà Giang!"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu rủ trượt cát xuống đồi rồi chọn đáp án đúng:",
+      "target_en": "Let's try sliding down the sand dune!",
+      "options": [
+        {
+          "en": "Let's try sliding down the sand dune!",
+          "vi": "Tụi mình thử trượt cát xuống đồi đi!",
+          "correct": true
+        },
+        {
+          "en": "Let's take a sunrise photo together!",
+          "vi": "Tụi mình chụp một tấm ảnh bình minh cùng nhau đi!",
+          "correct": false
+        },
+        {
+          "en": "This sunrise view takes my breath away!",
+          "vi": "Cảnh bình minh này đẹp đến nín thở luôn!",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "This sunrise view takes my breath away!",
+      "vi": "Cảnh bình minh này đẹp đến nín thở luôn!"
+    },
+    {
+      "en": "I feel so peaceful and energized here!",
+      "vi": "Mình thấy vừa bình yên vừa tràn đầy năng lượng ở đây!"
+    },
+    {
+      "en": "Let's try sliding down the sand dune!",
+      "vi": "Tụi mình thử trượt cát xuống đồi đi!"
+    },
+    {
+      "en": "Let's take a sunrise photo together!",
+      "vi": "Tụi mình chụp một tấm ảnh bình minh cùng nhau đi!"
+    },
+    {
+      "en": "Next, we're planning to visit Ha Giang!",
+      "vi": "Tiếp theo, tụi mình dự định sẽ đi Hà Giang!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_muine_dunes",
+    "name": "Con Dấu Bình Minh Đồi Cát Bay",
+    "subtitle": "Chặng 11 · Mũi Né (Bài 11.4)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Rạng Đông Bàu Trắng",
+      "location_badge": "Đồi Cát Trắng Bàu Trắng · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_predawn.webp?v=12.0.2",
+      "text_vi": "5 giờ sáng trời mát rượi, chiếc xe jeep mui trần màu vàng của Chú Hùng đưa {{call}}, Kenji và Bé Dofyn băng qua những triền cát trắng mịn màng lên đỉnh đồi nhìn xuống hồ sen Bàu Trắng phẳng lặng chờ bình minh!",
+      "next": "b02_hung_dawn"
+    },
+    {
+      "id": "b02_hung_dawn",
+      "type": "dialogue",
+      "speaker": "muine_driver_hung",
+      "speaker_label": "Chú Hùng · Tài Xế Xe Jeep Mũi Né",
+      "location_badge": "Đồi Cát Trắng Bàu Trắng · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_predawn.webp?v=12.0.2",
+      "text_en": "We made it right on time! Look at the eastern sky turning pink and gold. The sun is about to rise over the dunes!",
+      "text_vi": "Lên kịp đúng giờ vàng luôn nha mấy đứa! Nhìn chân trời phía đông đang chuyển hồng ánh vàng kìa — mặt trời sắp ló dạng sau đồi cát rồi!",
+      "voice_en": "assets/audio/ep11_4/b01_hung_dawn.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🚙 Lên Đỉnh Đúng Giờ!",
+      "next": "b03_kenji_wow"
+    },
+    {
+      "id": "b03_kenji_wow",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Đồi Cát Trắng Bàu Trắng · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_predawn.webp?v=12.0.2",
+      "text_en": "Whoa, look at those golden ripples across the whole desert! How does it feel seeing a sunrise like this?",
+      "text_vi": "Trời ơi, nhìn những vân cát vàng óng trải dài khắp sa mạc kìa {{call}}! Ngắm bình minh đẹp thế này {{call}} thấy sao?!",
+      "voice_en": "assets/audio/ep11_4/b06_kenji_wow.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b04_choice_breath"
+    },
+    {
+      "id": "b04_choice_breath",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "prompt": "Ánh mặt trời vừa bừng sáng rực rỡ cả triền cát! {{call}} thốt lên khen cảnh đẹp đến nín thở với Kenji và Chú Hùng nhé:",
+      "options": [
+        {
+          "label": "This sunrise view takes my breath away!",
+          "sub": "Cảnh bình minh này đẹp đến nín thở luôn!",
+          "speak_en": "This sunrise view takes my breath away!",
+          "correct": true,
+          "next": "b05_hung_smile"
+        },
+        {
+          "label": "Next, we're planning to visit Ha Giang!",
+          "sub": "Tiếp theo, tụi mình dự định sẽ đi Hà Giang!",
+          "speak_en": "Next, we're planning to visit Ha Giang!",
+          "correct": false,
+          "wrong_msg": "Kenji đang hỏi cảm nhận lúc ngắm bình minh kìa {{call}}! Khen cảnh đẹp đến nín thở ('This sunrise view takes my breath away!') trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b05_hung_smile",
+      "type": "dialogue",
+      "speaker": "muine_driver_hung",
+      "speaker_label": "Chú Hùng · Tài Xế Xe Jeep Mũi Né",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_en": "Haha, I've driven up here a thousand mornings and it still gives me goosebumps! The cool breeze up here wakes you right up, doesn't it?",
+      "text_vi": "Haha, chú chạy lên đây cả ngàn buổi sáng rồi mà lần nào cũng thấy nổi da gà vì đẹp! Gió mát trên đỉnh đồi thổi tỉnh cả người đúng không con?",
+      "voice_en": "assets/audio/ep11_4/b02_hung_smile.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Bình Minh Vàng Óng!",
+      "next": "b06_choice_peaceful"
+    },
+    {
+      "id": "b06_choice_peaceful",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "prompt": "Gió mát rượi và nắng sớm dịu nhẹ dễ chịu quá! {{call}} chia sẻ với Chú Hùng rằng mình thấy vừa bình yên vừa tràn đầy năng lượng nhé:",
+      "options": [
+        {
+          "label": "I feel so peaceful and energized here!",
+          "sub": "Mình thấy vừa bình yên vừa tràn đầy năng lượng ở đây!",
+          "speak_en": "I feel so peaceful and energized here!",
+          "correct": true,
+          "next": "b07_hung_activity"
+        },
+        {
+          "label": "Let's try sliding down the sand dune!",
+          "sub": "Tụi mình thử trượt cát xuống đồi đi!",
+          "speak_en": "Let's try sliding down the sand dune!",
+          "correct": false,
+          "wrong_msg": "Trả lời cảm xúc của mình với Chú Hùng ('I feel so peaceful and energized here!') trước rồi mình chơi trượt cát nha {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b07_hung_activity",
+      "type": "dialogue",
+      "speaker": "muine_driver_hung",
+      "speaker_label": "Chú Hùng · Tài Xế Xe Jeep Mũi Né",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_en": "That's the magic of Mui Ne mornings! Before the sun gets too hot, what do you guys want to do on the dune ridge?",
+      "text_vi": "Đó chính là phép màu của buổi sáng Mũi Né đó! Trước khi nắng lên gắt, mấy đứa muốn chơi trò gì trên đỉnh đồi cát trước nào?",
+      "voice_en": "assets/audio/ep11_4/b03_hung_activity.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_dofyn_sand"
+    },
+    {
+      "id": "b08_dofyn_sand",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chơi Cát Nắng Sớm",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_vi": "Ngồi trên triền cát mịn ấm nhẹ nắng sớm, Bé Dofyn vốc từng nắm cát vàng nhỏ xíu rồi thả rơi lả tả qua kẽ ngón tay, nhìn cát lấp lánh bay trong gió mà cười khanh khách làm cả Chú Hùng lẫn Kenji tan chảy!",
+      "comic_badge": "👶 Dofyn Nghịch Cát Vàng!",
+      "next": "b09_branch_dunes"
+    },
+    {
+      "id": "b09_branch_dunes",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "prompt": "{{call}} chọn hoạt động sáng nay trên Đồi Cát Bay cùng Kenji và Chú Hùng nhé (cả 2 đều đúng!):",
+      "options": [
+        {
+          "label": "Let's try sliding down the sand dune!",
+          "sub": "Tụi mình thử trượt cát xuống đồi đi!",
+          "speak_en": "Let's try sliding down the sand dune!",
+          "next": "b10a_hung_sled"
+        },
+        {
+          "label": "Let's take a sunrise photo together!",
+          "sub": "Tụi mình chụp một tấm ảnh bình minh cùng nhau đi!",
+          "speak_en": "Let's take a sunrise photo together!",
+          "next": "b10b_hung_photo"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b10a_hung_sled",
+      "type": "dialogue",
+      "speaker": "muine_driver_hung",
+      "speaker_label": "Chú Hùng · Tài Xế Xe Jeep Mũi Né",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_en": "Grab these plastic sled boards! Sit back, lift your feet, and whoosh, all the way down the golden slope!",
+      "text_vi": "Cầm ngay hai tấm ván trượt cát này! Ngồi ngả người ra sau, nhấc chân lên rồi vèo một cái trượt thẳng xuống dốc cát vàng óng nha!",
+      "voice_en": "assets/audio/ep11_4/b04a_hung_sled.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_hung_next"
+    },
+    {
+      "id": "b10b_hung_photo",
+      "type": "dialogue",
+      "speaker": "muine_driver_hung",
+      "speaker_label": "Chú Hùng · Tài Xế Xe Jeep Mũi Né",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_en": "Stand right on that bright crest with baby Dofyn! Hand me your phone. I know the exact sunrise angle!",
+      "text_vi": "Đứng ngay sống đồi đón nắng với Bé Dofyn đi! Đưa điện thoại đây chú chụp cho — chú thuộc lòng góc bắt tia nắng bình minh đẹp nhất luôn!",
+      "voice_en": "assets/audio/ep11_4/b04b_hung_photo.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_hung_next"
+    },
+    {
+      "id": "b11_hung_next",
+      "type": "dialogue",
+      "speaker": "muine_driver_hung",
+      "speaker_label": "Chú Hùng · Tài Xế Xe Jeep Mũi Né",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_en": "You guys had an awesome time in Mui Ne! Tell me, where are you heading next on your Vietnam journey?",
+      "text_vi": "Mấy đứa đã có những ngày siêu đáng nhớ ở Mũi Né rồi ha! Kể chú nghe, chặng tiếp theo trong hành trình xuyên Việt tụi con dự định đi đâu nè?",
+      "voice_en": "assets/audio/ep11_4/b05_hung_next.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b12_choice_hagiang"
+    },
+    {
+      "id": "b12_choice_hagiang",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "prompt": "Đã đến lúc chia sẻ điểm đến cuối cùng đầy hùng vĩ của Season 3! {{call}} nói với Chú Hùng là tụi mình dự định sẽ đi Hà Giang nhé:",
+      "options": [
+        {
+          "label": "Next, we're planning to visit Ha Giang!",
+          "sub": "Tiếp theo, tụi mình dự định sẽ đi Hà Giang!",
+          "speak_en": "Next, we're planning to visit Ha Giang!",
+          "correct": true,
+          "next": "b13_kenji_hagiang"
+        },
+        {
+          "label": "I feel so peaceful and energized here!",
+          "sub": "Mình thấy vừa bình yên vừa tràn đầy năng lượng ở đây!",
+          "speak_en": "I feel so peaceful and energized here!",
+          "correct": false,
+          "wrong_msg": "Chú Hùng đang hỏi điểm đến tiếp theo kìa {{call}}! Kể dự định đi Hà Giang ('Next, we're planning to visit Ha Giang!') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b13_kenji_hagiang",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_en": "From sunny coastal dunes all the way up to the northern mountain passes! Ha Giang is going to be the ultimate grand finale!",
+      "text_vi": "Từ những đồi cát nắng gió miền biển bay thẳng lên những cung đèo cực Bắc! Hà Giang chắc chắn sẽ là chặng kết hoành tráng nhất luôn!",
+      "voice_en": "assets/audio/ep11_4/b07_kenji_hagiang.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏔️ Hẹn Gặp Hà Giang!",
+      "next": "b14_dofyn_sunrise"
+    },
+    {
+      "id": "b14_dofyn_sunrise",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Tạm Biệt Mũi Né",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_vi": "Dưới những tia nắng sớm rực rỡ nhất đầu ngày, Bé Dofyn dang rộng hai cánh tay mũm mĩm hướng về phía mặt trời như muốn ôm trọn nắng vàng Mũi Né vào lòng!",
+      "next": "b15_outro"
+    },
+    {
+      "id": "b15_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Chặng 11",
+      "location_badge": "Đồi Cát Bay Bình Minh · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+      "text_vi": "Chúc mừng {{call}} hoàn thành Bài 11.4, nhận Con Dấu Bình Minh Đồi Cát Bay và mở khóa ★ Góc Ôn Tập Chặng 11 Mũi Né! Luyện nhanh 5 câu cuối rồi vào Hub Ôn Tập nhận Con Dấu Danh Dự Mũi Né nhé!"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "id": "ep10_4_danang_dragonbridge",
+  "city": "Đà Nẵng",
+  "title": "Bài 10.4 · Hẹn Hò Cuối Tuần Cầu Rồng",
+  "level": 4,
+  "ambient": "evening_lantern",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "danang_friend_linh",
+      "label": "Linh"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/danang_friend_linh.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Are you free this Saturday night?",
+      "phonetic": "A diu f-ri đít-x xát-tơ-đây nai-t?",
+      "vi": "Tối thứ Bảy này bạn có rảnh không?",
+      "tip": "Câu rủ bạn đi chơi tự nhiên nhất: 'Are you free + thời gian?'."
+    },
+    {
+      "en": "What time does the fire show start?",
+      "phonetic": "Quót tham đơ-z đơ phai-ơ sâu x-tát?",
+      "vi": "Mấy giờ Cầu Rồng bắt đầu phun lửa vậy?",
+      "tip": "Dùng thì hiện tại đơn ('does ... start?') để hỏi lịch cố định của sự kiện, tàu xe, show diễn."
+    },
+    {
+      "en": "Let's grab street food first!",
+      "phonetic": "Lét-x g-ráp x-t-rít fuu-đ phơ-x-t!",
+      "vi": "Tụi mình đi ăn đồ ăn vặt phố đêm trước đi!",
+      "tip": "'Grab street food' = ghé ăn nhanh món đường phố (bánh tráng nướng, chè, xiên nướng...)."
+    },
+    {
+      "en": "Let's get a front-row spot early!",
+      "phonetic": "Lét-x ghét ơ f-răn-t râu x-pót ơ-li!",
+      "vi": "Tụi mình ra giữ chỗ hàng đầu sớm đi!",
+      "tip": "'A front-row spot' = vị trí hàng đầu không bị che tầm nhìn."
+    },
+    {
+      "en": "That fire show was unforgettable!",
+      "phonetic": "Đát phai-ơ sâu quơ-z ăn-pho-ghét-tơ-bồ!",
+      "vi": "Màn phun lửa đó đúng là không thể nào quên!",
+      "tip": "Dùng thì quá khứ 'was' khi khen một trải nghiệm vừa mới diễn ra."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi rủ bạn đi chơi tối thứ Bảy:",
+      "target_en": "Are you free this Saturday night?",
+      "options": [
+        {
+          "en": "Are you free this Saturday night?",
+          "vi": "Tối thứ Bảy này bạn có rảnh không?",
+          "correct": true
+        },
+        {
+          "en": "What time does the fire show start?",
+          "vi": "Mấy giờ Cầu Rồng bắt đầu phun lửa vậy?",
+          "correct": false
+        },
+        {
+          "en": "That fire show was unforgettable!",
+          "vi": "Màn phun lửa đó đúng là không thể nào quên!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi giờ diễn: 'Mấy giờ Cầu Rồng bắt đầu phun lửa vậy?'",
+      "target_tokens": [
+        "What",
+        "time",
+        "does",
+        "the",
+        "fire",
+        "show",
+        "start?"
+      ],
+      "distractors": [
+        "early"
+      ],
+      "translation_vi": "Mấy giờ Cầu Rồng bắt đầu phun lửa vậy?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu rủ đi ăn đồ ăn vặt phố đêm rồi chọn đáp án đúng:",
+      "target_en": "Let's grab street food first!",
+      "options": [
+        {
+          "en": "Let's grab street food first!",
+          "vi": "Tụi mình đi ăn đồ ăn vặt phố đêm trước đi!",
+          "correct": true
+        },
+        {
+          "en": "Let's get a front-row spot early!",
+          "vi": "Tụi mình ra giữ chỗ hàng đầu sớm đi!",
+          "correct": false
+        },
+        {
+          "en": "Are you free this Saturday night?",
+          "vi": "Tối thứ Bảy này bạn có rảnh không?",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Are you free this Saturday night?",
+      "vi": "Tối thứ Bảy này bạn có rảnh không?"
+    },
+    {
+      "en": "What time does the fire show start?",
+      "vi": "Mấy giờ Cầu Rồng bắt đầu phun lửa vậy?"
+    },
+    {
+      "en": "Let's grab street food first!",
+      "vi": "Tụi mình đi ăn đồ ăn vặt phố đêm trước đi!"
+    },
+    {
+      "en": "Let's get a front-row spot early!",
+      "vi": "Tụi mình ra giữ chỗ hàng đầu sớm đi!"
+    },
+    {
+      "en": "That fire show was unforgettable!",
+      "vi": "Màn phun lửa đó đúng là không thể nào quên!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_danang_dragonbridge",
+    "name": "Con Dấu Cầu Rồng Phun Lửa",
+    "subtitle": "Chặng 10 · Đà Nẵng (Bài 10.4)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đêm Cuối Tuần Sông Hàn",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "text_vi": "Chạng vạng tối thứ Bảy bên bờ sông Hàn gió thổi mát rượi, đèn lồng trái tim Cầu Tình Yêu vừa bật sáng lung linh! {{call}}, Kenji và Bé Dofyn gặp Linh — cô bạn thổ địa Đà Nẵng siêu nhiệt tình — để lên kèo xem Cầu Rồng phun lửa!",
+      "next": "b02_linh_hi"
+    },
+    {
+      "id": "b02_linh_hi",
+      "type": "dialogue",
+      "speaker": "danang_friend_linh",
+      "speaker_label": "Linh · Bạn Thổ Địa Đà Nẵng",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "text_en": "Hey guys! So happy to finally hang out by the Han River! Ready for a real Da Nang weekend?",
+      "text_vi": "Chào {{call}} và Kenji! Vui quá cuối cùng cũng gặp nhau bên sông Hàn! Sẵn sàng trải nghiệm cuối tuần chuẩn Đà Nẵng chưa nào?",
+      "voice_en": "assets/audio/ep10_4/b01_linh_hi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌉 Cuối Tuần Sông Hàn!",
+      "next": "b03_choice_free"
+    },
+    {
+      "id": "b03_choice_free",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "prompt": "Gặp Linh vui quá! {{call}} hỏi xem tối thứ Bảy này Linh có rảnh đi chơi cùng cả nhóm không nhé:",
+      "options": [
+        {
+          "label": "Are you free this Saturday night?",
+          "sub": "Tối thứ Bảy này bạn có rảnh không?",
+          "speak_en": "Are you free this Saturday night?",
+          "correct": true,
+          "next": "b04_linh_yes"
+        },
+        {
+          "label": "That fire show was unforgettable!",
+          "sub": "Màn phun lửa đó đúng là không thể nào quên!",
+          "speak_en": "That fire show was unforgettable!",
+          "correct": false,
+          "wrong_msg": "Cầu Rồng còn chưa tới giờ phun lửa mà {{call}}! Hỏi rủ Linh ('Are you free this Saturday night?') trước nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_linh_yes",
+      "type": "dialogue",
+      "speaker": "danang_friend_linh",
+      "speaker_label": "Linh · Bạn Thổ Địa Đà Nẵng",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "text_en": "Totally free! And tonight is the famous Dragon Bridge fire and water show!",
+      "text_vi": "Rảnh nguyên buổi tối luôn {{call}} ơi! Mà tối nay đúng lịch Cầu Rồng phun lửa và phun nước trứ danh đó!",
+      "voice_en": "assets/audio/ep10_4/b02_linh_yes.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_kenji_ask"
+    },
+    {
+      "id": "b05_kenji_ask",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "text_en": "Wait, a real fire-breathing dragon bridge? Ask Linh what time it starts so we don't miss it!",
+      "text_vi": "Khoan, cây cầu rồng phun lửa thật luôn á?! {{call}} hỏi Linh mấy giờ bắt đầu để tụi mình không bị lỡ nhé!",
+      "voice_en": "assets/audio/ep10_4/b01_kenji_ask.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_choice_time"
+    },
+    {
+      "id": "b06_choice_time",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "prompt": "Kenji háo hức lắm rồi! {{call}} hỏi Linh xem mấy giờ màn phun lửa Cầu Rồng bắt đầu nhé:",
+      "options": [
+        {
+          "label": "What time does the fire show start?",
+          "sub": "Mấy giờ Cầu Rồng bắt đầu phun lửa vậy?",
+          "speak_en": "What time does the fire show start?",
+          "correct": true,
+          "next": "b07_linh_nine"
+        },
+        {
+          "label": "Are you free this Saturday night?",
+          "sub": "Tối thứ Bảy này bạn có rảnh không?",
+          "speak_en": "Are you free this Saturday night?",
+          "correct": false,
+          "wrong_msg": "Linh đã đồng ý đi chơi rồi — giờ hỏi giờ bắt đầu phun lửa ('What time does the fire show start?') nhé {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b07_linh_nine",
+      "type": "dialogue",
+      "speaker": "danang_friend_linh",
+      "speaker_label": "Linh · Bạn Thổ Địa Đà Nẵng",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "text_en": "At nine o'clock sharp! We still have an hour. Wanna grab night market snacks or get a bridge spot early?",
+      "text_vi": "Đúng 9 giờ tối luôn {{call}}! Mình còn nguyên 1 tiếng nữa. Cả nhà muốn ghé chợ đêm ăn vặt trước hay ra cầu giữ chỗ sớm?",
+      "voice_en": "assets/audio/ep10_4/b03_linh_nine.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_dofyn_excited"
+    },
+    {
+      "id": "b08_dofyn_excited",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hóng Rồng Vàng Phun Lửa",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "text_vi": "Ngồi trên vai {{call}}, Bé Dofyn chỉ tay về phía thân rồng vàng sáng rực bắc ngang sông Hàn, hai chân đá đá phấn khích: \"Rồng vàng khổng lồ kìa {{call}} ơi! Mình đi ăn bánh tráng nướng trước hay ra giữ chỗ hàng đầu sớm đây ạ?\"",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🐉 Bé Dofyn Hóng Rồng!",
+      "next": "b09_choice_plan"
+    },
+    {
+      "id": "b09_choice_plan",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bờ Sông Hàn & Cầu Tình Yêu · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_hanriver_twilight.webp?v=12.0.2",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Còn 1 tiếng tới giờ G! {{call}} chốt kèo theo đúng gu đi chơi của mình — Linh sẽ dẫn đường theo ý bạn:",
+      "options": [
+        {
+          "label": "Let's grab street food first!",
+          "sub": "Team ẩm thực: Tụi mình đi ăn đồ ăn vặt phố đêm trước đi!",
+          "speak_en": "Let's grab street food first!",
+          "set_flag": {
+            "danang_weekend_plan": "street_food"
+          },
+          "next": "b10a_linh_food"
+        },
+        {
+          "label": "Let's get a front-row spot early!",
+          "sub": "Team săn view đẹp: Tụi mình ra giữ chỗ hàng đầu sớm đi!",
+          "speak_en": "Let's get a front-row spot early!",
+          "set_flag": {
+            "danang_weekend_plan": "front_row"
+          },
+          "next": "b10b_linh_spot"
+        }
+      ]
+    },
+    {
+      "id": "b10a_linh_food",
+      "type": "dialogue",
+      "speaker": "danang_friend_linh",
+      "speaker_label": "Linh · Bạn Thổ Địa Đà Nẵng",
+      "location_badge": "Cầu Rồng Phun Lửa · 21:00 Sông Hàn",
+      "bg": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+      "text_en": "Yes! Grilled rice paper by Son Tra Night Market first, then right at nine, whoa, look at the fire!",
+      "text_vi": "Chuẩn gu {{call}} luôn! Ăn bánh tráng nướng ở Chợ Đêm Sơn Trà trước, rồi vừa kịp 9 giờ đúng — ÔI, nhìn cột lửa kìa!",
+      "voice_en": "assets/audio/ep10_4/b04a_linh_food.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🔥 BÙM! Phun Lửa Rồi!",
+      "next": "b11_dofyn_fire"
+    },
+    {
+      "id": "b10b_linh_spot",
+      "type": "dialogue",
+      "speaker": "danang_friend_linh",
+      "speaker_label": "Linh · Bạn Thổ Địa Đà Nẵng",
+      "location_badge": "Cầu Rồng Phun Lửa · 21:00 Sông Hàn",
+      "bg": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+      "text_en": "Smart move! We got the best view right by the dragon's head! Nine o'clock, whoa, look at the fire!",
+      "text_vi": "{{call}} tính quá chuẩn! Tụi mình có góc nhìn đẹp nhất ngay sát đầu rồng luôn! Đúng 9 giờ rồi — ÔI, nhìn cột lửa kìa!",
+      "voice_en": "assets/audio/ep10_4/b04b_linh_spot.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🔥 BÙM! Phun Lửa Rồi!",
+      "next": "b11_dofyn_fire"
+    },
+    {
+      "id": "b11_dofyn_fire",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Vỗ Tay Rào Rào!",
+      "location_badge": "Cầu Rồng Phun Lửa · 21:00 Sông Hàn",
+      "bg": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+      "text_vi": "BÙM! Cột lửa vàng rực bùng sáng cả bầu trời đêm sông Hàn rồi tiếp nối bằng làn nước phun mát lạnh! Bé Dofyn vỗ hai bàn tay mũm mĩm rào rào, mắt sáng long lanh: \"Oa!! Đỉnh quá {{call}} ơi, chú Kenji ơi! Đẹp như cổ tích luôn!\"",
+      "puppet_fx": "happy_bounce",
+      "next": "b12_kenji_wow"
+    },
+    {
+      "id": "b12_kenji_wow",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Cầu Rồng Phun Lửa · 21:00 Sông Hàn",
+      "bg": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+      "text_en": "Haha, look at little Dofyn cheering! My jaw is on the floor! How was that show?",
+      "text_vi": "Haha, nhìn Bé Dofyn vỗ tay cổ vũ cưng quá! Mình há hốc mồm luôn á {{call}}! Màn trình diễn đó quá đỉnh đúng không?",
+      "voice_en": "assets/audio/ep10_4/b02_kenji_wow.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b13_choice_wow"
+    },
+    {
+      "id": "b13_choice_wow",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Cầu Rồng Phun Lửa · 21:00 Sông Hàn",
+      "bg": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+      "prompt": "Ánh lửa vẫn còn phản chiếu lấp lánh trên sông Hàn! {{call}} khen màn phun lửa này thật sự không thể nào quên nhé:",
+      "options": [
+        {
+          "label": "That fire show was unforgettable!",
+          "sub": "Màn phun lửa đó đúng là không thể nào quên!",
+          "speak_en": "That fire show was unforgettable!",
+          "correct": true,
+          "next": "b14_linh_closing"
+        },
+        {
+          "label": "What time does the fire show start?",
+          "sub": "Mấy giờ Cầu Rồng bắt đầu phun lửa vậy?",
+          "speak_en": "What time does the fire show start?",
+          "correct": false,
+          "wrong_msg": "Màn phun lửa vừa kết thúc siêu hoành tráng rồi — khen ngay 'That fire show was unforgettable!' nhé {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b14_linh_closing",
+      "type": "dialogue",
+      "speaker": "danang_friend_linh",
+      "speaker_label": "Linh · Bạn Thổ Địa Đà Nẵng",
+      "location_badge": "Cầu Rồng Phun Lửa · Đêm Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+      "text_en": "Glad you loved Da Nang! Safe travels down to sunny Mui Ne next!",
+      "text_vi": "Vui quá vì {{call}}, Kenji và Bé Dofyn đã mê mẩn Đà Nẵng! Chúc cả nhà lên đường tới Mũi Né nắng gió thật vui nha!",
+      "voice_en": "assets/audio/ep10_4/b05_linh_closing.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎉 Xong Chặng 10 Đà Nẵng!",
+      "next": "b15_stamp"
+    },
+    {
+      "id": "b15_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Chặng 10 Đà Nẵng!",
+      "location_badge": "Hoàn Thành Bài 10.4 · Cầu Rồng Phun Lửa",
+      "bg": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+      "text_vi": "Xuất sắc quá {{call}} ơi! Vậy là {{call}} đã hoàn thành trọn vẹn 4/4 bài của Chặng 10 · Đà Nẵng rồi! Hãy ghé ngay ★ Góc Ôn Bài Chặng 10 Đà Nẵng để rinh Con Dấu Danh Dự trước khi thẳng tiến Chặng 11 · Mũi Né nhé!",
+      "grammar_tip": "Bộ câu hẹn hò cuối tuần: 'Are you free this Saturday night?' (Rủ bạn) · 'What time does the fire show start?' (Hỏi giờ diễn) · 'Let's grab street food first!' / 'Let's get a front-row spot early!' (Chốt kèo) · 'That fire show was unforgettable!' (Khen màn diễn).",
+      "set_flag": {
+        "completed_ep10_4_danang_dragonbridge": true
+      }
+    }
+  ]
+}

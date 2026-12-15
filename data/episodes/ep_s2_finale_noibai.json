@@ -1,0 +1,307 @@
+{
+  "id": "ep_s2_finale_noibai",
+  "city": "Sân Bay Nội Bài",
+  "title": "Phụ Bản · Giải Cứu Vali Quá Cân",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_noibai_boarding_gate.webp?v=12.0.2",
+    "assets/images/npcs/noibai_staff_minh.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Is my suitcase too heavy?",
+      "phonetic": "Iz mai xuut-kây-x tuu he-vi?",
+      "vi": "Vali của tôi có bị nặng quá không ạ?",
+      "tip": "'Suitcase' = vali kéo; 'too heavy' = quá nặng — câu hỏi thực chiến cực hay ở quầy cân hành lý!"
+    },
+    {
+      "en": "It is two kilos over the limit.",
+      "phonetic": "Ít iz tuu ki-lâu-z âu-vơ đơ li-mịt.",
+      "vi": "Hành lý bị vượt quá giới hạn hai ký rồi ạ.",
+      "tip": "'Over the limit' = vượt mức cho phép; người Việt nói 'ký' thì tiếng Anh nói gọn 'kilos'."
+    },
+    {
+      "en": "Can I take this bag on board?",
+      "phonetic": "Ken ai tây-k đít-x bég on bo-đ?",
+      "vi": "Tôi có thể xách túi này lên máy bay không ạ?",
+      "tip": "'Take ... on board' = mang lên khoang hành khách (hành lý xách tay)!"
+    },
+    {
+      "en": "Which gate is my flight?",
+      "phonetic": "Quích gây-t iz mai flai-t?",
+      "vi": "Chuyến bay của tôi ở cổng số mấy ạ?",
+      "tip": "Câu hỏi ngắn gọn, tự nhiên và dễ nhớ nhất để hỏi cửa lên máy bay sau khi nhận boarding pass."
+    },
+    {
+      "en": "Thank you for helping me!",
+      "phonetic": "Thén-kiu fo heo-ping mi!",
+      "vi": "Cảm ơn anh rất nhiều vì đã giúp tôi ạ!",
+      "tip": "Cấu trúc 'Thank you for + V-ing' dùng để cảm ơn ai đó vì việc họ vừa giúp mình."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi xin mang túi xách tay lên máy bay:",
+      "target_en": "Can I take this bag on board?",
+      "options": [
+        {
+          "en": "Can I take this bag on board?",
+          "vi": "Tôi có thể xách túi này lên máy bay không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Is my suitcase too heavy?",
+          "vi": "Vali của tôi có bị nặng quá không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Which gate is my flight?",
+          "vi": "Chuyến bay của tôi ở cổng số mấy ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi vali có quá nặng không: 'Vali của tôi có bị nặng quá không ạ?'",
+      "target_tokens": [
+        "Is",
+        "my",
+        "suitcase",
+        "too",
+        "heavy?"
+      ],
+      "distractors": [
+        "gate"
+      ],
+      "translation_vi": "Vali của tôi có bị nặng quá không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_noibai_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Quầy Thủ Tục Nội Bài",
+      "location_badge": "Phụ Bản S2 · Sân Bay Quốc Tế Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2",
+      "text_vi": "Kết thúc chuyến phượt Mùa Hè xuyên suốt từ Nha Trang, Đà Lạt, Phú Quốc tới tận Sa Pa, sáng nay tụi mình đưa Mia ra sân bay Nội Bài bay về Úc. Mia mua quá trời quà: khăn thổ cẩm Sa Pa, trà atisô Đà Lạt, nước mắm Phú Quốc... Vừa đặt vali lên cân là đèn báo đỏ kêu tít tít liền!",
+      "next": "b02_minh_scale"
+    },
+    {
+      "id": "b02_minh_scale",
+      "type": "dialogue",
+      "speaker": "noibai_staff_minh",
+      "speaker_label": "Anh Minh · Nhân Viên Quầy Check-in",
+      "location_badge": "Quầy Cân Hành Lý · Sân Bay Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2",
+      "text_en": "Good morning! Please put your suitcase on the scale. Oh, it is two kilos over the limit.",
+      "text_vi": "Chào buổi sáng! Bạn vui lòng đặt vali lên cân nhé. Ồ, hành lý bị quá hai ký so với giới hạn rồi ạ.",
+      "voice_en": "assets/audio/ep_s2_finale/b01_minh_scale.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "⚖️ Quá 2 Ký Hành Lý!",
+      "next": "b03_mia_heavy"
+    },
+    {
+      "id": "b03_mia_heavy",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Vlogger Du Lịch Season 2",
+      "location_badge": "Quầy Cân Hành Lý · Sân Bay Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2",
+      "text_en": "Oh no! Is my suitcase too heavy because of all my Sa Pa gifts?",
+      "text_vi": "Ôi không {{call}} ơi! Có phải vali mình nặng quá vì đống quà Sa Pa không nhỉ?",
+      "voice_en": "assets/audio/ep_s2_finale/b02_mia_heavy.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_choice_carryon"
+    },
+    {
+      "id": "b04_choice_carryon",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} giúp Mia hỏi mang túi xách tay",
+      "location_badge": "Quầy Cân Hành Lý · Sân Bay Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2",
+      "prompt": "Mình có thể lấy bớt vài chiếc khăn thổ cẩm sang ba lô nhỏ! {{call}} hỏi Anh Minh xem có được xách túi đó lên máy bay không nhé:",
+      "options": [
+        {
+          "label": "Can I take this bag on board?",
+          "sub": "Tôi có thể xách túi này lên máy bay không ạ?",
+          "speak_en": "Can I take this bag on board?",
+          "correct": true,
+          "explain": "Chuẩn luôn! Chuyển bớt đồ nhẹ qua hành lý xách tay là mẹo giải cứu vali quá cân số 1 ở sân bay.",
+          "next": "b05_minh_carryon"
+        },
+        {
+          "label": "It is two kilos over the limit.",
+          "sub": "Hành lý bị vượt quá giới hạn hai ký rồi ạ.",
+          "speak_en": "It is two kilos over the limit.",
+          "correct": false,
+          "wrong_msg": "Anh Minh vừa báo quá 2 ký rồi — giờ hỏi xin mang túi nhỏ lên máy bay ('Can I take this bag on board?') nhé!"
+        },
+        {
+          "label": "Which gate is my flight?",
+          "sub": "Chuyến bay của tôi ở cổng số mấy ạ?",
+          "speak_en": "Which gate is my flight?",
+          "correct": false,
+          "wrong_msg": "Mình xử lý xong vali quá cân trước đã rồi hãy hỏi cổng lên máy bay nha!"
+        }
+      ]
+    },
+    {
+      "id": "b05_minh_carryon",
+      "type": "dialogue",
+      "speaker": "noibai_staff_minh",
+      "speaker_label": "Anh Minh · Nhân Viên Quầy Check-in",
+      "location_badge": "Quầy Cân Hành Lý · Sân Bay Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2",
+      "text_en": "You can move the scarves into your backpack. You can take that bag on board for free.",
+      "text_vi": "Bạn có thể chuyển mấy chiếc khăn sang ba lô. Túi đó bạn được mang lên máy bay miễn phí nhé.",
+      "voice_en": "assets/audio/ep_s2_finale/b03_minh_carryon.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎒 Giải Cứu Thành Công!",
+      "next": "b05b_choice_gate_ask"
+    },
+    {
+      "id": "b05b_choice_gate_ask",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi cổng lên máy bay giúp Mia",
+      "location_badge": "Quầy Cân Hành Lý · Sân Bay Nội Bài",
+      "prompt": "Chuyển mấy chiếc khăn sang ba lô xong là vali nhẹ vừa chuẩn luôn! {{call}} hỏi Anh Minh xem chuyến bay của Mia ở cổng số mấy nhé:",
+      "options": [
+        {
+          "label": "Which gate is my flight?",
+          "sub": "Chuyến bay của tôi ở cổng số mấy ạ?",
+          "speak_en": "Which gate is my flight?",
+          "correct": true,
+          "next": "b06_mia_gate"
+        },
+        {
+          "label": "Is my suitcase too heavy?",
+          "sub": "Vali của tôi có bị nặng quá không ạ?",
+          "speak_en": "Is my suitcase too heavy?",
+          "correct": false,
+          "wrong_msg": "Vali vừa nhẹ chuẩn rồi — giờ hỏi cổng lên máy bay ('Which gate is my flight?') nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_noibai_checkin_counter.webp?v=12.0.2"
+    },
+    {
+      "id": "b06_mia_gate",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Vlogger Du Lịch Season 2",
+      "location_badge": "Sảnh Chờ Cửa Khởi Hành · Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_boarding_gate.webp?v=12.0.2",
+      "text_en": "That works! Now the weight is fine! Which gate is my flight?",
+      "text_vi": "Quá ổn luôn! Giờ cân nặng vừa đẹp rồi! Chuyến bay của mình ở cổng số mấy ạ?",
+      "voice_en": "assets/audio/ep_s2_finale/b04_mia_gate.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_minh_gate"
+    },
+    {
+      "id": "b07_minh_gate",
+      "type": "dialogue",
+      "speaker": "noibai_staff_minh",
+      "speaker_label": "Anh Minh · Nhân Viên Quầy Check-in",
+      "location_badge": "Sảnh Chờ Cửa Khởi Hành · Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_boarding_gate.webp?v=12.0.2",
+      "text_en": "Gate five, right down the hall. Here is your boarding pass. Have a wonderful flight home!",
+      "text_vi": "Cổng số 5, đi thẳng dọc hành lang là tới nhé {{call}} và Mia. Đây là thẻ lên máy bay — chúc Mia có chuyến bay về nhà thật tuyệt vời!",
+      "voice_en": "assets/audio/ep_s2_finale/b05_minh_gate.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✈️ Cổng Số 5 · Sẵn Sàng Cất Cánh!",
+      "next": "b08_choice_thanks"
+    },
+    {
+      "id": "b08_choice_thanks",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} cảm ơn Anh Minh",
+      "location_badge": "Sảnh Chờ Cửa Khởi Hành · Nội Bài",
+      "bg": "assets/images/backgrounds/bg_noibai_boarding_gate.webp?v=12.0.2",
+      "prompt": "Nhờ Anh Minh chỉ cách chia đồ sang ba lô mà Mia vừa không tốn phí quá cân, vừa kịp giờ ra Cổng 5! {{call}} cảm ơn Anh Minh nhé:",
+      "options": [
+        {
+          "label": "Thank you for helping me!",
+          "sub": "Cảm ơn anh rất nhiều vì đã giúp tôi ạ!",
+          "speak_en": "Thank you for helping me!",
+          "correct": true,
+          "explain": "Lịch sự và tự nhiên! 'Thank you for helping me!' là câu cảm ơn đa năng nhất trong mọi chuyến đi.",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "Is my suitcase too heavy?",
+          "sub": "Vali của tôi có bị nặng quá không ạ?",
+          "speak_en": "Is my suitcase too heavy?",
+          "correct": false,
+          "wrong_msg": "Vali đã cân xong và qua cửa êm ru rồi — chọn câu cảm ơn Anh Minh ('Thank you for helping me!') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khép Lại Season 2",
+      "location_badge": "Hoàn Thành Phụ Bản · Kết Thúc Season 2",
+      "bg": "assets/images/backgrounds/bg_noibai_boarding_gate.webp?v=12.0.2",
+      "text_vi": "Mia đã vẫy tay bước qua Cổng 5 với chiếc ba lô đầy quà Việt Nam và nụ cười rạng rỡ! Chúc mừng {{call}} đã chinh phục trọn vẹn Season 2 cùng Bé Dofyn — từ biển xanh Nha Trang, sương mù Đà Lạt, hoàng hôn Phú Quốc tới đỉnh mây Sa Pa và sân bay Nội Bài. Tặng {{call}} Khung Hộ Chiếu Cánh Bay S2 độc quyền nhé!",
+      "grammar_tip": "Bộ câu cứu nguy vali sân bay: 'Is my suitcase too heavy?' (Vali có nặng quá không?) · 'It is two kilos over the limit.' (Quá giới hạn 2 ký) · 'Can I take this bag on board?' (Mang túi này lên máy bay được không?) · 'Which gate is my flight?' (Cổng số mấy?) · 'Thank you for helping me!'",
+      "set_flag": {
+        "completed_ep_s2_finale_noibai": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Is my suitcase too heavy?",
+      "vi": "Vali của tôi có bị nặng quá không ạ?"
+    },
+    {
+      "en": "It is two kilos over the limit.",
+      "vi": "Hành lý bị vượt quá giới hạn hai ký rồi ạ."
+    },
+    {
+      "en": "Can I take this bag on board?",
+      "vi": "Tôi có thể xách túi này lên máy bay không ạ?"
+    },
+    {
+      "en": "Which gate is my flight?",
+      "vi": "Chuyến bay của tôi ở cổng số mấy ạ?"
+    },
+    {
+      "en": "Thank you for helping me!",
+      "vi": "Cảm ơn anh rất nhiều vì đã giúp tôi ạ!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_s2_noibai_flight",
+    "name": "Con Dấu Chuyến Bay S2",
+    "subtitle": "Phụ Bản Kết Season 2 · Sân Bay Nội Bài"
+  },
+  "reward_items": [
+    "frame_s2_sky_wings"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "noibai_staff_minh",
+      "label": "Anh Minh"
+    }
+  ]
+}

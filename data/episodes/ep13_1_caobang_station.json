@@ -1,0 +1,404 @@
+{
+  "id": "ep13_1_caobang_station",
+  "city": "Cao Bằng",
+  "title": "Bài 13.1 · Hội Ngộ Chloe & Đặt Xe Đi Thác Bản Giốc",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "chloe_photographer",
+      "label": "Chloe"
+    },
+    {
+      "id": "caobang_driver_hung",
+      "label": "Bác Hùng"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/chloe_photographer.webp?v=12.0.2",
+    "assets/images/npcs/caobang_driver_hung.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "It's so great to finally meet you in person, Chloe!",
+      "phonetic": "Ít-x sâu grây-t tu fai-nơ-li mít diu in pơ-sần, Clâu-i!",
+      "vi": "Gặp bạn ngoài đời thật tuyệt quá, Chloe ơi!",
+      "tip": "'In person' = trực tiếp ngoài đời (khác với gặp online/video call) — cụm cực tự nhiên!",
+      "voice_en": "assets/audio/ep13_1/p01_meet_chloe.mp3?v=12.0.2"
+    },
+    {
+      "en": "What time does the next bus to Ban Gioc leave?",
+      "phonetic": "Quót taim đơz đơ néc-xt bất-x tu Bản Giốc li-v?",
+      "vi": "Chuyến xe buýt tiếp theo đi Bản Giốc mấy giờ chạy ạ?",
+      "tip": "'What time does the next bus to ... leave?' = mẫu câu vàng hỏi giờ khởi hành ở bến xe/ga tàu.",
+      "voice_en": "assets/audio/ep13_1/p02_next_bus.mp3?v=12.0.2"
+    },
+    {
+      "en": "How long does it take to get to the waterfall?",
+      "phonetic": "Hao long đơz ít tây-k tu ghét tu đơ quo-tơ-pho?",
+      "vi": "Đi tới thác mất bao lâu ạ?",
+      "tip": "'How long does it take to get to...?' = Đi đến đâu đó mất bao nhiêu thời gian?",
+      "voice_en": "assets/audio/ep13_1/p03_how_long.mp3?v=12.0.2"
+    },
+    {
+      "en": "Could we book four seats together, please?",
+      "phonetic": "Cút qui búc fo sít-x tơ-ghe-đơ, pli-z?",
+      "vi": "Cho tụi mình đặt bốn chỗ ngồi gần nhau được không ạ?",
+      "tip": "'Four seats together' = bốn ghế ngồi cạnh nhau cho cả nhóm 4 người!",
+      "voice_en": "assets/audio/ep13_1/p04_four_seats.mp3?v=12.0.2"
+    },
+    {
+      "en": "Let's grab window seats to enjoy the mountain view!",
+      "phonetic": "Lét-x grép quin-đâu sít-x tu in-doi đơ mao-tần viu!",
+      "vi": "Chọn ghế cạnh cửa sổ để ngắm cảnh núi non đi mọi người!",
+      "tip": "'Window seats' = ghế sát cửa sổ; 'grab' ở đây nghĩa là nhanh tay chọn/giữ chỗ.",
+      "voice_en": "assets/audio/ep13_1/p05_window_seats.mp3?v=12.0.2"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi giờ xe buýt đi Bản Giốc khởi hành:",
+      "target_en": "What time does the next bus to Ban Gioc leave?",
+      "voice_en": "assets/audio/ep13_1/p02_next_bus.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "What time does the next bus to Ban Gioc leave?",
+          "vi": "Chuyến xe buýt tiếp theo đi Bản Giốc mấy giờ chạy ạ?",
+          "correct": true
+        },
+        {
+          "en": "How long does it take to get to the waterfall?",
+          "vi": "Đi tới thác mất bao lâu ạ?",
+          "correct": false
+        },
+        {
+          "en": "Could we book four seats together, please?",
+          "vi": "Cho tụi mình đặt bốn chỗ ngồi gần nhau được không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi đi tới thác mất bao lâu:",
+      "target_en": "How long does it take to get to the waterfall?",
+      "voice_en": "assets/audio/ep13_1/p03_how_long.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "How long does it take to get to the waterfall?",
+          "vi": "Đi tới thác mất bao lâu ạ?",
+          "correct": true
+        },
+        {
+          "en": "What time does the next bus to Ban Gioc leave?",
+          "vi": "Chuyến xe buýt tiếp theo đi Bản Giốc mấy giờ chạy ạ?",
+          "correct": false
+        },
+        {
+          "en": "Let's grab window seats to enjoy the mountain view!",
+          "vi": "Chọn ghế cạnh cửa sổ để ngắm cảnh núi non đi mọi người!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu đặt 4 ghế ngồi gần nhau:",
+      "target_en": "Could we book four seats together, please?",
+      "voice_en": "assets/audio/ep13_1/p04_four_seats.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Could we book four seats together, please?",
+          "vi": "Cho tụi mình đặt bốn chỗ ngồi gần nhau được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "It's so great to finally meet you in person, Chloe!",
+          "vi": "Gặp bạn ngoài đời thật tuyệt quá, Chloe ơi!",
+          "correct": false
+        },
+        {
+          "en": "How long does it take to get to the waterfall?",
+          "vi": "Đi tới thác mất bao lâu ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu rủ chọn ghế sát cửa sổ ngắm núi:",
+      "target_en": "Let's grab window seats to enjoy the mountain view!",
+      "voice_en": "assets/audio/ep13_1/p05_window_seats.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Let's grab window seats to enjoy the mountain view!",
+          "vi": "Chọn ghế cạnh cửa sổ để ngắm cảnh núi non đi mọi người!",
+          "correct": true
+        },
+        {
+          "en": "Could we book four seats together, please?",
+          "vi": "Cho tụi mình đặt bốn chỗ ngồi gần nhau được không ạ?",
+          "correct": false
+        },
+        {
+          "en": "What time does the next bus to Ban Gioc leave?",
+          "vi": "Chuyến xe buýt tiếp theo đi Bản Giốc mấy giờ chạy ạ?",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "It's so great to finally meet you in person, Chloe!",
+      "vi": "Gặp bạn ngoài đời thật tuyệt quá, Chloe ơi!"
+    },
+    {
+      "en": "What time does the next bus to Ban Gioc leave?",
+      "vi": "Chuyến xe buýt tiếp theo đi Bản Giốc mấy giờ chạy ạ?"
+    },
+    {
+      "en": "How long does it take to get to the waterfall?",
+      "vi": "Đi tới thác mất bao lâu ạ?"
+    },
+    {
+      "en": "Could we book four seats together, please?",
+      "vi": "Cho tụi mình đặt bốn chỗ ngồi gần nhau được không ạ?"
+    },
+    {
+      "en": "Let's grab window seats to enjoy the mountain view!",
+      "vi": "Chọn ghế cạnh cửa sổ để ngắm cảnh núi non đi mọi người!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_caobang_station",
+    "name": "Con Dấu Hội Ngộ Cao Bằng",
+    "subtitle": "Chặng 13 · Cao Bằng (Bài 13.1 · Đội Hình 4 Người)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khởi Hành Season 4!",
+      "location_badge": "Bến Xe Cao Bằng · Sáng Nắng Trong Lành",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} đến với Season 4 · Những Viên Ngọc Ẩn Của Việt Nam! Vừa bước xuống bến xe Cao Bằng giữa dãy núi đá vôi xanh mướt, Bé Dofyn đã thấy cô bạn nhiếp ảnh gia Chloe đứng vẫy tay rối rít bên chiếc xe buýt xanh bạc hà!",
+      "next": "b02_chloe_welcome"
+    },
+    {
+      "id": "b02_chloe_welcome",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Bến Xe Cao Bằng · Hội Ngộ 4 Người",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_en": "Welcome to Cao Bang, everyone! I am so happy to finally see you, Kenji, and little baby Dofyn!",
+      "text_vi": "Chào mừng cả nhà tới Cao Bằng! Mình vui quá cuối cùng cũng gặp được bạn, Kenji và bé Dofyn ngoài đời rồi!",
+      "voice_en": "assets/audio/ep13_1/b02_chloe_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b03_choice_greet"
+    },
+    {
+      "id": "b03_choice_greet",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bến Xe Cao Bằng · Hội Ngộ 4 Người",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "prompt": "Lần đầu gặp Chloe ngoài đời sau cuộc gọi video ở Đồng Văn! {{call}} chào bạn mới thật thân thiện nhé:",
+      "options": [
+        {
+          "label": "It's so great to finally meet you in person, Chloe!",
+          "sub": "Gặp bạn ngoài đời thật tuyệt quá, Chloe ơi!",
+          "speak_en": "It's so great to finally meet you in person, Chloe!",
+          "correct": true,
+          "next": "b04_kenji_bus"
+        },
+        {
+          "label": "Could we book four seats together, please?",
+          "sub": "Cho tụi mình đặt bốn chỗ ngồi gần nhau được không ạ?",
+          "speak_en": "Could we book four seats together, please?",
+          "correct": false,
+          "wrong_msg": "Mình chào hỏi Chloe trước đã nha! Chọn câu 'It's so great to finally meet you in person, Chloe!' nào!"
+        }
+      ]
+    },
+    {
+      "id": "b04_kenji_bus",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Bến Xe Cao Bằng · Quầy Vé",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_en": "Look, there is the shuttle bus to Ban Gioc Waterfall! Let us check the schedule with the driver.",
+      "text_vi": "Nhìn kìa, chiếc xe buýt đi Thác Bản Giốc ở đằng kia rồi! Tụi mình qua hỏi bác tài lịch trình chạy xe nhé.",
+      "voice_en": "assets/audio/ep13_1/b04_kenji_bus.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_schedule"
+    },
+    {
+      "id": "b05_choice_schedule",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bến Xe Cao Bằng · Gặp Bác Tài Hùng",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "prompt": "Bác Tài Hùng đang cầm sổ vé đứng cạnh xe. {{call}} muốn hỏi bác giờ xe chạy hay thời gian đi tới thác? (Cả 2 đều chuẩn):",
+      "options": [
+        {
+          "label": "What time does the next bus to Ban Gioc leave?",
+          "sub": "Chuyến xe buýt tiếp theo đi Bản Giốc mấy giờ chạy ạ?",
+          "speak_en": "What time does the next bus to Ban Gioc leave?",
+          "correct": true,
+          "next": "b05_hung_schedule"
+        },
+        {
+          "label": "How long does it take to get to the waterfall?",
+          "sub": "Đi tới thác mất bao lâu ạ?",
+          "speak_en": "How long does it take to get to the waterfall?",
+          "correct": true,
+          "next": "b05_hung_schedule"
+        }
+      ]
+    },
+    {
+      "id": "b05_hung_schedule",
+      "type": "dialogue",
+      "speaker": "caobang_driver_hung",
+      "speaker_label": "Bác Tài Hùng · Tuyến Cao Bằng – Bản Giốc",
+      "location_badge": "Bến Xe Cao Bằng · Quầy Vé",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_en": "The next bus to Ban Gioc leaves in fifteen minutes. It takes about two hours through the mountains.",
+      "text_vi": "Chuyến xe tiếp theo đi Bản Giốc sẽ chạy sau 15 phút nữa. Đi xuyên qua đèo núi mất khoảng hai tiếng nhé các cháu!",
+      "voice_en": "assets/audio/ep13_1/b05_hung_schedule.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_chloe_time"
+    },
+    {
+      "id": "b06_chloe_time",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Bến Xe Cao Bằng · Quầy Vé",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_en": "Great! We have plenty of time to grab four seats together before the bus leaves.",
+      "text_vi": "Tuyệt quá! Tụi mình còn dư thời gian đặt bốn ghế ngồi cạnh nhau trước khi xe lăn bánh.",
+      "voice_en": "assets/audio/ep13_1/b06_chloe_time.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_book"
+    },
+    {
+      "id": "b07_choice_book",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bến Xe Cao Bằng · Đặt 4 Chỗ",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "prompt": "Cả đội hình 4 người đi chung thì phải ngồi cạnh nhau mới vui! {{call}} đặt 4 ghế với Bác Hùng nhé:",
+      "options": [
+        {
+          "label": "Could we book four seats together, please?",
+          "sub": "Cho tụi mình đặt bốn chỗ ngồi gần nhau được không ạ?",
+          "speak_en": "Could we book four seats together, please?",
+          "correct": true,
+          "next": "b07_hung_seats"
+        },
+        {
+          "label": "How long does it take to get to the waterfall?",
+          "sub": "Đi tới thác mất bao lâu ạ?",
+          "speak_en": "How long does it take to get to the waterfall?",
+          "correct": false,
+          "wrong_msg": "Bác Hùng vừa báo đi mất 2 tiếng rồi! Giờ mình đặt 4 ghế ngồi cạnh nhau bằng câu 'Could we book four seats together, please?' nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_hung_seats",
+      "type": "dialogue",
+      "speaker": "caobang_driver_hung",
+      "speaker_label": "Bác Tài Hùng · Tuyến Cao Bằng – Bản Giốc",
+      "location_badge": "Bến Xe Cao Bằng · Lên Xe",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_en": "Sure thing! I have four seats together right near the middle windows. All aboard soon!",
+      "text_vi": "Được luôn! Bác còn đúng bốn ghế liền nhau ngay khu cửa sổ giữa xe. Mọi người chuẩn bị lên xe nhé!",
+      "voice_en": "assets/audio/ep13_1/b07_hung_seats.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_kenji_window"
+    },
+    {
+      "id": "b08_kenji_window",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Lên Xe Đi Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_en": "I heard the mountain road to Ban Gioc has some of the prettiest valleys in Vietnam!",
+      "text_vi": "Mình nghe nói cung đường núi đi Bản Giốc có những thung lũng đẹp bậc nhất Việt Nam đấy!",
+      "voice_en": "assets/audio/ep13_1/b08_kenji_window.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b09_choice_window"
+    },
+    {
+      "id": "b09_choice_window",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Lên Xe Đi Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "prompt": "Nghe Kenji kể thung lũng đẹp mê hồn mà háo hức quá! {{call}} rủ cả nhóm chọn ghế sát cửa sổ nhé:",
+      "options": [
+        {
+          "label": "Let's grab window seats to enjoy the mountain view!",
+          "sub": "Chọn ghế cạnh cửa sổ để ngắm cảnh núi non đi mọi người!",
+          "speak_en": "Let's grab window seats to enjoy the mountain view!",
+          "correct": true,
+          "next": "b10_chloe_ready"
+        },
+        {
+          "label": "What time does the next bus to Ban Gioc leave?",
+          "sub": "Chuyến xe buýt tiếp theo đi Bản Giốc mấy giờ chạy ạ?",
+          "speak_en": "What time does the next bus to Ban Gioc leave?",
+          "correct": false,
+          "wrong_msg": "Mình đang chuẩn bị lên xe rồi! Chọn câu rủ ngồi sát cửa sổ ngắm núi ('Let's grab window seats to enjoy the mountain view!') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b10_chloe_ready",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Khởi Hành Tới Thác Bản Giốc!",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_en": "Window seats it is! Let us hop on board and start our Season Four adventure!",
+      "text_vi": "Chốt ghế cửa sổ luôn! Lên xe và bắt đầu hành trình Season 4 của tụi mình thôi nào!",
+      "voice_en": "assets/audio/ep13_1/b10_chloe_ready.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_outro"
+    },
+    {
+      "id": "b11_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Ngồi Ghế Cửa Sổ Vẫy Tay!",
+      "location_badge": "Hoàn Thành Bài 13.1 · Cao Bằng",
+      "bg": "assets/images/backgrounds/bg_caobang_station.webp?v=12.0.2",
+      "text_vi": "Chiếc xe buýt xanh bạc hà lăn bánh qua những dãy núi đá vôi trùng điệp! Bé Dofyn ngồi gọn bên cửa sổ cùng {{call}}, Kenji và Chloe cười tít mắt trao Con Dấu Hội Ngộ Cao Bằng. Điểm dừng kế tiếp: Bài 13.2 · Thác Bản Giốc!"
+    }
+  ]
+}

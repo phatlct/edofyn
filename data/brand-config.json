@@ -1,0 +1,35 @@
+{
+  "game_title": "Hành Trình Xuyên Việt · Bé Dofyn",
+  "team_name": "Team Nhung nói tiếng Trung",
+  "mascot_name": "Bé Dofyn",
+  "channels": [
+    {
+      "name": "Nhung nói tiếng Trung",
+      "handle": "@nhungnoitiengtrung",
+      "tagline": "Chia sẻ kiến thức học tiếng Trung & dự án cộng đồng",
+      "links": {
+        "tiktok": "https://www.tiktok.com/@nhungnoitiengtrung",
+        "facebook": "https://www.facebook.com/nhungnoitiengtrung",
+        "youtube": "https://www.youtube.com/@nhungnoitiengtrung",
+        "beacons": "https://beacons.ai/nhungnabee"
+      }
+    },
+    {
+      "name": "Nhà em Dofyn",
+      "handle": "@nhaemdofyn",
+      "tagline": "Một chiếc em bé trộm vía ăn ngoan ngủ ngoan",
+      "links": {
+        "tiktok": "https://www.tiktok.com/@nhaemdofyn",
+        "facebook": "https://www.facebook.com/nhaemdofyn"
+      }
+    }
+  ],
+  "donate": {
+    "enabled": true,
+    "button_label": "Mời ly trà sữa",
+    "message": "Game 100% miễn phí cho cả nhà cùng học! Bạn có thể bấm gửi 1 tim miễn phí cổ vũ bé Dofyn, ghé 2 kênh của nhà mình, hoặc hữu ý mời team ly cà phê/trà sữa tiếp sức làm thêm tập mới nhé!",
+    "qr_image": "assets/images/ui/qr_momo_dofyn.webp?v=12.0.2",
+    "qr_download": "assets/images/ui/qr_momo_dofyn.png",
+    "qr_download_name": "moi-tra-sua-nha-em-dofyn.png"
+  }
+}

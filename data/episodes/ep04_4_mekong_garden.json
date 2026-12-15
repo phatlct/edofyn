@@ -1,0 +1,314 @@
+{
+  "id": "ep04_4_mekong_garden",
+  "city": "Miệt Vườn Cần Thơ",
+  "title": "Tiệc Trái Cây & Kết Thúc Hành Trình",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_cantho_fruit_orchard.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_cantho_fruit_orchard.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+    "assets/images/npcs/orchard_owner_bay.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Can we pick fruit straight from the tree?",
+      "phonetic": "Ken wi pík fruut strây-t from đơ trii?",
+      "vi": "Tụi cháu có thể hái trái cây trực tiếp từ trên cây không ạ?",
+      "tip": "'Pick fruit straight from the tree' = hái trái cây tại vườn ngay trên cây — câu cực kỳ tự nhiên khi đi du lịch sinh thái!"
+    },
+    {
+      "en": "We traveled all the way from Hanoi to Can Tho.",
+      "phonetic": "Wi tre-vồ-đ ool đơ quây from Hà Nội tu Cần Thơ.",
+      "vi": "Tụi mình đã đi dọc suốt từ Hà Nội vào tận Cần Thơ.",
+      "tip": "'All the way from A to B' nhấn mạnh quãng đường đi xa xuyên suốt từ điểm đầu đến điểm cuối."
+    },
+    {
+      "en": "What was your favorite part of the trip?",
+      "phonetic": "Quót quơz do fây-vơ-rịt pạt ợp đơ trip?",
+      "vi": "Phần bạn thích nhất trong chuyến đi là gì?",
+      "tip": "Câu hỏi kinh điển dùng thì quá khứ ('was') để cùng bạn bè ôn lại kỷ niệm đẹp sau chuyến du lịch."
+    },
+    {
+      "en": "Every region had its own special charm.",
+      "phonetic": "Év-ri rii-chần hé-đ ít-x âu-n xpe-sồ cham.",
+      "vi": "Mỗi vùng miền đều có nét duyên rất riêng.",
+      "tip": "'Have its own special charm' = có nét quyến rũ/nét duyên riêng biệt — cách khen văn hóa vùng miền rất tinh tế!"
+    },
+    {
+      "en": "Thank you for an unforgettable journey across Vietnam!",
+      "phonetic": "Theng-kiu pho ần ăn-pho-ghét-tơ-bồ chơ-ni ơ-krót Việt Nam!",
+      "vi": "Cảm ơn vì một hành trình xuyên Việt không thể nào quên!",
+      "tip": "'Unforgettable journey' = hành trình khó quên; 'across Vietnam' = đi xuyên suốt khắp Việt Nam."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi xin hái trái cây tại vườn:",
+      "target_en": "Can we pick fruit straight from the tree?",
+      "options": [
+        {
+          "en": "Can we pick fruit straight from the tree?",
+          "vi": "Tụi cháu có thể hái trái cây trực tiếp từ trên cây không ạ?",
+          "correct": true
+        },
+        {
+          "en": "What was your favorite part of the trip?",
+          "vi": "Phần bạn thích nhất trong chuyến đi là gì?",
+          "correct": false
+        },
+        {
+          "en": "Every region had its own special charm.",
+          "vi": "Mỗi vùng miền đều có nét duyên rất riêng.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để kể về nét đẹp từng vùng miền: 'Mỗi vùng miền đều có nét duyên rất riêng.'",
+      "target_tokens": [
+        "Every",
+        "region",
+        "had",
+        "its",
+        "own",
+        "special",
+        "charm."
+      ],
+      "distractors": [
+        "tree"
+      ],
+      "translation_vi": "Mỗi vùng miền đều có nét duyên rất riêng."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_orchard_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Miệt Vườn Trái Cây · Cần Thơ",
+      "bg": "assets/images/backgrounds/bg_cantho_fruit_orchard.webp?v=12.0.2",
+      "text_vi": "Đi qua cây cầu gỗ nhỏ bắc ngang con rạch xanh mát, tụi mình đã tới chặng cuối cùng của Hành Trình Xuyên Việt: Miệt vườn trĩu quả ở Cần Thơ! Chôm chôm đỏ rực, măng cụt tím lịm treo sát đầu, còn Bác Bảy chủ vườn đang bê rổ trái cây ra đón kìa!",
+      "next": "b02_bay_welcome"
+    },
+    {
+      "id": "b02_bay_welcome",
+      "type": "dialogue",
+      "speaker": "orchard_owner_bay",
+      "speaker_label": "Bác Bảy · Chủ Miệt Vườn Cần Thơ",
+      "location_badge": "Miệt Vườn Trái Cây · Cần Thơ",
+      "bg": "assets/images/backgrounds/bg_cantho_fruit_orchard.webp?v=12.0.2",
+      "text_en": "Welcome to my fruit orchard in Can Tho! Feel free to taste the fresh rambutans.",
+      "text_vi": "Chào mừng {{call}} và Leo tới vườn trái cây Cần Thơ của bác! Cứ tự nhiên nếm thử chôm chôm tươi nhé.",
+      "voice_en": "assets/audio/ep04_4/b01_bay_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍒 Miệt Vườn Trĩu Quả!",
+      "next": "b02b_choice_orchard"
+    },
+    {
+      "id": "b02b_choice_orchard",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Bước vào vườn trái cây trĩu quả của Bác Bảy thích quá! {{call}} chọn cách bắt chuyện với bác nhé:",
+      "options": [
+        {
+          "label": "Can we pick fruit straight from the tree?",
+          "sub": "Hào hứng hái quả: Tụi cháu hái trái cây trực tiếp trên cây được không bác?",
+          "speak_en": "Can we pick fruit straight from the tree?",
+          "set_flag": {
+            "orchard_open": "pick"
+          },
+          "next": "b03_leo_pick"
+        },
+        {
+          "label": "We traveled all the way from Hanoi to Can Tho.",
+          "sub": "Khoe hành trình: Tụi cháu đi dọc suốt từ Hà Nội vào tận Cần Thơ đó bác!",
+          "speak_en": "We traveled all the way from Hanoi to Can Tho.",
+          "set_flag": {
+            "orchard_open": "journey"
+          },
+          "next": "b03_leo_pick"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_cantho_fruit_orchard.webp?v=12.0.2",
+      "location_badge": "Miệt Vườn Trái Cây · Cần Thơ"
+    },
+    {
+      "id": "b03_leo_pick",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Miệt Vườn Trái Cây · Cần Thơ",
+      "bg": "assets/images/backgrounds/bg_cantho_fruit_orchard.webp?v=12.0.2",
+      "text_en": "They look so juicy! Can we pick fruit straight from the tree?",
+      "text_vi": "Trông mọng nước quá trời! Tụi cháu có thể hái trái cây trực tiếp từ trên cây không bác?",
+      "voice_en": "assets/audio/ep04_4/b02_leo_pick.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_bay_journey"
+    },
+    {
+      "id": "b04_bay_journey",
+      "type": "dialogue",
+      "speaker": "orchard_owner_bay",
+      "speaker_label": "Bác Bảy · Chủ Miệt Vườn Cần Thơ",
+      "location_badge": "Chòi Hoàng Hôn Ven Sông Mê Kông",
+      "bg": "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+      "text_en": "Of course! I heard you traveled all the way from Hanoi to Can Tho. What was your favorite part of the trip?",
+      "text_vi": "Được quá đi chứ! Bác nghe nói {{call}} và Leo đi dọc suốt từ Hà Nội vào tận Cần Thơ. Phần thích nhất trong chuyến đi là gì nè?",
+      "voice_en": "assets/audio/ep04_4/b03_bay_journey.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Tiệc Hoàng Hôn Xuyên Việt!",
+      "next": "b05_choice_charm"
+    },
+    {
+      "id": "b05_choice_charm",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} chia sẻ cảm nhận chuyến đi",
+      "location_badge": "Chòi Hoàng Hôn Ven Sông Mê Kông",
+      "bg": "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+      "prompt": "Từ Phở Hà Nội, Vịnh Hạ Long, Đèn Lồng Hội An tới Chợ Nổi Cần Thơ — {{call}} nói với Bác Bảy rằng mỗi vùng miền đều có nét duyên rất riêng nhé:",
+      "options": [
+        {
+          "label": "Every region had its own special charm.",
+          "sub": "Mỗi vùng miền đều có nét duyên rất riêng.",
+          "speak_en": "Every region had its own special charm.",
+          "correct": true,
+          "explain": "Rất sâu sắc! 'Every region had its own special charm' là câu tổng kết chuyến đi cực hay và tự nhiên như người bản xứ.",
+          "next": "b06_leo_charm"
+        },
+        {
+          "label": "Can we pick fruit straight from the tree?",
+          "sub": "Tụi cháu có thể hái trái cây trực tiếp từ trên cây không ạ?",
+          "speak_en": "Can we pick fruit straight from the tree?",
+          "correct": false,
+          "wrong_msg": "Bác Bảy đang hỏi phần thích nhất trong chuyến đi — chọn câu khen mỗi vùng miền đều có nét duyên riêng nhé!"
+        },
+        {
+          "label": "What was your favorite part of the trip?",
+          "sub": "Phần bạn thích nhất trong chuyến đi là gì?",
+          "speak_en": "What was your favorite part of the trip?",
+          "correct": false,
+          "wrong_msg": "Đây là câu hỏi ngược lại — hãy trả lời Bác Bảy rằng mỗi vùng miền đều có nét duyên rất riêng nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_leo_charm",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Chòi Hoàng Hôn Ven Sông Mê Kông",
+      "bg": "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+      "text_en": "It is hard to choose! Every region had its own special charm, from Ha Long Bay to Hoi An.",
+      "text_vi": "Khó chọn quá bác ơi! Mỗi vùng miền đều có nét duyên rất riêng, từ Vịnh Hạ Long tới Phố Cổ Hội An.",
+      "voice_en": "assets/audio/ep04_4/b04_leo_charm.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_bay_cheers"
+    },
+    {
+      "id": "b07_bay_cheers",
+      "type": "dialogue",
+      "speaker": "orchard_owner_bay",
+      "speaker_label": "Bác Bảy · Chủ Miệt Vườn Cần Thơ",
+      "location_badge": "Chòi Hoàng Hôn Ven Sông Mê Kông",
+      "bg": "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+      "text_en": "Let us raise our glasses of iced tea! Thank you for an unforgettable journey across Vietnam!",
+      "text_vi": "Nào {{call}} và Leo cùng nâng ly trà đá mát lạnh lên! Cảm ơn vì một hành trình xuyên Việt không thể nào quên!",
+      "voice_en": "assets/audio/ep04_4/b05_bay_cheers.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_choice_farewell"
+    },
+    {
+      "id": "b08_choice_farewell",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} nâng ly chúc mừng hành trình",
+      "location_badge": "Chòi Hoàng Hôn Ven Sông Mê Kông",
+      "bg": "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+      "prompt": "Nắng hoàng hôn nhuộm vàng cả dòng Mê Kông! {{call}} cùng Leo và Bé Dofyn nói lời cảm ơn cho hành trình xuyên Việt khó quên này nhé:",
+      "options": [
+        {
+          "label": "Thank you for an unforgettable journey across Vietnam!",
+          "sub": "Cảm ơn vì một hành trình xuyên Việt không thể nào quên!",
+          "speak_en": "Thank you for an unforgettable journey across Vietnam!",
+          "correct": true,
+          "explain": "Quá cảm xúc! Chúc mừng bạn đã tự tin giao tiếp tiếng Anh từ Hà Nội vào tận Cần Thơ!",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "We traveled all the way from Hanoi to Can Tho.",
+          "sub": "Tụi mình đã đi dọc suốt từ Hà Nội vào tận Cần Thơ.",
+          "speak_en": "We traveled all the way from Hanoi to Can Tho.",
+          "correct": false,
+          "wrong_msg": "Đây là câu kể lộ trình — chọn câu cảm ơn vì một hành trình xuyên Việt không thể nào quên để nâng ly nha!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Bài 4.4 · Miệt Vườn Cần Thơ",
+      "bg": "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+      "text_vi": "Chúc mừng {{call}} đã hoàn thành xuất sắc cả 16 chặng đường từ Hà Nội, Vịnh Hạ Long, Huế, Hội An, Sài Gòn tới Cần Thơ! Nhận ngay Con Dấu Miệt Vườn rồi ghé ★ Góc Ôn Bài Phương Nam để rinh Con Dấu Xuyên Việt danh giá nhất nhé!",
+      "grammar_tip": "Mẹo nhớ nhanh: Kể lộ trình xuyên suốt dùng 'all the way from A to B' · Khen nét riêng vùng miền dùng 'had its own special charm' · Cảm ơn kỷ niệm khó quên dùng 'an unforgettable journey across Vietnam!'",
+      "set_flag": {
+        "completed_ep04_4_mekong_garden": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Can we pick fruit straight from the tree?",
+      "vi": "Tụi cháu có thể hái trái cây trực tiếp từ trên cây không ạ?"
+    },
+    {
+      "en": "We traveled all the way from Hanoi to Can Tho.",
+      "vi": "Tụi mình đã đi dọc suốt từ Hà Nội vào tận Cần Thơ."
+    },
+    {
+      "en": "What was your favorite part of the trip?",
+      "vi": "Phần bạn thích nhất trong chuyến đi là gì?"
+    },
+    {
+      "en": "Every region had its own special charm.",
+      "vi": "Mỗi vùng miền đều có nét duyên rất riêng."
+    },
+    {
+      "en": "Thank you for an unforgettable journey across Vietnam!",
+      "vi": "Cảm ơn vì một hành trình xuyên Việt không thể nào quên!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_cantho_garden",
+    "name": "Con Dấu Miệt Vườn",
+    "subtitle": "Hoàn thành Bài 4.4 · Tiệc Trái Cây Cần Thơ"
+  },
+  "reward_items": [
+    "outfit_khanran"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "orchard_owner_bay",
+      "label": "Bác Bảy"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "id": "ep12_2_hagiang_gas",
+  "city": "Hà Giang",
+  "title": "Bài 12.2 · Đổ Xăng & Bơm Lốp Giữa Đèo",
+  "level": 4,
+  "ambient": "mountain_mist",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "hagiang_mechanic_tung",
+      "label": "Chú Tùng"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hagiang_pass_overlook.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/hagiang_mechanic_tung.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_hagiang.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Please fill up the tank!",
+      "phonetic": "P-lii-z fiu ắp đơ tăng-k!",
+      "vi": "Làm ơn đổ đầy bình xăng giúp con!",
+      "tip": "Câu ngắn gọn, chuẩn bản xứ nhất khi ghé cây xăng: 'Fill up the tank'."
+    },
+    {
+      "en": "Could you check the back tire pressure?",
+      "phonetic": "Cút diu chéc-k đơ bác-k tai-ơ p-rét-sơ?",
+      "vi": "Chú kiểm tra áp suất lốp sau giúp con được không ạ?",
+      "tip": "'Back tire' = lốp sau; 'tire pressure' = áp suất hơi trong lốp."
+    },
+    {
+      "en": "Regular ninety-five gas is fine!",
+      "phonetic": "Ré-ghiu-lơ nai-n-ti phai-v gát-x i-z phai-n!",
+      "vi": "Đổ xăng 95 thường là được rồi ạ!",
+      "tip": "'... is fine' = dùng loại đó là ổn/được rồi."
+    },
+    {
+      "en": "Can you pump it up a little bit?",
+      "phonetic": "Ken diu păm-p ít ắp ơ lít-tồ bít?",
+      "vi": "Chú bơm căng lên thêm một chút được không ạ?",
+      "tip": "'Pump it up' = bơm hơi vào lốp xe hoặc bóng."
+    },
+    {
+      "en": "How far is it to the next viewpoint?",
+      "phonetic": "Hao fa i-z ít tu đơ néc-x-t viu-poi-n-t?",
+      "vi": "Từ đây đến điểm ngắm cảnh tiếp theo còn bao xa ạ?",
+      "tip": "'How far is it to + địa điểm?' = câu hỏi khoảng cách chuẩn nhất khi đi phượt."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu nhờ đổ đầy bình xăng:",
+      "target_en": "Please fill up the tank!",
+      "options": [
+        {
+          "en": "Please fill up the tank!",
+          "vi": "Làm ơn đổ đầy bình xăng giúp con!",
+          "correct": true
+        },
+        {
+          "en": "Could you check the back tire pressure?",
+          "vi": "Chú kiểm tra áp suất lốp sau giúp con được không ạ?",
+          "correct": false
+        },
+        {
+          "en": "How far is it to the next viewpoint?",
+          "vi": "Từ đây đến điểm ngắm cảnh tiếp theo còn bao xa ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi khoảng cách: 'Từ đây đến điểm ngắm cảnh tiếp theo còn bao xa ạ?'",
+      "target_tokens": [
+        "How",
+        "far",
+        "is",
+        "it",
+        "to",
+        "the",
+        "next",
+        "viewpoint?"
+      ],
+      "distractors": [
+        "tank"
+      ],
+      "translation_vi": "Từ đây đến điểm ngắm cảnh tiếp theo còn bao xa ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu nhờ kiểm tra áp suất lốp sau rồi chọn đáp án đúng:",
+      "target_en": "Could you check the back tire pressure?",
+      "options": [
+        {
+          "en": "Could you check the back tire pressure?",
+          "vi": "Chú kiểm tra áp suất lốp sau giúp con được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Regular ninety-five gas is fine!",
+          "vi": "Đổ xăng 95 thường là được rồi ạ!",
+          "correct": false
+        },
+        {
+          "en": "Can you pump it up a little bit?",
+          "vi": "Chú bơm căng lên thêm một chút được không ạ?",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Please fill up the tank!",
+      "vi": "Làm ơn đổ đầy bình xăng giúp con!"
+    },
+    {
+      "en": "Could you check the back tire pressure?",
+      "vi": "Chú kiểm tra áp suất lốp sau giúp con được không ạ?"
+    },
+    {
+      "en": "Regular ninety-five gas is fine!",
+      "vi": "Đổ xăng 95 thường là được rồi ạ!"
+    },
+    {
+      "en": "Can you pump it up a little bit?",
+      "vi": "Chú bơm căng lên thêm một chút được không ạ?"
+    },
+    {
+      "en": "How far is it to the next viewpoint?",
+      "vi": "Từ đây đến điểm ngắm cảnh tiếp theo còn bao xa ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_hagiang_gas",
+    "name": "Con Dấu Trạm Xăng Giữa Đèo",
+    "subtitle": "Chặng 12 · Hà Giang (Bài 12.2)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Trạm Dừng Giữa Đèo",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_vi": "Vượt qua bao khúc cua tay áo leo lên đèo cao Quản Bạ, kim xăng bắt đầu chạm vạch thấp và bánh sau xe Kenji hơi xóc trên đường đá. May quá, ngay bên vách núi có trạm xăng kiêm tiệm sửa xe nhỏ xinh của Chú Tùng!",
+      "next": "b02_tung_hi"
+    },
+    {
+      "id": "b02_tung_hi",
+      "type": "dialogue",
+      "speaker": "hagiang_mechanic_tung",
+      "speaker_label": "Chú Tùng · Chủ Trạm Xăng Giữa Đèo",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_en": "Pull right in, travelers! Climbing those steep mountain passes burns fuel fast. What can I help you with today?",
+      "text_vi": "Chạy thẳng vào đây mấy đứa! Leo mấy con dốc đèo cao tốn xăng nhanh lắm đó. Hôm nay chú giúp gì cho tụi con nào?",
+      "voice_en": "assets/audio/ep12_2/b01_tung_hi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "⛽ Trạm Xăng Trên Mây!",
+      "next": "b03_choice_fill"
+    },
+    {
+      "id": "b03_choice_fill",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "prompt": "Đường đèo phía trước còn dài nên cứ đổ đầy bình cho yên tâm! {{call}} nói với Chú Tùng nhé:",
+      "options": [
+        {
+          "label": "Please fill up the tank!",
+          "sub": "Làm ơn đổ đầy bình xăng giúp con!",
+          "speak_en": "Please fill up the tank!",
+          "correct": true,
+          "next": "b04_tung_fill"
+        },
+        {
+          "label": "How far is it to the next viewpoint?",
+          "sub": "Từ đây đến điểm ngắm cảnh tiếp theo còn bao xa ạ?",
+          "speak_en": "How far is it to the next viewpoint?",
+          "correct": false,
+          "wrong_msg": "Xe sắp cạn xăng rồi {{call}} ơi! Nói Chú Tùng đổ đầy bình ('Please fill up the tank!') trước đã nha!"
+        }
+      ]
+    },
+    {
+      "id": "b04_tung_fill",
+      "type": "dialogue",
+      "speaker": "hagiang_mechanic_tung",
+      "speaker_label": "Chú Tùng · Chủ Trạm Xăng Giữa Đèo",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_en": "Got it, filling both bikes right to the top! Wait, your friend's back tire looks a little soft on the gravel. Want me to take a look?",
+      "text_vi": "Ok con, đổ đầy ắp cả hai xe luôn! Khoan đã, lốp sau xe cậu bạn con nhìn hơi non hơi trên nền sỏi kìa. Để chú kiểm tra xem sao nhé?",
+      "voice_en": "assets/audio/ep12_2/b02_tung_fill.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b05_kenji_tire"
+    },
+    {
+      "id": "b05_kenji_tire",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_en": "Whoa, good catch! No wonder my bike felt bouncy on the last curve! Ask Uncle Tung to check the back tire pressure!",
+      "text_vi": "Ồ, chú tinh mắt thật! Thảo nào khúc cua vừa rồi mình thấy đuôi xe hơi bồng bềnh! {{call}} nhờ Chú Tùng kiểm tra áp suất lốp sau giúp mình với!",
+      "voice_en": "assets/audio/ep12_2/b06_kenji_tire.mp3?v=12.0.2",
+      "puppet_fx": "shock_shake",
+      "next": "b06_choice_tire"
+    },
+    {
+      "id": "b06_choice_tire",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "prompt": "{{call}} lịch sự nhờ Chú Tùng kiểm tra áp suất lốp sau xe cho Kenji nhé:",
+      "options": [
+        {
+          "label": "Could you check the back tire pressure?",
+          "sub": "Chú kiểm tra áp suất lốp sau giúp con được không ạ?",
+          "speak_en": "Could you check the back tire pressure?",
+          "correct": true,
+          "next": "b07_tung_gauge"
+        },
+        {
+          "label": "Please fill up the tank!",
+          "sub": "Làm ơn đổ đầy bình xăng giúp con!",
+          "speak_en": "Please fill up the tank!",
+          "correct": false,
+          "wrong_msg": "Chú Tùng đang đổ xăng rồi mà {{call}}! Giờ nhờ chú kiểm tra áp suất lốp sau ('Could you check the back tire pressure?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_tung_gauge",
+      "type": "dialogue",
+      "speaker": "hagiang_mechanic_tung",
+      "speaker_label": "Chú Tùng · Chủ Trạm Xăng Giữa Đèo",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_en": "Let's test it with my gauge. Yep, it's a little low from the cool mountain air, no puncture! Just tell me how you want to finish up!",
+      "text_vi": "Để chú đo bằng đồng hồ xem nào... Đúng rồi, chỉ hơi xuống hơi do khí hậu núi lạnh thôi, không bị thủng đâu! Mấy đứa dặn thêm chú làm nốt gì nào?",
+      "voice_en": "assets/audio/ep12_2/b03_tung_gauge.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_dofyn_bell"
+    },
+    {
+      "id": "b08_dofyn_bell",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Thợ Máy Tí Hon",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_vi": "Ngồi trên ghế gỗ dưới mái hiên, Bé Dofyn nghe tiếng máy bơm hơi kêu 'xì xì' liền chu môi phồng má bắt chước 'phì phì' theo cực nghiêm túc, làm Chú Tùng và Kenji cười vỡ bụng!",
+      "comic_badge": "👶 Thợ Máy Tí Hon Dofyn!",
+      "next": "b09_branch_service"
+    },
+    {
+      "id": "b09_branch_service",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "prompt": "{{call}} dặn Chú Tùng chọn loại xăng hoặc bơm căng lốp cho chuẩn trước khi đi tiếp nhé (cả 2 đều đúng!):",
+      "options": [
+        {
+          "label": "Regular ninety-five gas is fine!",
+          "sub": "Đổ xăng 95 thường là được rồi ạ!",
+          "speak_en": "Regular ninety-five gas is fine!",
+          "next": "b10a_tung_gas"
+        },
+        {
+          "label": "Can you pump it up a little bit?",
+          "sub": "Chú bơm căng lên thêm một chút được không ạ?",
+          "speak_en": "Can you pump it up a little bit?",
+          "next": "b10b_tung_pump"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b10a_tung_gas",
+      "type": "dialogue",
+      "speaker": "hagiang_mechanic_tung",
+      "speaker_label": "Chú Tùng · Chủ Trạm Xăng Giữa Đèo",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_en": "Ninety-five unleaded is best for steep climbs! Both tanks are full and the tire is topped up nicely!",
+      "text_vi": "Xăng 95 là leo đèo khỏe nhất luôn! Cả hai bình đã đầy ắp và lốp cũng bơm chuẩn áp suất rồi nha!",
+      "voice_en": "assets/audio/ep12_2/b04a_tung_gas.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_far"
+    },
+    {
+      "id": "b10b_tung_pump",
+      "type": "dialogue",
+      "speaker": "hagiang_mechanic_tung",
+      "speaker_label": "Chú Tùng · Chủ Trạm Xăng Giữa Đèo",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_en": "Pumped right up to the sweet spot! Firm enough for two riders and luggage, yet still grippy on mountain asphalt!",
+      "text_vi": "Bơm căng đúng chuẩn vàng rồi nha! Đủ chắc chở cả người lẫn hành lý mà vẫn bám đường đèo cực êm!",
+      "voice_en": "assets/audio/ep12_2/b04b_tung_pump.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_far"
+    },
+    {
+      "id": "b11_kenji_far",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "text_en": "Awesome, the bikes feel brand new! Hey, let's ask Uncle Tung how far it is to Heaven's Gate viewpoint!",
+      "text_vi": "Tuyệt vời, xe chạy êm ru như mới luôn! Này {{call}}, hỏi Chú Tùng xem từ đây lên điểm ngắm cảnh Cổng Trời còn bao xa nữa nhé!",
+      "voice_en": "assets/audio/ep12_2/b07_kenji_far.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b12_choice_far"
+    },
+    {
+      "id": "b12_choice_far",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Trạm Xăng & Bơm Lốp Giữa Đèo · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_gas_station.webp?v=12.0.2",
+      "prompt": "{{call}} hỏi Chú Tùng khoảng cách tới điểm ngắm cảnh tiếp theo nhé:",
+      "options": [
+        {
+          "label": "How far is it to the next viewpoint?",
+          "sub": "Từ đây đến điểm ngắm cảnh tiếp theo còn bao xa ạ?",
+          "speak_en": "How far is it to the next viewpoint?",
+          "correct": true,
+          "next": "b13_tung_gift"
+        },
+        {
+          "label": "Can you pump it up a little bit?",
+          "sub": "Chú bơm căng lên thêm một chút được không ạ?",
+          "speak_en": "Can you pump it up a little bit?",
+          "correct": false,
+          "wrong_msg": "Lốp bơm xong chuẩn rồi mà {{call}}! Hỏi Chú Tùng xem tới điểm ngắm cảnh tiếp theo còn bao xa ('How far is it to the next viewpoint?') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b13_tung_gift",
+      "type": "dialogue",
+      "speaker": "hagiang_mechanic_tung",
+      "speaker_label": "Chú Tùng · Chủ Trạm Xăng Giữa Đèo",
+      "location_badge": "Khúc Cua Đèo Hoa Tam Giác Mạch · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_pass_overlook.webp?v=12.0.2",
+      "text_en": "Only fifteen minutes up this ridge! Oh, and it gets chilly at the top, so my wife knitted these warm Ha Giang buckwheat-flower windbreaker outfits for you and baby Dofyn!",
+      "text_vi": "Chỉ còn 15 phút leo dốc nữa thôi con! À, lên đỉnh gió lạnh lắm nên cô nhà chú gửi tặng {{call}} và Bé Dofyn Bộ Áo Phượt Đèo & Hoa Tam Giác Mạch Hà Giang siêu ấm này nè!",
+      "voice_en": "assets/audio/ep12_2/b05_tung_gift.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎁 Quà Trang Phục Hà Giang!",
+      "next": "b14_dofyn_outfit"
+    },
+    {
+      "id": "b14_dofyn_outfit",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Thời Trang Cao Nguyên Đá",
+      "location_badge": "Khúc Cua Đèo Hoa Tam Giác Mạch · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_pass_overlook.webp?v=12.0.2",
+      "text_vi": "Bé Dofyn mặc ngay chiếc áo khoác gió sắc tím hoa tam giác mạch viền thổ cẩm cùng mũ len quả bông hồng xinh xắn, ôm bó hoa nhỏ cười tít mắt giữa nắng gió đèo cao! Mở Tủ Đồ là mặc được ngay cho cả bạn và Bé Dofyn đó!",
+      "next": "b15_outro"
+    },
+    {
+      "id": "b15_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Bài 12.2",
+      "location_badge": "Khúc Cua Đèo Hoa Tam Giác Mạch · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_pass_overlook.webp?v=12.0.2",
+      "text_vi": "Quá đỉnh {{call}} ơi! {{call}} vừa nhận Con Dấu Trạm Xăng Giữa Đèo và mở khóa Bộ Trang Phục Thứ 10 · Bộ Áo Phượt Đèo Hà Giang độc quyền Chặng 12! Ôn nhanh 5 câu thực chiến trước khi lên Cổng Trời nha!"
+    }
+  ],
+  "reward_items": [
+    "outfit_hagiang_pass"
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "id": "ep02_1_halong_cruise",
+  "city": "Bến Tàu Tuần Châu",
+  "title": "Chuyến Tàu Xanh Ngọc",
+  "level": 1,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_halong_pier.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_halong_pier.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+    "assets/images/npcs/captain_tuan.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_sailor.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_halong_cruise",
+    "name": "Con Dấu Tàu Xanh Ngọc",
+    "subtitle": "Hoàn thành Bài 2.1 · Bến Tàu Tuần Châu"
+  },
+  "reward_items": [],
+  "learn_cards": [
+    {
+      "en": "It's so beautiful!",
+      "phonetic": "Ít-xờ xâu biu-ti-phồ!",
+      "vi": "Đẹp quá trời luôn!",
+      "tip": "Câu khen cảnh vật cực dễ nhớ: 'It's so + [tính từ]' — dùng ở đâu cũng chuẩn!"
+    },
+    {
+      "en": "The weather is great!",
+      "phonetic": "Đơ que-đờ i-z grết!",
+      "vi": "Thời tiết hôm nay tuyệt quá!",
+      "tip": "'Weather' = thời tiết, 'great' = tuyệt vời. Rất hay dùng để bắt chuyện khi đi du lịch."
+    },
+    {
+      "en": "Look at the blue sea!",
+      "phonetic": "Lúc ẹt đơ blu xi!",
+      "vi": "Nhìn mặt biển xanh kìa!",
+      "tip": "'Look at + [vật gì đó]' = Nhìn vào... kìa!"
+    },
+    {
+      "en": "It's sunny and cool.",
+      "phonetic": "Ít-xờ xăn-ni en cul.",
+      "vi": "Trời có nắng mà gió mát rượi.",
+      "tip": "'Sunny' = có nắng, 'cool' = mát mẻ — bộ đôi miêu tả thời tiết biển cực hay."
+    },
+    {
+      "en": "What a nice boat!",
+      "phonetic": "Goát ơ nai-xờ bốt!",
+      "vi": "Con tàu đẹp ghê!",
+      "tip": "Công thức cảm thán siêu tự nhiên: 'What a nice + [danh từ]!'."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu khen thời tiết tuyệt vời:",
+      "target_en": "The weather is great!",
+      "options": [
+        {
+          "en": "The weather is great!",
+          "vi": "Thời tiết hôm nay tuyệt quá!",
+          "correct": true
+        },
+        {
+          "en": "Look at the blue sea!",
+          "vi": "Nhìn mặt biển xanh kìa!",
+          "correct": false
+        },
+        {
+          "en": "What a nice boat!",
+          "vi": "Con tàu đẹp ghê!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Trời có nắng mà gió mát rượi.'",
+      "target_tokens": [
+        "It's",
+        "sunny",
+        "and",
+        "cool."
+      ],
+      "distractors": [
+        "boat"
+      ],
+      "translation_vi": "Trời có nắng mà gió mát rượi."
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "It's so beautiful!",
+      "vi": "Đẹp quá trời luôn!"
+    },
+    {
+      "en": "The weather is great!",
+      "vi": "Thời tiết hôm nay tuyệt quá!"
+    },
+    {
+      "en": "Look at the blue sea!",
+      "vi": "Nhìn mặt biển xanh kìa!"
+    },
+    {
+      "en": "It's sunny and cool.",
+      "vi": "Trời có nắng mà gió mát rượi."
+    },
+    {
+      "en": "What a nice boat!",
+      "vi": "Con tàu đẹp ghê!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_pier_intro",
+      "type": "narration",
+      "bg": "assets/images/backgrounds/bg_halong_pier.webp?v=12.0.2",
+      "location_badge": "Bến Tàu Tuần Châu · Hạ Long",
+      "speaker": "dofyn_sailor",
+      "speaker_label": "Bé Dofyn · Thủy Thủ Nhí Hạ Long",
+      "puppet_fx": "talk-bounce",
+      "text_vi": "A ha, chào mừng {{call}} đặt chân tới Chặng 2 — Vịnh Hạ Long! Bé Dofyn đã đội sẵn mũ thủy thủ trắng gắn mỏ neo vàng, mặc áo yếm cổ thủy thủ cực bảnh rồi nè! Tàu buồm gỗ đang đợi ngay cầu cảng kia, lên gặp Chú Tuấn Thuyền Trưởng thôi!",
+      "next": "b02_cap_welcome",
+      "comic_badge": "⚓ Thủy Thủ Nhí Dofyn!"
+    },
+    {
+      "id": "b02_cap_welcome",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_halong_pier.webp?v=12.0.2",
+      "location_badge": "Bến Tàu Tuần Châu · Hạ Long",
+      "speaker": "captain_tuan",
+      "speaker_label": "Chú Tuấn (Thuyền trưởng vui tính)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "LÊN TÀU!",
+      "text_en": "Welcome aboard! What a nice boat, right?",
+      "text_vi": "Chào mừng {{call}} và Leo lên tàu! Chiếc du thuyền này đẹp hết ý đúng không nào?",
+      "voice_en": "assets/audio/ep02_1/b01_cap_welcome.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Welcome aboard!",
+        "explain": "Khi lên tàu thủy hoặc máy bay, nhân viên thường chào 'Welcome aboard!' = Chào mừng quý khách lên tàu/chuyến bay!"
+      },
+      "next": "b03_choice_boat"
+    },
+    {
+      "id": "b03_choice_boat",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_halong_pier.webp?v=12.0.2",
+      "location_badge": "Bến Tàu Tuần Châu · Hạ Long",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Khen con tàu của Chú Tuấn thật đẹp nhé!",
+      "options": [
+        {
+          "label": "What a nice boat!",
+          "sub": "Con tàu đẹp ghê!",
+          "speak_en": "What a nice boat!",
+          "correct": true,
+          "next": "b04_leo_sea"
+        },
+        {
+          "label": "Where is the bus stop?",
+          "sub": "Trạm xe buýt ở đâu ạ?",
+          "correct": false,
+          "wrong_msg": "Haha, giữa biển Vịnh Hạ Long làm gì có xe buýt hả {{call}}! Chọn câu khen con tàu nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_leo_sea",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+      "location_badge": "Boong Tàu Giữa Vịnh Hạ Long",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Mắt chữ A mồm chữ O)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "ĐẸP XỈU!",
+      "text_en": "Whoa! Look at the blue sea! It's so beautiful!",
+      "text_vi": "Ối giời ơi {{call}} nhìn mặt biển xanh ngọc kìa! Đẹp như trong phim hoạt hình luôn ấy!",
+      "voice_en": "assets/audio/ep02_1/b02_leo_sea.mp3?v=12.0.2",
+      "next": "b04b_choice_admire_bay"
+    },
+    {
+      "id": "b04b_choice_admire_bay",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} trầm trồ cùng Leo trên boong tàu",
+      "location_badge": "Du Thuyền Xanh Ngọc · Vịnh Hạ Long",
+      "prompt": "Biển xanh ngọc và nắng gió mát rượi! {{call}} hưởng ứng cùng Leo theo ý mình nhé (cả 2 đều hay):",
+      "options": [
+        {
+          "label": "It's so beautiful!",
+          "sub": "Cảnh ở đây đẹp quá trời luôn!",
+          "speak_en": "It's so beautiful!",
+          "correct": true,
+          "next": "b05_cap_weather"
+        },
+        {
+          "label": "Look at the blue sea!",
+          "sub": "Nhìn mặt biển xanh biếc kìa!",
+          "speak_en": "Look at the blue sea!",
+          "correct": true,
+          "next": "b05_cap_weather"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2"
+    },
+    {
+      "id": "b05_cap_weather",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+      "location_badge": "Boong Tàu Giữa Vịnh Hạ Long",
+      "speaker": "captain_tuan",
+      "speaker_label": "Chú Tuấn (Cầm ống nhòm)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "Haha, do not drop your phone in the bay! The weather is great today!",
+      "text_vi": "Haha, cầm chắc điện thoại kẻo rớt xuống cho cá xem TikTok đấy! Thời tiết hôm nay đúng chuẩn đi vịnh luôn!",
+      "voice_en": "assets/audio/ep02_1/b03_cap_weather.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Nói về thời tiết hôm nay",
+        "explain": "'The weather is great today!' = Hôm nay thời tiết tuyệt vời! Có thể đổi 'great' thành 'nice' hoặc 'cool' đều tự nhiên."
+      },
+      "next": "b06_choice_weather"
+    },
+    {
+      "id": "b06_choice_weather",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+      "location_badge": "Boong Tàu Giữa Vịnh Hạ Long",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Gió biển thổi mát rượi, nắng vàng ươm. {{call}} đáp lại Chú Tuấn thế nào?",
+      "options": [
+        {
+          "label": "It's sunny and cool.",
+          "sub": "Trời có nắng mà gió mát rượi.",
+          "speak_en": "It's sunny and cool.",
+          "correct": true,
+          "set_flag": {
+            "sailed_halong": true
+          },
+          "next": "b07_leo_sunny"
+        },
+        {
+          "label": "One beef pho, please.",
+          "sub": "Cho một bát phở bò nhé.",
+          "correct": false,
+          "wrong_msg": "Từ từ {{call}} ơi, bữa trưa hải sản ở bài sau mới ăn, giờ đang khen thời tiết mà!"
+        }
+      ]
+    },
+    {
+      "id": "b07_leo_sunny",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+      "location_badge": "Boong Tàu Giữa Vịnh Hạ Long",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Đang giơ tay đón gió)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "It's sunny and cool. I love Ha Long Bay!",
+      "text_vi": "Nắng đẹp mà mát rượi luôn! Mình mê Vịnh Hạ Long mất rồi {{call}} ơi!",
+      "voice_en": "assets/audio/ep02_1/b04_leo_sunny.mp3?v=12.0.2",
+      "next": "b08_cap_sail"
+    },
+    {
+      "id": "b08_cap_sail",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+      "location_badge": "Boong Tàu Giữa Vịnh Hạ Long",
+      "speaker": "captain_tuan",
+      "speaker_label": "Chú Tuấn (Kéo còi tàu)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "TU HÚT!",
+      "text_en": "Ready to sail to the limestone islands? Let's go!",
+      "text_vi": "{{call}} và Leo sẵn sàng ra các đảo đá vôi giữa vịnh chưa? Khởi hành thôi!",
+      "voice_en": "assets/audio/ep02_1/b05_cap_sail.mp3?v=12.0.2",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+      "location_badge": "Hoàn Thành Bài 2.1 · Vịnh Hạ Long",
+      "speaker": "dofyn_sailor",
+      "text_vi": "Tuyệt vời {{call}} ơi! Thủy thủ nhí Dofyn giơ tay chào kiểu hải quân trao ngay Con Dấu Tàu Xanh Ngọc — mở màn Chặng 2 Vịnh Hạ Long cực kỳ rực rỡ!",
+      "speaker_label": "Bé Dofyn · Thủy Thủ Nhí Hạ Long"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "captain_tuan",
+      "label": "Thuyền Trưởng Tuấn"
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+@keyframes idleBreathe {
+  0%, 100% { transform: translate3d(0, 0, 0) scaleY(1); }
+  50% { transform: translate3d(0, -4px, 0) scaleY(1.025); }
+}
+
+@keyframes talkBounce {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  35% { transform: translate3d(0, -12px, 0) scale(1.04, 0.96); }
+  70% { transform: translate3d(0, 2px, 0) scale(0.98, 1.02); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes talkPulse {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(0, -4px, 0) scale(1.02, 0.985); }
+}
+
+@keyframes comedyShake {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  20% { transform: translate3d(-9px, -2px, 0) rotate(-4deg); }
+  40% { transform: translate3d(9px, 0, 0) rotate(4deg); }
+  60% { transform: translate3d(-6px, -2px, 0) rotate(-3deg); }
+  80% { transform: translate3d(6px, 0, 0) rotate(3deg); }
+}
+
+@keyframes stampSlam {
+  0% { transform: scale(2.2) rotate(-18deg); opacity: 0; }
+  70% { transform: scale(0.94) rotate(-5deg); opacity: 1; }
+  100% { transform: scale(1) rotate(-5deg); opacity: 1; }
+}
+
+@keyframes leafFall {
+  0% { transform: translate3d(0, -20px, 0) rotate(0deg); opacity: 0; }
+  15% { opacity: 0.85; }
+  100% { transform: translate3d(45px, 240px, 0) rotate(160deg); opacity: 0; }
+}
+
+@keyframes floatHeart {
+  0% { transform: translate3d(0, 0, 0) scale(0.7); opacity: 1; }
+  100% { transform: translate3d(0, -140px, 0) scale(1.3); opacity: 0; }
+}
+
+@keyframes cloverFall {
+  0% { transform: translate3d(0, -30px, 0) rotate(0deg) scale(0.8); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 0.95; }
+  100% { transform: translate3d(32px, 260px, 0) rotate(240deg) scale(1.1); opacity: 0; }
+}
+
+@keyframes auraFloat {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-8deg) scale(0.95); opacity: 0.82; }
+  50% { transform: translate3d(0, -8px, 0) rotate(10deg) scale(1.12); opacity: 1; }
+}
+
+.puppet-idle {
+  animation: idleBreathe 3s ease-in-out infinite;
+  will-change: transform;
+}
+
+.is-talking .chibi-puppet-img,
+.is-talking .puppet-rig {
+  animation: talkPulse 0.32s ease-in-out infinite;
+}
+
+.fx-talk-bounce { animation: talkBounce 0.45s ease-out; }
+.fx-comedy-shake { animation: comedyShake 0.5s ease-in-out; }
+.fx-stamp-slam { animation: stampSlam 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards; }
+
+.ambient-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.ambient-leaf {
+  position: absolute;
+  width: 12px;
+  height: 8px;
+  border-radius: 999px 0 999px 0;
+  background: #f5b841;
+  animation: leafFall 6.5s linear infinite;
+  will-change: transform, opacity;
+}
+
+.heart-particle {
+  position: fixed;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 300;
+  animation: floatHeart 1.2s ease-out forwards;
+}
+
+.clover-particle {
+  position: fixed;
+  width: 26px;
+  height: 26px;
+  pointer-events: none;
+  z-index: 310;
+  animation: cloverFall 1.55s ease-in forwards;
+  filter: drop-shadow(0 2px 4px rgba(24, 110, 56, 0.28));
+}
+
+/* Puppet Rig (Player + Equipped Accessories & Aura) */
+.puppet-rig {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.puppet-rig--story {
+  width: 210px;
+  height: 210px;
+}
+
+.puppet-rig--wardrobe {
+  width: 146px;
+  height: 146px;
+}
+
+.puppet-rig--mini {
+  width: 54px;
+  height: 54px;
+  background: #fff4dc;
+  border-radius: 14px;
+  border: 1.5px solid var(--border-gold);
+  padding: 2px;
+  flex-shrink: 0;
+}
+
+.puppet-rig-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.puppet-rig--story .puppet-rig-img {
+  filter: drop-shadow(0 10px 14px rgba(45, 25, 10, 0.34));
+}
+
+/* Non La Pho Co overlay */
+.equip-nonla {
+  position: absolute;
+  top: -11%;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  width: 68%;
+  height: auto;
+  z-index: 4;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 6px rgba(68, 42, 12, 0.32));
+}
+
+.puppet-rig--mini .equip-nonla {
+  top: -14%;
+  width: 78%;
+}
+
+/* Mua Co 4 La Aura around character */
+.equip-clover-aura {
+  position: absolute;
+  inset: -6%;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.aura-clover {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  animation: auraFloat 2.4s ease-in-out infinite;
+  filter: drop-shadow(0 2px 5px rgba(28, 128, 66, 0.35));
+}
+
+.puppet-rig--wardrobe .aura-clover {
+  width: 18px;
+  height: 18px;
+}
+
+.puppet-rig--mini .aura-clover {
+  width: 12px;
+  height: 12px;
+}
+
+.aura-clover.c1 { top: 8%; left: 2%; animation-delay: 0s; }
+.aura-clover.c2 { top: 14%; right: 2%; animation-delay: 0.6s; }
+.aura-clover.c3 { bottom: 18%; left: 0%; animation-delay: 1.2s; }
+.aura-clover.c4 { bottom: 12%; right: 4%; animation-delay: 1.8s; }
+
+/* Khung Ho Chieu Sen Vang */
+.frame-gold-lotus {
+  border: 2.5px solid #d99b26 !important;
+  background: linear-gradient(145deg, #fffdf5 0%, #fff4d2 100%) !important;
+  box-shadow: 0 0 0 2px rgba(246, 198, 92, 0.45), 0 8px 20px rgba(178, 118, 16, 0.2) !important;
+  position: relative;
+}
+
+.frame-gold-lotus::after {
+  content: '✦ Sen Vàng';
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  background: linear-gradient(135deg, #e7a928, #c47a10);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(140, 82, 8, 0.32);
+  pointer-events: none;
+}
+
+/* Khan Ran Mien Tay scarf */
+.equip-khanran {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56%;
+  height: auto;
+  z-index: 4;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 4px rgba(17, 24, 39, 0.28));
+}
+
+.puppet-rig--mini .equip-khanran {
+  top: 54%;
+  width: 64%;
+}
+
+/* Kinh Ram Bien Nha Trang */
+.equip-sunglasses {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 46%;
+  height: auto;
+  z-index: 5;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 5px rgba(15, 23, 42, 0.35));
+}
+
+.puppet-rig--mini .equip-sunglasses {
+  top: 24%;
+  width: 54%;
+}
+
+/* Khung Song Ngoc Ha Long */
+.frame-ocean-pearl {
+  border: 2.5px solid #0e9f96 !important;
+  background: linear-gradient(145deg, #f2fffd 0%, #d8f7f4 100%) !important;
+  box-shadow: 0 0 0 2px rgba(45, 212, 191, 0.42), 0 8px 20px rgba(14, 138, 125, 0.22) !important;
+  position: relative;
+}
+
+.frame-ocean-pearl::after {
+  content: '✦ Sóng Ngọc';
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  background: linear-gradient(135deg, #14b8a6, #0284c7);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(14, 116, 144, 0.34);
+  pointer-events: none;
+}
+
+.frame-s2-sky-wings {
+  border: 2.5px solid #6366f1 !important;
+  background: linear-gradient(135deg, #ffffff 0%, #eef2ff 55%, #fef9c3 100%) !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2), 0 8px 20px rgba(67, 56, 202, 0.16) !important;
+  position: relative;
+}
+.frame-s2-sky-wings::after {
+  content: '✦ Cánh Bay S2';
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  background: linear-gradient(135deg, #4f46e5, #d97706);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.3px;
+  box-shadow: 0 2px 6px rgba(67, 56, 202, 0.28);
+}
+
+.trio-cast-bar {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 16;
+  display: flex;
+  gap: 5px;
+  background: rgba(255, 252, 245, 0.86);
+  backdrop-filter: blur(4px);
+  padding: 4px 6px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(217, 119, 6, 0.35);
+  box-shadow: 0 3px 10px rgba(45, 25, 10, 0.14);
+}
+.trio-pill {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px 2px 2px;
+  border-radius: 999px;
+  opacity: 0.62;
+  transition: transform 0.2s ease, opacity 0.2s ease, background 0.2s ease;
+}
+.trio-pill img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  background: #fff8eb;
+  border: 1.5px solid #e2c799;
+}
+.trio-pill span {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #4a3525;
+}
+.trio-pill.is-speaking {
+  opacity: 1;
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  box-shadow: 0 0 0 1.5px #f59e0b;
+  transform: scale(1.04);
+}
+.trio-pill.is-speaking img {
+  border-color: #d97706;
+}
+.trio-cast-bar--quad {
+  left: 8px;
+  right: 8px;
+  width: fit-content;
+  max-width: calc(100% - 16px);
+  gap: 3px;
+  padding: 3px 5px;
+}
+.trio-cast-bar--quad .trio-pill {
+  gap: 3px;
+  padding: 2px 5px 2px 2px;
+}
+.trio-cast-bar--quad .trio-pill img {
+  width: 20px;
+  height: 20px;
+}
+.trio-cast-bar--quad .trio-pill span {
+  font-size: 9.5px;
+}
+
+.season-switcher {
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 6px !important;
+}
+.season-switcher .season-tab-btn {
+  padding: 6px 3px !important;
+}
+.season-switcher .season-tab-title {
+  font-size: 11px !important;
+}
+.season-switcher .season-tab-sub {
+  font-size: 9px !important;
+}

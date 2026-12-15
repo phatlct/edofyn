@@ -1,0 +1,309 @@
+{
+  "id": "ep08_3_sapa_gift",
+  "city": "Sa Pa",
+  "title": "Chọn Quà Cho Gia Đình Mia",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_sapa_brocade_market.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_sapa_brocade_market.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_sapa_gift_stall.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/sapa_craft_mo.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "I am looking for a gift for my mom.",
+      "phonetic": "Ai em lúc-king pho ơ gíp-t pho mai mom.",
+      "vi": "Mình đang tìm một món quà tặng mẹ ạ.",
+      "tip": "'I am looking for + đồ vật' là câu mở đầu chuẩn mực nhất khi bước vào cửa hàng mua sắm!"
+    },
+    {
+      "en": "Is this handmade?",
+      "phonetic": "I-z đít-x hen-đ-mây-đ?",
+      "vi": "Món này là làm thủ công bằng tay phải không ạ?",
+      "tip": "'Handmade' = làm thủ công bằng tay — từ cực hay dùng khi mua đồ lưu niệm địa phương."
+    },
+    {
+      "en": "Where is this scarf made?",
+      "phonetic": "Que i-z đít-x x-ca-f mây-đ?",
+      "vi": "Chiếc khăn này được làm ở đâu ạ?",
+      "tip": "'Where is this ... made?' = Cái này được sản xuất / làm ở đâu? Cực hữu ích để hỏi xuất xứ quà tặng."
+    },
+    {
+      "en": "Can you wrap it as a gift?",
+      "phonetic": "Ken iu rép ít é-z ơ gíp-t?",
+      "vi": "Cô gói nó lại thành hộp quà giúp mình được không ạ?",
+      "tip": "'Wrap' (âm 'w' câm, đọc là 'rép') = gói quà. Câu này dùng ở mọi tiệm quà tặng quốc tế!"
+    },
+    {
+      "en": "My mom will love this!",
+      "phonetic": "Mai mom quiu lớp đít-x!",
+      "vi": "Mẹ mình chắc chắn sẽ thích món này lắm!",
+      "tip": "'[Người thân] will love this!' = Ai đó chắc chắn sẽ mê tít món này!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi nhờ gói quà:",
+      "target_en": "Can you wrap it as a gift?",
+      "options": [
+        {
+          "en": "Can you wrap it as a gift?",
+          "vi": "Cô gói nó lại thành hộp quà giúp mình được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Where is this scarf made?",
+          "vi": "Chiếc khăn này được làm ở đâu ạ?",
+          "correct": false
+        },
+        {
+          "en": "Is this handmade?",
+          "vi": "Món này là làm thủ công bằng tay phải không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Mình đang tìm một món quà tặng mẹ ạ.'",
+      "target_tokens": [
+        "I",
+        "am",
+        "looking",
+        "for",
+        "a",
+        "gift",
+        "for",
+        "my",
+        "mom."
+      ],
+      "distractors": [
+        "wrap"
+      ],
+      "translation_vi": "Mình đang tìm một món quà tặng mẹ ạ."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_market_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 8 Sa Pa",
+      "location_badge": "Season 2 · Chợ Thổ Cẩm Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_brocade_market.webp?v=12.0.2",
+      "text_vi": "Chợ Thổ Cẩm Sa Pa sáng nay rực rỡ sắc màu chàm, đỏ, vàng đẹp mê hồn! Trước khi kết thúc hành trình Season 2, Mia muốn chọn một chiếc khăn thổ cẩm thật ý nghĩa gửi về tặng mẹ. Tụi mình ghé quầy của Cô Mơ để hỏi thăm đồ thủ công và nhờ cô gói quà thật đẹp nhé {{call}}!",
+      "next": "b02_mo_welcome"
+    },
+    {
+      "id": "b02_mo_welcome",
+      "type": "dialogue",
+      "speaker": "sapa_craft_mo",
+      "speaker_label": "Cô Mơ · Nghệ Nhân Thổ Cẩm Sa Pa",
+      "location_badge": "Chợ Thổ Cẩm · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_brocade_market.webp?v=12.0.2",
+      "text_en": "Hello! Welcome to my brocade stall. Are you looking for something special?",
+      "text_vi": "Chào {{call}} và Mia ghé gian hàng thổ cẩm của cô! Hai cháu đang tìm quà lưu niệm gì nào?",
+      "voice_en": "assets/audio/ep08_3/b01_mo_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🧵 Thổ Cẩm Thêu Tay!",
+      "next": "b03_choice_gift"
+    },
+    {
+      "id": "b03_choice_gift",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} nói đang tìm quà tặng mẹ",
+      "location_badge": "Chợ Thổ Cẩm · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_brocade_market.webp?v=12.0.2",
+      "prompt": "{{call}} giới thiệu với Cô Mơ là tụi mình đang tìm một món quà tặng mẹ nhé:",
+      "options": [
+        {
+          "label": "I am looking for a gift for my mom.",
+          "sub": "Mình đang tìm một món quà tặng mẹ ạ.",
+          "speak_en": "I am looking for a gift for my mom.",
+          "correct": true,
+          "explain": "Chuẩn luôn! 'I am looking for...' là câu mở lời tự nhiên nhất để người bán dễ dàng tư vấn món hợp ý.",
+          "next": "b04_mia_gift"
+        },
+        {
+          "label": "Can you wrap it as a gift?",
+          "sub": "Cô gói nó lại thành hộp quà giúp mình được không ạ?",
+          "speak_en": "Can you wrap it as a gift?",
+          "correct": false,
+          "wrong_msg": "Mình chưa chọn được món nào mà — nói là đang tìm quà tặng mẹ trước nhé!"
+        },
+        {
+          "label": "My mom will love this!",
+          "sub": "Mẹ mình chắc chắn sẽ thích món này lắm!",
+          "speak_en": "My mom will love this!",
+          "correct": false,
+          "wrong_msg": "Cô Mơ đang hỏi mình tìm món gì — nói câu 'I am looking for a gift for my mom.' trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b04_mia_gift",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Thổ Cẩm Cô Mơ · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_gift_stall.webp?v=12.0.2",
+      "text_en": "Hi! I am looking for a gift for my mom. Is this scarf handmade?",
+      "text_vi": "Chào cô! Cháu đang tìm một món quà tặng mẹ ạ. Chiếc khăn này là làm thủ công phải không ạ?",
+      "voice_en": "assets/audio/ep08_3/b02_mia_gift.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04b_choice_craft"
+    },
+    {
+      "id": "b04b_choice_craft",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi Cô Mơ về chiếc khăn thổ cẩm",
+      "location_badge": "Chợ Thổ Cẩm · Sa Pa",
+      "prompt": "Chiếc khăn dệt hoa văn tinh xảo quá! {{call}} hỏi thêm Cô Mơ giúp Mia nhé (cả 2 câu đều hay):",
+      "options": [
+        {
+          "label": "Is this handmade?",
+          "sub": "Chiếc khăn này làm thủ công hoàn toàn ạ?",
+          "speak_en": "Is this handmade?",
+          "correct": true,
+          "next": "b05_mo_handmade"
+        },
+        {
+          "label": "Where is this scarf made?",
+          "sub": "Chiếc khăn này được dệt ở đâu ạ?",
+          "speak_en": "Where is this scarf made?",
+          "correct": true,
+          "next": "b05_mo_handmade"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_sapa_gift_stall.webp?v=12.0.2"
+    },
+    {
+      "id": "b05_mo_handmade",
+      "type": "dialogue",
+      "speaker": "sapa_craft_mo",
+      "speaker_label": "Cô Mơ · Nghệ Nhân Thổ Cẩm Sa Pa",
+      "location_badge": "Quầy Thổ Cẩm Cô Mơ · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_gift_stall.webp?v=12.0.2",
+      "text_en": "Yes, it is handmade right here in Sa Pa. Every pattern is stitched by hand.",
+      "text_vi": "Đúng rồi con, khăn được làm thủ công ngay tại Sa Pa đây. Từng họa tiết đều được thêu bằng tay đấy.",
+      "voice_en": "assets/audio/ep08_3/b03_mo_handmade.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Từng Mũi Thêu Tay!",
+      "next": "b06_choice_wrap"
+    },
+    {
+      "id": "b06_choice_wrap",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} nhờ Cô Mơ gói chiếc khăn thành quà",
+      "location_badge": "Quầy Thổ Cẩm Cô Mơ · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_gift_stall.webp?v=12.0.2",
+      "prompt": "Chiếc khăn thổ cẩm thêu tay tinh xảo quá! {{call}} nhờ Cô Mơ gói lại thành quà giúp Mia nhé:",
+      "options": [
+        {
+          "label": "Can you wrap it as a gift?",
+          "sub": "Cô gói nó lại thành hộp quà giúp mình được không ạ?",
+          "speak_en": "Can you wrap it as a gift?",
+          "correct": true,
+          "explain": "Tuyệt vời! 'Can you wrap it as a gift?' gọn gàng, lịch sự và cực kỳ thực dụng mỗi khi mua quà tặng.",
+          "next": "b07_mia_wrap"
+        },
+        {
+          "label": "Where is this scarf made?",
+          "sub": "Chiếc khăn này được làm ở đâu ạ?",
+          "speak_en": "Where is this scarf made?",
+          "correct": false,
+          "wrong_msg": "Cô Mơ vừa nói khăn làm ngay tại Sa Pa rồi — giờ nhờ cô gói quà nha!"
+        }
+      ]
+    },
+    {
+      "id": "b07_mia_wrap",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Thổ Cẩm Cô Mơ · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_gift_stall.webp?v=12.0.2",
+      "text_en": "It is so beautiful! My mom will love this! Can you wrap it as a gift?",
+      "text_vi": "Đẹp quá cô ơi! Mẹ cháu chắc chắn sẽ thích món này lắm! Cô gói nó lại thành quà giúp cháu được không ạ?",
+      "voice_en": "assets/audio/ep08_3/b04_mia_wrap.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_mo_wrap"
+    },
+    {
+      "id": "b08_mo_wrap",
+      "type": "dialogue",
+      "speaker": "sapa_craft_mo",
+      "speaker_label": "Cô Mơ · Nghệ Nhân Thổ Cẩm Sa Pa",
+      "location_badge": "Quầy Thổ Cẩm Cô Mơ · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_gift_stall.webp?v=12.0.2",
+      "text_en": "Of course! I will wrap it in a pretty gift bag for your mom.",
+      "text_vi": "Được chứ {{call}} ơi! Cô gói vào túi quà thật xinh cho hai cháu mang về tặng mẹ Mia nhé.",
+      "voice_en": "assets/audio/ep08_3/b05_mo_wrap.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎁 Túi Quà Thật Xinh!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Sa Pa",
+      "location_badge": "Hoàn Thành Bài 8.3 · Chợ Thổ Cẩm Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_brocade_market.webp?v=12.0.2",
+      "text_vi": "Món quà ý nghĩa quá trời {{call}} ơi! Biết hỏi đồ thủ công, hỏi xuất xứ và nhờ gói quà là bộ kỹ năng mua sắm siêu xịn mỗi khi đi du lịch! Nhận ngay Con Dấu Thổ Cẩm và chuẩn bị dự Tiệc Lẩu Cá Hồi tổng kết Season 2 ở bài 8.4 nhé!",
+      "grammar_tip": "Combo chọn quà lưu niệm: 'I am looking for a gift for...' · 'Is this handmade?' · 'Can you wrap it as a gift?'",
+      "set_flag": {
+        "completed_ep08_3_sapa_gift": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "I am looking for a gift for my mom.",
+      "vi": "Mình đang tìm một món quà tặng mẹ ạ."
+    },
+    {
+      "en": "Is this handmade?",
+      "vi": "Món này là làm thủ công bằng tay phải không ạ?"
+    },
+    {
+      "en": "Where is this scarf made?",
+      "vi": "Chiếc khăn này được làm ở đâu ạ?"
+    },
+    {
+      "en": "Can you wrap it as a gift?",
+      "vi": "Cô gói nó lại thành hộp quà giúp mình được không ạ?"
+    },
+    {
+      "en": "My mom will love this!",
+      "vi": "Mẹ mình chắc chắn sẽ thích món này lắm!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_sapa_brocade",
+    "name": "Con Dấu Thổ Cẩm",
+    "subtitle": "Season 2 · Bài 8.3 Chợ Thổ Cẩm Sa Pa"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "sapa_craft_mo",
+      "label": "Cô Mơ"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "id": "ep07_4_phuquoc_dinner",
+  "city": "Phú Quốc",
+  "title": "Đặt Bàn Ăn Tối & Thanh Toán Thẻ",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_phuquoc_dining_table.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/phuquoc_host_linh.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "A table for two, please.",
+      "phonetic": "Ơ tây-bồ pho tu, p-li-z.",
+      "vi": "Cho mình một bàn hai người nhé ạ.",
+      "tip": "Cấu trúc vàng khi bước vào mọi nhà hàng: 'A table for + số người, please.' (two, three, four...)."
+    },
+    {
+      "en": "Can we sit near the sea?",
+      "phonetic": "Ken quy xít nia đơ xi?",
+      "vi": "Tụi mình ngồi gần biển được không ạ?",
+      "tip": "'Can we sit near...?' = Tụi mình ngồi gần... được không? Rất tiện để chọn chỗ ngắm cảnh đẹp ('near the window', 'near the sea')."
+    },
+    {
+      "en": "Could we have the menu, please?",
+      "phonetic": "Cút quy hép đơ me-niu, p-li-z?",
+      "vi": "Cho tụi mình xem thực đơn với ạ?",
+      "tip": "'Could we have..., please?' cực kỳ lịch sự khi gọi thêm đồ hoặc xin thực đơn ở quán ăn."
+    },
+    {
+      "en": "Excuse me, can we have the bill?",
+      "phonetic": "Ích-x-kiu-z mi, ken quy hép đơ biu?",
+      "vi": "Xin lỗi, cho tụi mình xin hóa đơn nhé ạ?",
+      "tip": "'The bill' (Anh-Anh / phổ biến quốc tế) hoặc 'the check' (Anh-Mỹ) đều là hóa đơn tính tiền."
+    },
+    {
+      "en": "Do you take credit cards?",
+      "phonetic": "Đu iu tếch k-re-đít ca-đ-z?",
+      "vi": "Quán mình có nhận thanh toán thẻ không ạ?",
+      "tip": "Người bản xứ dùng 'take' (nhận) khi hỏi về thanh toán: 'Do you take credit cards?' hoặc 'Can I pay by card?'."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi quán có nhận thanh toán thẻ không:",
+      "target_en": "Do you take credit cards?",
+      "options": [
+        {
+          "en": "Do you take credit cards?",
+          "vi": "Quán mình có nhận thanh toán thẻ không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can we sit near the sea?",
+          "vi": "Tụi mình ngồi gần biển được không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Could we have the menu, please?",
+          "vi": "Cho tụi mình xem thực đơn với ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để xin bàn hai người: 'Cho mình một bàn hai người nhé ạ.'",
+      "target_tokens": [
+        "A",
+        "table",
+        "for",
+        "two,",
+        "please."
+      ],
+      "distractors": [
+        "bill"
+      ],
+      "translation_vi": "Cho mình một bàn hai người nhé ạ."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_sunset_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 7 Phú Quốc",
+      "location_badge": "Season 2 · Quán Ăn Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2",
+      "text_vi": "Hoàng hôn Phú Quốc nhuộm cam hồng cả mặt biển, đèn dây trên sàn gỗ đã bật sáng lung linh! Mia rủ tụi mình vào Quán Ăn Hoàng Hôn thưởng thức hải sản nướng chia tay đảo Ngọc. Cùng gặp Chị Linh để đặt bàn sát biển, xin thực đơn và hỏi thanh toán thẻ nhé {{call}}!",
+      "next": "b02_linh_welcome"
+    },
+    {
+      "id": "b02_linh_welcome",
+      "type": "dialogue",
+      "speaker": "phuquoc_host_linh",
+      "speaker_label": "Chị Linh · Quán Ăn Hoàng Hôn",
+      "location_badge": "Quán Ăn Hoàng Hôn · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2",
+      "text_en": "Good evening! Welcome to Sunset Restaurant. How many people?",
+      "text_vi": "Chào buổi tối {{call}} và Mia tới Nhà hàng Hoàng Hôn! Nhóm mình đi mấy người ạ?",
+      "voice_en": "assets/audio/ep07_4/b01_linh_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Hoàng Hôn Tuyệt Đẹp!",
+      "next": "b03_choice_table"
+    },
+    {
+      "id": "b03_choice_table",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} đặt bàn hai người sát biển",
+      "location_badge": "Quán Ăn Hoàng Hôn · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2",
+      "prompt": "{{call}} xin Chị Linh một bàn hai người (kèm ghế em bé cho Bé Dofyn) và hỏi ngồi gần biển nhé:",
+      "options": [
+        {
+          "label": "A table for two, please.",
+          "sub": "Cho mình một bàn hai người nhé ạ.",
+          "speak_en": "A table for two, please.",
+          "correct": true,
+          "explain": "Chuẩn không cần chỉnh! 'A table for two, please.' là câu mở đầu tự nhiên nhất ở mọi nhà hàng trên thế giới.",
+          "next": "b04_mia_table"
+        },
+        {
+          "label": "Excuse me, can we have the bill?",
+          "sub": "Xin lỗi, cho tụi mình xin hóa đơn nhé ạ?",
+          "speak_en": "Excuse me, can we have the bill?",
+          "correct": false,
+          "wrong_msg": "Mình mới bước vào quán chưa ăn gì mà — xin bàn hai người trước nhé!"
+        },
+        {
+          "label": "Do you take credit cards?",
+          "sub": "Quán mình có nhận thanh toán thẻ không ạ?",
+          "speak_en": "Do you take credit cards?",
+          "correct": false,
+          "wrong_msg": "Để ăn xong rồi hỏi thanh toán thẻ — giờ đặt bàn hai người trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b04_mia_table",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quán Ăn Hoàng Hôn · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2",
+      "text_en": "Good evening! A table for two, please. Can we sit near the sea?",
+      "text_vi": "Chào chị! Cho tụi mình một bàn hai người nhé ạ. Tụi mình ngồi gần biển được không ạ?",
+      "voice_en": "assets/audio/ep07_4/b02_mia_table.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04b_choice_seat_menu"
+    },
+    {
+      "id": "b04b_choice_seat_menu",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} chọn bàn sát biển & gọi thực đơn",
+      "location_badge": "Nhà Hàng Hoàng Hôn · Phú Quốc",
+      "prompt": "Hoàng hôn Phú Quốc đẹp rực rỡ! {{call}} nói thêm yêu cầu với Chị Linh theo ý bạn nhé (cả 2 đều lịch sự):",
+      "options": [
+        {
+          "label": "Can we sit near the sea?",
+          "sub": "Tụi mình ngồi bàn sát biển ngắm hoàng hôn được không ạ?",
+          "speak_en": "Can we sit near the sea?",
+          "correct": true,
+          "next": "b05_linh_seat"
+        },
+        {
+          "label": "Could we have the menu, please?",
+          "sub": "Cho tụi mình xem thực đơn nhé ạ?",
+          "speak_en": "Could we have the menu, please?",
+          "correct": true,
+          "next": "b05_linh_seat"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2"
+    },
+    {
+      "id": "b05_linh_seat",
+      "type": "dialogue",
+      "speaker": "phuquoc_host_linh",
+      "speaker_label": "Chị Linh · Quán Ăn Hoàng Hôn",
+      "location_badge": "Bàn Hải Sản Sát Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_dining_table.webp?v=12.0.2",
+      "text_en": "Of course! Right this way. Here is the menu for you.",
+      "text_vi": "Được chứ ạ! Mời các bạn đi lối này. Thực đơn của các bạn đây nhé.",
+      "voice_en": "assets/audio/ep07_4/b03_linh_seat.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🦐 Hải Sản Nướng Thơm Lừng!",
+      "next": "b06_choice_card"
+    },
+    {
+      "id": "b06_choice_card",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi xem quán có nhận thanh toán thẻ không",
+      "location_badge": "Bàn Hải Sản Sát Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_dining_table.webp?v=12.0.2",
+      "prompt": "Bữa tối cá nướng, sò điệp và dừa tươi ngon hết sảy! Ăn xong, {{call}} hỏi Chị Linh xem quán có nhận thanh toán thẻ không nhé:",
+      "options": [
+        {
+          "label": "Do you take credit cards?",
+          "sub": "Quán mình có nhận thanh toán thẻ không ạ?",
+          "speak_en": "Do you take credit cards?",
+          "correct": true,
+          "explain": "Tuyệt vời! 'Do you take credit cards?' ngắn gọn, lịch sự và dùng được ở mọi quán ăn hay cửa hàng.",
+          "next": "b07_mia_bill"
+        },
+        {
+          "label": "Could we have the menu, please?",
+          "sub": "Cho tụi mình xem thực đơn với ạ?",
+          "speak_en": "Could we have the menu, please?",
+          "correct": false,
+          "wrong_msg": "Mình ăn xong rồi — chọn câu hỏi thanh toán thẻ ('Do you take credit cards?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_mia_bill",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Bàn Hải Sản Sát Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_dining_table.webp?v=12.0.2",
+      "text_en": "The seafood was delicious! Excuse me, can we have the bill? Do you take credit cards?",
+      "text_vi": "Hải sản ngon tuyệt vời luôn! Xin lỗi, cho tụi mình xin hóa đơn nhé ạ? Quán có nhận thanh toán thẻ không ạ?",
+      "voice_en": "assets/audio/ep07_4/b04_mia_bill.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_linh_card"
+    },
+    {
+      "id": "b08_linh_card",
+      "type": "dialogue",
+      "speaker": "phuquoc_host_linh",
+      "speaker_label": "Chị Linh · Quán Ăn Hoàng Hôn",
+      "location_badge": "Bàn Hải Sản Sát Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_dining_table.webp?v=12.0.2",
+      "text_en": "Yes, we take both cards and cash. Thank you for dining with us!",
+      "text_vi": "Dạ nhà hàng nhận cả thẻ lẫn tiền mặt ạ. Cảm ơn {{call}} và Mia đã dùng bữa cùng tụi mình nhé!",
+      "voice_en": "assets/audio/ep07_4/b05_linh_card.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💳 Thanh Toán Gọn Gàng!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Phú Quốc",
+      "location_badge": "Hoàn Thành Bài 7.4 · Quán Ăn Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_phuquoc_sunset_restaurant.webp?v=12.0.2",
+      "text_vi": "Một bữa tối ngắm hoàng hôn quá trọn vẹn {{call}} ơi! Từ đặt bàn, chọn chỗ ngồi gần biển, xin thực đơn đến gọi hóa đơn và hỏi thanh toán thẻ — bạn xử lý siêu mượt! Nhận ngay Con Dấu Hoàng Hôn và ghé ★ Góc Ôn Bài Đảo Ngọc để hoàn tất Chặng 7 Phú Quốc nhé!",
+      "grammar_tip": "Combo nhà hàng trọn gói: 'A table for two, please.' · 'Can we sit near the sea?' · 'Can we have the bill?' · 'Do you take credit cards?'",
+      "set_flag": {
+        "completed_ep07_4_phuquoc_dinner": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "A table for two, please.",
+      "vi": "Cho mình một bàn hai người nhé ạ."
+    },
+    {
+      "en": "Can we sit near the sea?",
+      "vi": "Tụi mình ngồi gần biển được không ạ?"
+    },
+    {
+      "en": "Could we have the menu, please?",
+      "vi": "Cho tụi mình xem thực đơn với ạ?"
+    },
+    {
+      "en": "Excuse me, can we have the bill?",
+      "vi": "Xin lỗi, cho tụi mình xin hóa đơn nhé ạ?"
+    },
+    {
+      "en": "Do you take credit cards?",
+      "vi": "Quán mình có nhận thanh toán thẻ không ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_phuquoc_sunset",
+    "name": "Con Dấu Hoàng Hôn",
+    "subtitle": "Season 2 · Bài 7.4 Quán Ăn Hoàng Hôn"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "phuquoc_host_linh",
+      "label": "Chị Linh"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "ep06_3_dalat_cafe",
+  "city": "Đà Lạt",
+  "title": "Hỏi Giờ Mở Cửa & Gọi Trà Nóng",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_dalat_cloud_cafe_deck.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_dalat_cloud_cafe_deck.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_dalat_cloud_cafe_inside.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/dalat_barista_thao.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What time do you open?",
+      "phonetic": "Quắt tai-m đu iu âu-pần?",
+      "vi": "Quán mở cửa lúc mấy giờ ạ?",
+      "tip": "Chỉ cần đổi 'open' thành 'close' ('What time do you close?') là hỏi được giờ đóng cửa ở mọi quán xá, cửa hàng!"
+    },
+    {
+      "en": "Can we sit by the window?",
+      "phonetic": "Ken quy xít bai đơ quin-đâu?",
+      "vi": "Tụi mình ngồi cạnh cửa sổ được không ạ?",
+      "tip": "'By the window' = cạnh cửa sổ; cực hay dùng khi vào quán cà phê, nhà hàng hoặc chọn chỗ trên tàu xe."
+    },
+    {
+      "en": "Two cups of hot honey tea, please.",
+      "phonetic": "Tu khắp-x ợp hót hă-ni ti, p-li-z.",
+      "vi": "Cho mình hai tách trà mật ong nóng nhé.",
+      "tip": "'A cup of / Two cups of...' = một tách / hai tách (dùng cho đồ uống nóng như trà, cà phê)."
+    },
+    {
+      "en": "Do you have a table outside?",
+      "phonetic": "Đu iu he-v ơ tây-bồ ao-xai-đ?",
+      "vi": "Quán còn bàn ngoài trời không ạ?",
+      "tip": "'Outside' = ngoài trời, 'inside' = trong nhà — đổi một từ là chọn đúng góc ngồi ưng ý."
+    },
+    {
+      "en": "The view above the clouds is amazing!",
+      "phonetic": "Đơ viu ơ-bớv đơ k-lao-đz iz ơ-mây-zing!",
+      "vi": "Khung cảnh trên biển mây đẹp tuyệt vời!",
+      "tip": "'Above the clouds' = phía trên những tầng mây; 'view' = khung cảnh, tầm nhìn."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi giờ mở cửa của quán:",
+      "target_en": "What time do you open?",
+      "options": [
+        {
+          "en": "What time do you open?",
+          "vi": "Quán mở cửa lúc mấy giờ ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can we sit by the window?",
+          "vi": "Tụi mình ngồi cạnh cửa sổ được không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Do you have a table outside?",
+          "vi": "Quán còn bàn ngoài trời không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để xin ngồi bàn ngoài trời: 'Quán còn bàn ngoài trời không ạ?'",
+      "target_tokens": [
+        "Do",
+        "you",
+        "have",
+        "a",
+        "table",
+        "outside?"
+      ],
+      "distractors": [
+        "honey"
+      ],
+      "translation_vi": "Quán còn bàn ngoài trời không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_cafe_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 6 Đà Lạt",
+      "location_badge": "Season 2 · Quán Cà Phê Săn Mây",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_deck.webp?v=12.0.2",
+      "text_vi": "Uống thuốc cảm với trà gừng xong là sáng hôm sau Mia khỏe re luôn! Sáu giờ sáng tinh mơ, tụi mình leo lên đồi thông tới quán cà phê gỗ săn mây của Chị Thảo. Trời vừa hửng nắng vàng trên biển mây trắng xóa — cùng hỏi giờ mở cửa, gọi trà mật ong nóng và chọn góc ngồi đẹp nhất nhé {{call}}!",
+      "next": "b02_mia_open"
+    },
+    {
+      "id": "b02_mia_open",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quán Cà Phê Săn Mây · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_inside.webp?v=12.0.2",
+      "text_en": "Good morning! Excuse me, what time do you open today?",
+      "text_vi": "Chào buổi sáng ạ! Xin lỗi cho mình hỏi, hôm nay quán mở cửa lúc mấy giờ ạ?",
+      "voice_en": "assets/audio/ep06_3/b01_mia_open.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Săn Mây Sáng Sớm!",
+      "next": "b03_thao_welcome"
+    },
+    {
+      "id": "b03_thao_welcome",
+      "type": "dialogue",
+      "speaker": "dalat_barista_thao",
+      "speaker_label": "Chị Thảo · Quán Cà Phê Săn Mây",
+      "location_badge": "Quầy Trà & Cà Phê Gỗ · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_inside.webp?v=12.0.2",
+      "text_en": "We open at six thirty! Welcome to our cloud hunting cafe!",
+      "text_vi": "Quán mở cửa từ 6 giờ rưỡi ạ! Chào mừng {{call}} và Mia tới quán cà phê săn mây!",
+      "voice_en": "assets/audio/ep06_3/b02_thao_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "☕ Mở Cửa 6:30 Sáng!",
+      "next": "b03b_choice_seat_pref"
+    },
+    {
+      "id": "b03b_choice_seat_pref",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} chọn gu chỗ ngồi săn mây",
+      "location_badge": "Quán Cà Phê Săn Mây · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_inside.webp?v=12.0.2",
+      "prompt": "Quán có cả bàn kính ấm áp lẫn ban công săn mây! {{call}} chọn chỗ ngồi theo gu của bạn nhé (cả 2 đều đúng):",
+      "options": [
+        {
+          "label": "Can we sit by the window?",
+          "sub": "Tụi mình ngồi cạnh cửa sổ ấm áp được không ạ?",
+          "speak_en": "Can we sit by the window?",
+          "correct": true,
+          "next": "b04_mia_tea"
+        },
+        {
+          "label": "Do you have a table outside?",
+          "sub": "Quán có bàn ngoài trời ngắm mây không ạ?",
+          "speak_en": "Do you have a table outside?",
+          "correct": true,
+          "next": "b04_mia_tea"
+        }
+      ]
+    },
+    {
+      "id": "b04_mia_tea",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Trà & Cà Phê Gỗ · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_inside.webp?v=12.0.2",
+      "text_en": "Awesome! Two cups of hot honey tea, please. My throat feels much better!",
+      "text_vi": "Tuyệt quá! Cho tụi em hai tách trà mật ong nóng nhé. Cổ họng mình đỡ hơn nhiều rồi!",
+      "voice_en": "assets/audio/ep06_3/b03_mia_tea.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_outside"
+    },
+    {
+      "id": "b05_choice_outside",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi bàn ngoài trời ngắm mây",
+      "location_badge": "Quầy Trà & Cà Phê Gỗ · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_inside.webp?v=12.0.2",
+      "prompt": "Ngoài ban công gỗ đang có biển mây cực đẹp — {{call}} hỏi Chị Thảo xem quán còn bàn ngoài trời không nhé:",
+      "options": [
+        {
+          "label": "Do you have a table outside?",
+          "sub": "Quán còn bàn ngoài trời không ạ?",
+          "speak_en": "Do you have a table outside?",
+          "correct": true,
+          "explain": "Quá chuẩn! Câu 'Do you have a table outside / inside?' dùng được ở mọi quán cà phê và nhà hàng.",
+          "next": "b06_thao_seat"
+        },
+        {
+          "label": "What time do you open?",
+          "sub": "Quán mở cửa lúc mấy giờ ạ?",
+          "speak_en": "What time do you open?",
+          "correct": false,
+          "wrong_msg": "Mia vừa hỏi giờ mở cửa xong rồi — giờ mình hỏi xem quán còn bàn ngoài trời ('table outside') không nhé!"
+        },
+        {
+          "label": "Two cups of hot honey tea, please.",
+          "sub": "Cho mình hai tách trà mật ong nóng nhé.",
+          "speak_en": "Two cups of hot honey tea, please.",
+          "correct": false,
+          "wrong_msg": "Mia vừa gọi hai tách trà mật ong rồi — mình hỏi bàn ngồi ngoài trời nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_thao_seat",
+      "type": "dialogue",
+      "speaker": "dalat_barista_thao",
+      "speaker_label": "Chị Thảo · Quán Cà Phê Săn Mây",
+      "location_badge": "Ban Công Săn Mây · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_deck.webp?v=12.0.2",
+      "text_en": "Sure! We have a cozy table outside facing the pine valley and clouds.",
+      "text_vi": "Có chứ! Quán còn một bàn ngoài trời ấm cúng nhìn thẳng ra thung lũng thông và biển mây luôn.",
+      "voice_en": "assets/audio/ep06_3/b04_thao_seat.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌲 Góc Ngồi Đỉnh Nhất!",
+      "next": "b07_choice_view"
+    },
+    {
+      "id": "b07_choice_view",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} khen khung cảnh biển mây tuyệt đẹp",
+      "location_badge": "Ban Công Săn Mây · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_deck.webp?v=12.0.2",
+      "prompt": "Nắng sớm vừa ló rạng chiếu lên biển mây trắng xóa dưới thung lũng! {{call}} thốt lên khen cảnh đẹp nào:",
+      "options": [
+        {
+          "label": "The view above the clouds is amazing!",
+          "sub": "Khung cảnh trên biển mây đẹp tuyệt vời!",
+          "speak_en": "The view above the clouds is amazing!",
+          "correct": true,
+          "explain": "Tự nhiên như người bản xứ! 'The view ... is amazing!' là câu khen phong cảnh cực kỳ dễ nhớ.",
+          "next": "b08_mia_view"
+        },
+        {
+          "label": "Can we sit by the window?",
+          "sub": "Tụi mình ngồi cạnh cửa sổ được không ạ?",
+          "speak_en": "Can we sit by the window?",
+          "correct": false,
+          "wrong_msg": "Mình đã ra tới bàn ngoài trời rồi — chọn câu khen khung cảnh trên biển mây nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_view",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Ban Công Săn Mây · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_deck.webp?v=12.0.2",
+      "text_en": "Whoa, the view above the clouds is amazing! Look at that sunrise!",
+      "text_vi": "Oa {{call}} ơi, khung cảnh trên biển mây đỉnh quá trời luôn! Nhìn nắng sớm chiếu qua rừng thông kìa!",
+      "voice_en": "assets/audio/ep06_3/b05_mia_view.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "☁️ Biển Mây Bình Minh!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Đà Lạt",
+      "location_badge": "Hoàn Thành Bài 6.3 · Quán Cà Phê Săn Mây",
+      "bg": "assets/images/backgrounds/bg_dalat_cloud_cafe_deck.webp?v=12.0.2",
+      "text_vi": "Chill hết nấc {{call}} ơi! Hỏi giờ mở cửa, gọi trà mật ong nóng, chọn bàn ngoài trời hay cạnh cửa sổ — toàn những câu đi quán cà phê ở đâu cũng dùng ngay được! Nhận ngay Con Dấu Đồi Thông nhé!",
+      "grammar_tip": "Combo đi quán cà phê thực chiến: 'What time do you open / close?' · 'Can we sit by the window?' · 'Do you have a table outside?'",
+      "set_flag": {
+        "completed_ep06_3_dalat_cafe": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What time do you open?",
+      "vi": "Quán mở cửa lúc mấy giờ ạ?"
+    },
+    {
+      "en": "Can we sit by the window?",
+      "vi": "Tụi mình ngồi cạnh cửa sổ được không ạ?"
+    },
+    {
+      "en": "Two cups of hot honey tea, please.",
+      "vi": "Cho mình hai tách trà mật ong nóng nhé."
+    },
+    {
+      "en": "Do you have a table outside?",
+      "vi": "Quán còn bàn ngoài trời không ạ?"
+    },
+    {
+      "en": "The view above the clouds is amazing!",
+      "vi": "Khung cảnh trên biển mây đẹp tuyệt vời!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_dalat_pine_hill",
+    "name": "Con Dấu Đồi Thông",
+    "subtitle": "Season 2 · Bài 6.3 Quán Cà Phê Săn Mây"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "dalat_barista_thao",
+      "label": "Chị Thảo"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "ep01_2_dongxuan",
+  "city": "Chợ Đồng Xuân",
+  "title": "Hỏi Giá & Mua Quà",
+  "level": 1,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_dongxuan_gate.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_dongxuan_gate.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/npcs/vendor_dongxuan.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_dongxuan",
+    "name": "Con Dấu Chợ Đồng Xuân",
+    "subtitle": "Hoàn thành Bài 1.2 · Chợ Đồng Xuân"
+  },
+  "reward_items": [
+    "frame_gold_lotus"
+  ],
+  "learn_cards": [
+    {
+      "en": "How much is this?",
+      "phonetic": "Hao mớt-ch i-z đít-x?",
+      "vi": "Cái này bao nhiêu tiền ạ?",
+      "tip": "Chỉ tay vào món đồ rồi nói 'How much is this?' — câu sinh tồn số 1 khi đi chợ."
+    },
+    {
+      "en": "Too expensive!",
+      "phonetic": "Tu ích-xpen-xíp!",
+      "vi": "Đắt quá đi mất!",
+      "tip": "'Too + [tính từ]' = Quá mức (Too expensive = đắt quá, Too hot = nóng quá)."
+    },
+    {
+      "en": "Can you make it cheaper?",
+      "phonetic": "Ken diu mếch ít chip-pơ?",
+      "vi": "Bớt giá chút được không ạ?",
+      "tip": "'Cheaper' = rẻ hơn. Hỏi kèm nụ cười tươi là người bán dễ xiêu lòng ngay!"
+    },
+    {
+      "en": "I will take it!",
+      "phonetic": "Ai quyn tếch ít!",
+      "vi": "Chốt đơn, mình lấy cái này!",
+      "tip": "Khi chốt mua đồ, người bản xứ ít nói 'I buy it' mà hay nói 'I will take it!'."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi giá tiền:",
+      "target_en": "How much is this?",
+      "options": [
+        {
+          "en": "How much is this?",
+          "vi": "Cái này bao nhiêu tiền ạ?",
+          "correct": true
+        },
+        {
+          "en": "Too expensive!",
+          "vi": "Đắt quá đi mất!",
+          "correct": false
+        },
+        {
+          "en": "I will take it!",
+          "vi": "Chốt đơn, mình lấy cái này!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để chốt đơn: 'Mình lấy cái này!'",
+      "target_tokens": [
+        "I",
+        "will",
+        "take",
+        "it!"
+      ],
+      "distractors": [
+        "Too"
+      ],
+      "translation_vi": "Chốt đơn, mình lấy cái này!"
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "How much is this?",
+      "vi": "Cái này bao nhiêu tiền ạ?"
+    },
+    {
+      "en": "Too expensive!",
+      "vi": "Đắt quá đi mất!"
+    },
+    {
+      "en": "Can you make it cheaper?",
+      "vi": "Bớt giá chút được không ạ?"
+    },
+    {
+      "en": "I will take it!",
+      "vi": "Chốt đơn, mình lấy cái này!"
+    },
+    {
+      "en": "Thank you very much!",
+      "vi": "Cảm ơn rất nhiều ạ!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_gate",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_dongxuan_gate.webp?v=12.0.2",
+      "location_badge": "Cổng Chợ Đồng Xuân",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây mê mua sắm)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "HOA MẮT!",
+      "text_en": "Whoa! Look at all these cool hats and scarves! I want to buy everything!",
+      "text_vi": "Trời ơi {{call}} nhìn kìa! Nón lá, khăn lụa, đèn lồng đẹp xỉu luôn! Mình muốn gom hết cả chợ về nước quá!",
+      "voice_en": "assets/audio/ep01_2/b01_leo_market.mp3?v=12.0.2",
+      "next": "b02_enter_stall"
+    },
+    {
+      "id": "b02_enter_stall",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2",
+      "location_badge": "Sạp Lưu Niệm Chú Hùng",
+      "speaker": "vendor_dongxuan",
+      "speaker_label": "Chú Hùng (Chủ sạp vui tính)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "GIÁ ĐẸP!",
+      "text_en": "Welcome, my friend! Special price for a handsome traveler!",
+      "text_vi": "Chào mừng {{call}} và anh bạn du lịch tới sạp chú! Có giá đặc biệt cho hai bạn luôn nè!",
+      "voice_en": "assets/audio/ep01_2/b02_hung_welcome.mp3?v=12.0.2",
+      "next": "b03_ask_price_quiz"
+    },
+    {
+      "id": "b03_ask_price_quiz",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2",
+      "location_badge": "Sạp Lưu Niệm Chú Hùng",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Leo còn chỉ thêm chiếc khăn lụa hoa sen xinh lắm! {{call}} hỏi giá chú Hùng bằng tiếng Anh nhé:",
+      "grammar_tip": {
+        "title": "Hỏi giá 1 món đồ siêu gọn",
+        "explain": "Dùng 'How much is this?' khi hỏi 1 món đang cầm trên tay hoặc chỉ ngay trước mặt."
+      },
+      "options": [
+        {
+          "label": "How much is this?",
+          "sub": "Cái này bao nhiêu tiền ạ?",
+          "correct": true,
+          "speak_en": "How much is this?",
+          "next": "b04_leo_shock"
+        },
+        {
+          "label": "One pho, please.",
+          "sub": "Cho một tô phở ạ.",
+          "correct": false,
+          "wrong_msg": "Haha, chú Hùng bán nón lá chứ không bán phở đâu {{call}} ơi! Chọn lại nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_leo_shock",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2",
+      "location_badge": "Sạp Lưu Niệm Chú Hùng",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây mê mua sắm)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "VÍ KÊU CỨU!",
+      "text_en": "Ouch! That price made my wallet cry! Let us bargain!",
+      "text_vi": "Ối giời {{call}} ơi! Chú ấy hét giá làm cái ví của mình khóc thét luôn rồi! Mình thử trả giá vui xem sao!",
+      "voice_en": "assets/audio/ep01_2/b04_leo_wallet.mp3?v=12.0.2",
+      "next": "b05_bargain_branch"
+    },
+    {
+      "id": "b05_bargain_branch",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2",
+      "location_badge": "Sạp Lưu Niệm Chú Hùng",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "{{call}} chọn cách mặc cả với chú Hùng nào (2 kiểu phản ứng vui):",
+      "is_story_branch": true,
+      "options": [
+        {
+          "label": "Can you make it cheaper?",
+          "sub": "Nhẹ nhàng cười tươi: Bớt giá chút được không ạ?",
+          "speak_en": "Can you make it cheaper?",
+          "set_flag": {
+            "dongxuan_style": "polite"
+          },
+          "next": "b06_hung_deal"
+        },
+        {
+          "label": "Too expensive!",
+          "sub": "Diễn sâu ôm tim: Ôi đắt quá chú ơi!",
+          "speak_en": "Too expensive!",
+          "set_flag": {
+            "dongxuan_style": "dramatic"
+          },
+          "next": "b06_hung_deal"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b06_hung_deal",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2",
+      "location_badge": "Sạp Lưu Niệm Chú Hùng",
+      "speaker": "vendor_dongxuan",
+      "speaker_label": "Chú Hùng (Chủ sạp vui tính)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "GIẢM 50%!",
+      "text_en": "Haha! Okay, okay! You speak great English, so half price just for you!",
+      "text_vi": "Haha! Thôi được rồi {{call}} ơi! Hai bạn nói tiếng Anh giỏi quá, chú giảm hẳn nửa giá luôn!",
+      "voice_en": "assets/audio/ep01_2/b06_hung_deal.mp3?v=12.0.2",
+      "next": "b06b_choice_buy"
+    },
+    {
+      "id": "b06b_choice_buy",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} chốt mua cùng Leo",
+      "location_badge": "Chợ Đồng Xuân · Hà Nội",
+      "prompt": "Chú Hùng chịu giảm một nửa giá rồi! {{call}} chốt đơn ngay cùng Leo nhé:",
+      "options": [
+        {
+          "label": "I will take it!",
+          "sub": "Cháu lấy món này nhé ạ!",
+          "speak_en": "I will take it!",
+          "correct": true,
+          "next": "b07_leo_win"
+        },
+        {
+          "label": "Too expensive!",
+          "sub": "Đắt quá!",
+          "speak_en": "Too expensive!",
+          "correct": false,
+          "wrong_msg": "Chú Hùng vừa giảm hẳn một nửa rồi — chốt mua ('I will take it!') thôi nào!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2"
+    },
+    {
+      "id": "b07_leo_win",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_dongxuan_stall.webp?v=12.0.2",
+      "location_badge": "Sạp Lưu Niệm Chú Hùng",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây mê mua sắm)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "CHỐT ĐƠN!",
+      "text_en": "Woohoo! We are bargaining champions! I will take it!",
+      "text_vi": "Đỉnh của chóp {{call}} ơi! Mình đúng là nhà vô địch trả giá Chợ Đồng Xuân rồi! Chốt đơn luôn!",
+      "voice_en": "assets/audio/ep01_2/b07_leo_win.mp3?v=12.0.2",
+      "next": "b08_reward"
+    },
+    {
+      "id": "b08_reward",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_dongxuan_gate.webp?v=12.0.2",
+      "location_badge": "Hoàn thành Chợ Đồng Xuân",
+      "speaker": "dofyn",
+      "text_vi": "Hoan hô {{call}}! Đã chinh phục Bài 1.2 Chợ Đồng Xuân và nhận Con Dấu Chợ Đồng Xuân! Ghé Góc Ôn Bài Hồ Gươm để nghe lại trọn bộ câu vừa học nhé!"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "vendor_dongxuan",
+      "label": "Chú Hùng"
+    }
+  ]
+}

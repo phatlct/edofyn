@@ -1,0 +1,302 @@
+{
+  "id": "ep02_2_sungsot_cave",
+  "city": "Hang Sửng Sốt",
+  "title": "Khám Phá Hang Động Kỳ Ảo",
+  "level": 1,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_sungsot_entrance.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_sungsot_entrance.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_sungsot_chamber.webp?v=12.0.2",
+    "assets/images/npcs/guide_hanh.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_sungsot_cave",
+    "name": "Con Dấu Hang Sửng Sốt",
+    "subtitle": "Hoàn thành Bài 2.2 · Hang Sửng Sốt"
+  },
+  "reward_items": [],
+  "learn_cards": [
+    {
+      "en": "Be careful, it's slippery!",
+      "phonetic": "Bi kea-phồ, ít-xờ xlip-pơ-ri!",
+      "vi": "Cẩn thận nhé, đường trơn đấy!",
+      "tip": "'Be careful!' = Cẩn thận nhé! Rất hữu ích khi nhắc bạn bè lúc đi bậc đá hay trời mưa."
+    },
+    {
+      "en": "This cave is huge!",
+      "phonetic": "Đít-x cây-v i-z hiu-jờ!",
+      "vi": "Hang động này to khổng lồ luôn!",
+      "tip": "'Huge' mạnh hơn 'big' nhiều — dùng khi thấy thứ gì đó to kinh ngạc!"
+    },
+    {
+      "en": "Look up at the ceiling!",
+      "phonetic": "Lúc ắp ẹt đơ xi-ling!",
+      "vi": "Nhìn lên trần hang kìa!",
+      "tip": "'Look up' = ngước lên nhìn, 'ceiling' = trần nhà hoặc trần hang động."
+    },
+    {
+      "en": "Which way is the exit?",
+      "phonetic": "Quích uây i-z đơ éc-zịt?",
+      "vi": "Lối ra đi đường nào vậy?",
+      "tip": "Câu hỏi đường siêu thực chiến ở sân bay, bảo tàng, trung tâm thương mại và hang động!"
+    },
+    {
+      "en": "Follow me, please!",
+      "phonetic": "Pho-lâu mi, pli-z!",
+      "vi": "Đi theo mình nhé!",
+      "tip": "'Follow' = đi theo; thêm 'please' nghe vừa tự tin vừa lịch sự."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi lối ra:",
+      "target_en": "Which way is the exit?",
+      "options": [
+        {
+          "en": "Which way is the exit?",
+          "vi": "Lối ra đi đường nào vậy?",
+          "correct": true
+        },
+        {
+          "en": "This cave is huge!",
+          "vi": "Hang động này to khổng lồ luôn!",
+          "correct": false
+        },
+        {
+          "en": "Follow me, please!",
+          "vi": "Đi theo mình nhé!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Hang động này to khổng lồ luôn!'",
+      "target_tokens": [
+        "This",
+        "cave",
+        "is",
+        "huge!"
+      ],
+      "distractors": [
+        "exit"
+      ],
+      "translation_vi": "Hang động này to khổng lồ luôn!"
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Be careful, it's slippery!",
+      "vi": "Cẩn thận nhé, đường trơn đấy!"
+    },
+    {
+      "en": "This cave is huge!",
+      "vi": "Hang động này to khổng lồ luôn!"
+    },
+    {
+      "en": "Look up at the ceiling!",
+      "vi": "Nhìn lên trần hang kìa!"
+    },
+    {
+      "en": "Which way is the exit?",
+      "vi": "Lối ra đi đường nào vậy?"
+    },
+    {
+      "en": "Follow me, please!",
+      "vi": "Đi theo mình nhé!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_cave_stairs",
+      "type": "narration",
+      "bg": "assets/images/backgrounds/bg_sungsot_entrance.webp?v=12.0.2",
+      "location_badge": "Cửa Hang Sửng Sốt · Đảo Bồ Hòn",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn (Cầm đèn pin mini)",
+      "puppet_fx": "talk-bounce",
+      "text_vi": "Leo hết mấy chục bậc đá nhìn xuống vịnh xanh mê ly quá {{call}} ơi! Chị Hạnh hướng dẫn viên đang vẫy cờ vàng ngay cửa hang kia kìa!",
+      "next": "b02_guide_welcome"
+    },
+    {
+      "id": "b02_guide_welcome",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_sungsot_entrance.webp?v=12.0.2",
+      "location_badge": "Cửa Hang Sửng Sốt · Đảo Bồ Hòn",
+      "speaker": "guide_hanh",
+      "speaker_label": "Chị Hạnh (Hướng dẫn viên vui tính)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "COI CHỪNG!",
+      "text_en": "Welcome to Sung Sot Cave! Be careful, it's slippery!",
+      "text_vi": "Chào mừng {{call}} và Leo tới Hang Sửng Sốt! Cẩn thận bước chân nhé, nền đá hơi trơn đấy!",
+      "voice_en": "assets/audio/ep02_2/b01_guide_welcome.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Nhắc nhở lịch sự bằng Be careful",
+        "explain": "Khi muốn nhắc ai coi chừng trơn trượt, cứ nói 'Be careful, it's slippery!' — cực ngắn mà ai cũng hiểu ngay."
+      },
+      "next": "b02b_choice_careful"
+    },
+    {
+      "id": "b02b_choice_careful",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} nhắc Leo khi bước vào hang",
+      "location_badge": "Hang Sửng Sốt · Vịnh Hạ Long",
+      "prompt": "Đá trong hang hơi ẩm và trần hang đầy nhũ đá lung linh! {{call}} nói với Leo nhé (cả 2 đều tự nhiên):",
+      "options": [
+        {
+          "label": "Be careful, it's slippery!",
+          "sub": "Cẩn thận nhé Leo, đường hơi trơn đó!",
+          "speak_en": "Be careful, it's slippery!",
+          "correct": true,
+          "next": "b03_leo_huge"
+        },
+        {
+          "label": "Look up at the ceiling!",
+          "sub": "Ngước nhìn lên trần hang kìa Leo!",
+          "speak_en": "Look up at the ceiling!",
+          "correct": true,
+          "next": "b03_leo_huge"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_sungsot_entrance.webp?v=12.0.2"
+    },
+    {
+      "id": "b03_leo_huge",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_sungsot_chamber.webp?v=12.0.2",
+      "location_badge": "Lòng Hang Sửng Sốt Kỳ Ảo",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Há hốc mồm)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "SỬNG SỐT!",
+      "text_en": "Whoa! This cave is huge! Look up at the ceiling!",
+      "text_vi": "Trời đất ơi {{call}} ơi! Cái hang này to như sân vận động luôn! Ngước lên nhìn nhũ đá trên trần kìa!",
+      "voice_en": "assets/audio/ep02_2/b02_leo_huge.mp3?v=12.0.2",
+      "next": "b04_choice_exclaim"
+    },
+    {
+      "id": "b04_choice_exclaim",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_sungsot_chamber.webp?v=12.0.2",
+      "location_badge": "Lòng Hang Sửng Sốt Kỳ Ảo",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Đèn vàng xanh chiếu lên nhũ đá lấp lánh quá đẹp! {{call}} cảm thán cùng Leo nào:",
+      "options": [
+        {
+          "label": "This cave is huge!",
+          "sub": "Hang động này to khổng lồ luôn!",
+          "speak_en": "This cave is huge!",
+          "correct": true,
+          "next": "b05_guide_turtle"
+        },
+        {
+          "label": "No chili, please.",
+          "sub": "Không cay nhé.",
+          "correct": false,
+          "wrong_msg": "Haha, nhũ đá trong hang đâu có ăn được hả {{call}}! Chọn câu cảm thán về hang động nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05_guide_turtle",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_sungsot_chamber.webp?v=12.0.2",
+      "location_badge": "Lòng Hang Sửng Sốt Kỳ Ảo",
+      "speaker": "guide_hanh",
+      "speaker_label": "Chị Hạnh (Soi đèn pin)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "Haha, that rock looks like a giant turtle! Follow me, please!",
+      "text_vi": "Haha {{call}} nhìn kìa, khối đá kia giống hệt một cụ rùa khổng lồ! Đi theo chị nhé!",
+      "voice_en": "assets/audio/ep02_2/b03_guide_turtle.mp3?v=12.0.2",
+      "next": "b06_leo_exit"
+    },
+    {
+      "id": "b06_leo_exit",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_sungsot_chamber.webp?v=12.0.2",
+      "location_badge": "Lòng Hang Sửng Sốt Kỳ Ảo",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Mải chụp 100 tấm ảnh)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "ĐI LẠC?!",
+      "text_en": "Wait, I took too many photos! Which way is the exit?",
+      "text_vi": "Khoan đã {{call}} ơi! Mình mải chụp ảnh nhũ đá quá mà quên mất lối ra nằm hướng nào rồi!",
+      "voice_en": "assets/audio/ep02_2/b04_leo_exit.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Hỏi lối ra chuẩn bản xứ",
+        "explain": "'Which way is the exit?' = Lối ra đi hướng nào? Có thể thay 'exit' bằng 'restroom' (nhà vệ sinh) hay 'pier' (bến tàu)."
+      },
+      "next": "b07_choice_exit"
+    },
+    {
+      "id": "b07_choice_exit",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_sungsot_chamber.webp?v=12.0.2",
+      "location_badge": "Lòng Hang Sửng Sốt Kỳ Ảo",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Giúp Leo hỏi Chị Hạnh xem lối ra nằm hướng nào nhé!",
+      "options": [
+        {
+          "label": "Which way is the exit?",
+          "sub": "Lối ra đi đường nào vậy?",
+          "speak_en": "Which way is the exit?",
+          "correct": true,
+          "set_flag": {
+            "explored_sungsot": true
+          },
+          "next": "b08_guide_out"
+        },
+        {
+          "label": "What a nice boat!",
+          "sub": "Con tàu đẹp ghê!",
+          "correct": false,
+          "wrong_msg": "Đang ở trong lòng hang chưa ra tới tàu đâu {{call}} ơi! Chọn câu hỏi lối ra nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_guide_out",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_sungsot_entrance.webp?v=12.0.2",
+      "location_badge": "Cửa Ra Nhìn Toàn Cảnh Vịnh",
+      "speaker": "guide_hanh",
+      "speaker_label": "Chị Hạnh (Vẫy cờ vàng)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "ĐẾN RỒI!",
+      "text_en": "Right over there! And the bay view outside is amazing!",
+      "text_vi": "Ngay kia thôi! Bước ra khỏi cửa hang là thấy trọn vẹn khung cảnh Vịnh Hạ Long đẹp mê hồn luôn đấy!",
+      "voice_en": "assets/audio/ep02_2/b05_guide_out.mp3?v=12.0.2",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_sungsot_entrance.webp?v=12.0.2",
+      "location_badge": "Hoàn Thành Bài 2.2 · Hang Sửng Sốt",
+      "speaker": "dofyn",
+      "text_vi": "Đỉnh lắm {{call}} ơi! Nhận ngay Con Dấu Hang Sửng Sốt — chặng tiếp theo mình ra Làng Chài Cửa Vạn chèo kayak và ăn hải sản tươi nhé!"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "guide_hanh",
+      "label": "Chị Hạnh"
+    }
+  ]
+}

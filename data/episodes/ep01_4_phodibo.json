@@ -1,0 +1,300 @@
+{
+  "id": "ep01_4_phodibo",
+  "city": "Phố Đi Bộ Cuối Tuần",
+  "title": "Bắt Chuyện Bạn Mới",
+  "level": 1,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_phodibo_evening.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_phodibo_evening.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_phodibo_music.webp?v=12.0.2",
+    "assets/images/npcs/emma_ukulele.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_phodibo",
+    "name": "Con Dấu Phố Đi Bộ",
+    "subtitle": "Hoàn thành Bài 1.4 · Chốt trọn Chặng 1 Hà Nội!"
+  },
+  "reward_items": [],
+  "learn_cards": [
+    {
+      "en": "Nice to meet you!",
+      "phonetic": "Nai-xờ tu mít diu!",
+      "vi": "Rất vui được gặp bạn!",
+      "tip": "Câu chào kinh điển khi mới làm quen ai đó — cười tươi rồi nói câu này là ghi điểm ngay!"
+    },
+    {
+      "en": "Where are you from?",
+      "phonetic": "Que a diu phrom?",
+      "vi": "Bạn đến từ đâu vậy?",
+      "tip": "Muốn hỏi quê quán hay quốc tịch của bạn nước ngoài, cứ dùng đúng 4 từ này nhé!"
+    },
+    {
+      "en": "I am from Vietnam.",
+      "phonetic": "Ai am phrom Việt Nam.",
+      "vi": "Mình đến từ Việt Nam.",
+      "tip": "Công thức siêu gọn: 'I am from + [tên nước/thành phố]'."
+    },
+    {
+      "en": "I like music and coffee.",
+      "phonetic": "Ai lai miu-zịch en cóp-phi.",
+      "vi": "Mình thích âm nhạc và cà phê.",
+      "tip": "Nói sở thích cực dễ: 'I like + [thứ bạn thích]' — dùng 'and' để nối 2 sở thích."
+    },
+    {
+      "en": "Let's take a photo!",
+      "phonetic": "Lét-xờ tếch ơ phô-tô!",
+      "vi": "Cùng chụp một tấm ảnh nhé!",
+      "tip": "'Let's + động từ' nghĩa là 'Chúng ta cùng... nhé!' — rất tự nhiên khi rủ bạn bè."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi quê quán bạn mới:",
+      "target_en": "Where are you from?",
+      "options": [
+        {
+          "en": "Where are you from?",
+          "vi": "Bạn đến từ đâu vậy?",
+          "correct": true
+        },
+        {
+          "en": "Nice to meet you!",
+          "vi": "Rất vui được gặp bạn!",
+          "correct": false
+        },
+        {
+          "en": "Let's take a photo!",
+          "vi": "Cùng chụp một tấm ảnh nhé!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Mình thích âm nhạc và cà phê.'",
+      "target_tokens": [
+        "I",
+        "like",
+        "music",
+        "and",
+        "coffee."
+      ],
+      "distractors": [
+        "from"
+      ],
+      "translation_vi": "Mình thích âm nhạc và cà phê."
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Nice to meet you!",
+      "vi": "Rất vui được gặp bạn!"
+    },
+    {
+      "en": "Where are you from?",
+      "vi": "Bạn đến từ đâu vậy?"
+    },
+    {
+      "en": "I am from Vietnam.",
+      "vi": "Mình đến từ Việt Nam."
+    },
+    {
+      "en": "I like music and coffee.",
+      "vi": "Mình thích âm nhạc và cà phê."
+    },
+    {
+      "en": "Let's take a photo!",
+      "vi": "Cùng chụp một tấm ảnh nhé!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_evening_walk",
+      "type": "narration",
+      "bg": "assets/images/backgrounds/bg_phodibo_evening.webp?v=12.0.2",
+      "location_badge": "Phố Đi Bộ Hồ Gươm",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn (Cầm que kem)",
+      "puppet_fx": "talk-bounce",
+      "text_vi": "Hoàng hôn buông xuống Hồ Gươm lung linh quá {{call}} ơi! Đèn lồng bật sáng hết rồi, phía gốc đa có tiếng đàn ukulele vui tai lắm, ra làm quen bạn mới thôi!",
+      "next": "b02_emma_hi"
+    },
+    {
+      "id": "b02_emma_hi",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_phodibo_music.webp?v=12.0.2",
+      "location_badge": "Góc Nhạc Acoustic & Xe Kem",
+      "speaker": "emma_ukulele",
+      "speaker_label": "Emma (Bạn mới mê ukulele)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "TING TING!",
+      "text_en": "Hi there! I am Emma. Nice to meet you!",
+      "text_vi": "Chào {{call}} và Leo! Mình là Emma, rất vui được làm quen với hai bạn!",
+      "voice_en": "assets/audio/ep01_4/b01_emma_hi.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Chào làm quen thân thiện",
+        "explain": "'Hi there!' nghe rất tự nhiên, ấm áp như 'Chào bạn nha!'. Tiếp theo giới thiệu tên bằng 'I am...' và chốt 'Nice to meet you!'."
+      },
+      "next": "b03_choice_greet"
+    },
+    {
+      "id": "b03_choice_greet",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_phodibo_music.webp?v=12.0.2",
+      "location_badge": "Góc Nhạc Acoustic & Xe Kem",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Emma vừa cười tươi bắt chuyện. {{call}} đáp lại thế nào cho thật thân thiện?",
+      "options": [
+        {
+          "label": "Nice to meet you!",
+          "sub": "Rất vui được gặp bạn!",
+          "speak_en": "Nice to meet you!",
+          "correct": true,
+          "next": "b04_emma_where"
+        },
+        {
+          "label": "How much is it?",
+          "sub": "Cái này bao nhiêu tiền ạ?",
+          "correct": false,
+          "wrong_msg": "Ối, Emma đang làm quen chứ chưa bán cây đàn ukulele đâu {{call}} ơi! Chọn câu chào làm quen nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_emma_where",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_phodibo_music.webp?v=12.0.2",
+      "location_badge": "Góc Nhạc Acoustic & Xe Kem",
+      "speaker": "emma_ukulele",
+      "speaker_label": "Emma (Bạn mới mê ukulele)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "I love Hanoi! Where are you from?",
+      "text_vi": "Mình mê Hà Nội xỉu luôn! {{call}} đến từ đâu thế?",
+      "voice_en": "assets/audio/ep01_4/b03_emma_where.mp3?v=12.0.2",
+      "next": "b05_choice_from"
+    },
+    {
+      "id": "b05_choice_from",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_phodibo_music.webp?v=12.0.2",
+      "location_badge": "Góc Nhạc Acoustic & Xe Kem",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Trả lời Emma là mình đến từ Việt Nam nhé!",
+      "options": [
+        {
+          "label": "I am from Vietnam.",
+          "sub": "Mình đến từ Việt Nam.",
+          "speak_en": "I am from Vietnam.",
+          "correct": true,
+          "set_flag": {
+            "met_emma": true
+          },
+          "next": "b06_emma_music"
+        },
+        {
+          "label": "Turn left here.",
+          "sub": "Rẽ trái ở đây nhé.",
+          "correct": false,
+          "wrong_msg": "Haha, Emma hỏi quê quán chứ không hỏi đường đi đâu {{call}}! Chọn 'I am from Vietnam.' nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b06_emma_music",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_phodibo_music.webp?v=12.0.2",
+      "location_badge": "Góc Nhạc Acoustic & Xe Kem",
+      "speaker": "emma_ukulele",
+      "speaker_label": "Emma (Bạn mới mê ukulele)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "That is awesome! I like music and ice cream. What do you like?",
+      "text_vi": "Đỉnh quá! Mình thích âm nhạc với ăn kem Tràng Tiền lắm. Còn {{call}} thích gì nào?",
+      "voice_en": "assets/audio/ep01_4/b05_emma_music.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Hỏi sở thích cực nhanh",
+        "explain": "'What do you like?' = Bạn thích gì? Khi trả lời chỉ cần nhớ khung 'I like + [sở thích]' là nói được cả trăm câu!"
+      },
+      "next": "b07_choice_hobby"
+    },
+    {
+      "id": "b07_choice_hobby",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_phodibo_music.webp?v=12.0.2",
+      "location_badge": "Góc Nhạc Acoustic & Xe Kem",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Chia sẻ sở thích âm nhạc và cà phê với Emma:",
+      "options": [
+        {
+          "label": "I like music and coffee.",
+          "sub": "Mình thích âm nhạc và cà phê.",
+          "speak_en": "I like music and coffee.",
+          "correct": true,
+          "next": "b08_leo_join"
+        },
+        {
+          "label": "No chili, please.",
+          "sub": "Không cay nhé.",
+          "correct": false,
+          "wrong_msg": "Trời ơi, kem với nhạc đâu có bỏ ớt đâu {{call}}! Chọn câu nói sở thích nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_leo_join",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_phodibo_evening.webp?v=12.0.2",
+      "location_badge": "Phố Đi Bộ Hồ Gươm",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Chạy hộc tốc tới)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "ĐỢI TÔI!",
+      "text_en": "Wait for me! I like egg coffee and music too!",
+      "text_vi": "Đợi mình với {{call}} ơi! Mình cũng mê cà phê trứng với âm nhạc lắm đó!",
+      "voice_en": "assets/audio/ep01_4/b02_leo_wait.mp3?v=12.0.2",
+      "next": "b09_emma_photo"
+    },
+    {
+      "id": "b09_emma_photo",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_phodibo_evening.webp?v=12.0.2",
+      "location_badge": "Phố Đi Bộ Hồ Gươm",
+      "speaker": "emma_ukulele",
+      "speaker_label": "Emma (Cười tít mắt)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "TÁCH TÁCH!",
+      "text_en": "Haha, you two are so fun! Let's take a photo!",
+      "text_vi": "Haha, hai người hài hước quá trời! Đứng cạnh đèn lồng Hồ Gươm chụp chung một tấm kỷ niệm nào!",
+      "voice_en": "assets/audio/ep01_4/b07_emma_photo.mp3?v=12.0.2",
+      "next": "b10_stamp"
+    },
+    {
+      "id": "b10_stamp",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_phodibo_evening.webp?v=12.0.2",
+      "location_badge": "Hoàn Thành Chặng 1 Hà Nội",
+      "speaker": "dofyn",
+      "text_vi": "Xuất sắc {{call}} ơi! Nhận ngay Con Dấu Phố Đi Bộ — bạn đã hoàn thành 100% cả 4 bài Chặng 1 Hà Nội! Ghé Góc Ôn Bài Hồ Gươm ôn nhẹ là sẵn sàng lên tàu đi Vịnh Hạ Long nhé!"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "emma_ukulele",
+      "label": "Emma"
+    }
+  ]
+}

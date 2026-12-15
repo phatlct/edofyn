@@ -1,0 +1,304 @@
+{
+  "id": "ep02_3_kayak_seafood",
+  "city": "Làng Chài Cửa Vạn",
+  "title": "Chèo Kayak & Hải Sản Tươi",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_cuavan_kayak.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_cuavan_kayak.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_cuavan_seafood.webp?v=12.0.2",
+    "assets/images/npcs/auntie_mai_sea.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_lifejacket.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_cuavan",
+    "name": "Con Dấu Làng Chài",
+    "subtitle": "Hoàn thành Bài 2.3 · Làng Chài Cửa Vạn"
+  },
+  "reward_items": [],
+  "learn_cards": [
+    {
+      "en": "Put on your life jacket!",
+      "phonetic": "Pút on gio lai-phờ jác-kịt!",
+      "vi": "Mặc áo phao vào nhé!",
+      "tip": "'Put on' = mặc vào / đội vào; 'life jacket' = áo phao cứu sinh."
+    },
+    {
+      "en": "Paddle slowly together.",
+      "phonetic": "Pa-đồ xlâu-li tơ-ge-đờ.",
+      "vi": "Chèo chậm đều tay cùng nhau nhé.",
+      "tip": "'Paddle' = chèo thuyền kayak/sup; 'together' = cùng nhau."
+    },
+    {
+      "en": "Is the seafood fresh?",
+      "phonetic": "I-z đơ xi-phút phre-sờ?",
+      "vi": "Hải sản có tươi không ạ?",
+      "tip": "Đi biển nhớ ngay từ 'seafood' (hải sản) và 'fresh' (tươi sống)!"
+    },
+    {
+      "en": "Grilled squid, please!",
+      "phonetic": "Griu-đờ xquít, pli-z!",
+      "vi": "Cho một đĩa mực nướng nhé!",
+      "tip": "'Grilled' = nướng than/nướng vỉ; 'squid' = con mực."
+    },
+    {
+      "en": "This tastes amazing!",
+      "phonetic": "Đít-x tếch-x ơ-mây-zing!",
+      "vi": "Món này ngon tuyệt đỉnh luôn!",
+      "tip": "Khen đồ ăn siêu tự nhiên thay vì chỉ nói 'delicious': 'This tastes amazing!'."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi hải sản có tươi không:",
+      "target_en": "Is the seafood fresh?",
+      "options": [
+        {
+          "en": "Is the seafood fresh?",
+          "vi": "Hải sản có tươi không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Put on your life jacket!",
+          "vi": "Mặc áo phao vào nhé!",
+          "correct": false
+        },
+        {
+          "en": "Grilled squid, please!",
+          "vi": "Cho một đĩa mực nướng nhé!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Cho một đĩa mực nướng nhé!'",
+      "target_tokens": [
+        "Grilled",
+        "squid,",
+        "please!"
+      ],
+      "distractors": [
+        "jacket"
+      ],
+      "translation_vi": "Cho một đĩa mực nướng nhé!"
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Put on your life jacket!",
+      "vi": "Mặc áo phao vào nhé!"
+    },
+    {
+      "en": "Paddle slowly together.",
+      "vi": "Chèo chậm đều tay cùng nhau nhé."
+    },
+    {
+      "en": "Is the seafood fresh?",
+      "vi": "Hải sản có tươi không ạ?"
+    },
+    {
+      "en": "Grilled squid, please!",
+      "vi": "Cho một đĩa mực nướng nhé!"
+    },
+    {
+      "en": "This tastes amazing!",
+      "vi": "Món này ngon tuyệt đỉnh luôn!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_village_intro",
+      "type": "narration",
+      "bg": "assets/images/backgrounds/bg_cuavan_kayak.webp?v=12.0.2",
+      "location_badge": "Làng Chài Cửa Vạn · Vịnh Hạ Long",
+      "speaker": "dofyn_lifejacket",
+      "speaker_label": "Bé Dofyn · Áo Phao Cam An Toàn",
+      "puppet_fx": "talk-bounce",
+      "text_vi": "Tới Làng Chài Cửa Vạn rồi {{call}} ơi! Bé Dofyn đã tự cài chặt chiếc áo phao cam phồng xịn sò chuẩn an toàn biển rồi nè! Nước vịnh phẳng như gương, thuyền kayak xếp hàng sẵn kia kìa, ra gặp Cô Mai thôi!",
+      "next": "b02_mai_jacket",
+      "comic_badge": "🦺 Áo Phao An Toàn!"
+    },
+    {
+      "id": "b02_mai_jacket",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_cuavan_kayak.webp?v=12.0.2",
+      "location_badge": "Làng Chài Cửa Vạn · Vịnh Hạ Long",
+      "speaker": "auntie_mai_sea",
+      "speaker_label": "Cô Mai (Chủ bến kayak & nhà bè)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "AN TOÀN!",
+      "text_en": "Welcome to Cua Van! Put on your life jacket!",
+      "text_vi": "Chào {{call}} và Leo tới làng chài Cửa Vạn! Hai cháu nhớ mặc áo phao vào trước khi chèo nhé!",
+      "voice_en": "assets/audio/ep02_3/b01_mai_jacket.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Cụm động từ Put on",
+        "explain": "'Put on' nghĩa là mặc quần áo, đội mũ hoặc mang giày/áo phao. Trái nghĩa là 'Take off' (cởi ra)."
+      },
+      "next": "b03_leo_spin"
+    },
+    {
+      "id": "b03_leo_spin",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_cuavan_kayak.webp?v=12.0.2",
+      "location_badge": "Làng Chài Cửa Vạn · Vịnh Hạ Long",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Đang xoay mòng mòng)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "CHÓNG MẶT!",
+      "text_en": "Ready! Wait, why is my kayak spinning in a circle?",
+      "text_vi": "Sẵn sàng! Ủa {{call}} ơi, sao thuyền kayak của mình cứ xoay vòng vòng thế này?!",
+      "voice_en": "assets/audio/ep02_3/b02_leo_spin.mp3?v=12.0.2",
+      "next": "b04_choice_paddle"
+    },
+    {
+      "id": "b04_choice_paddle",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_cuavan_kayak.webp?v=12.0.2",
+      "location_badge": "Làng Chài Cửa Vạn · Vịnh Hạ Long",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Leo đang chèo loạn xạ làm thuyền quay vòng tròn. {{call}} nhắc Leo thế nào?",
+      "options": [
+        {
+          "label": "Paddle slowly together.",
+          "sub": "Chèo chậm đều tay cùng nhau nhé.",
+          "speak_en": "Paddle slowly together.",
+          "correct": true,
+          "next": "b05_mai_squid"
+        },
+        {
+          "label": "Which way is the exit?",
+          "sub": "Lối ra đi đường nào vậy?",
+          "correct": false,
+          "wrong_msg": "Đang ở ngoài mặt vịnh rộng mênh mông chứ không phải trong hang đâu {{call}}! Nhắc Leo chèo chậm đều tay nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05_mai_squid",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_cuavan_seafood.webp?v=12.0.2",
+      "location_badge": "Nhà Bè Hải Sản Nổi Cửa Vạn",
+      "speaker": "auntie_mai_sea",
+      "speaker_label": "Cô Mai (Quạt than thơm lừng)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "THƠM QUÁ!",
+      "text_en": "Haha, paddle slowly together! Look, fresh grilled squid is waiting!",
+      "text_vi": "Haha, chèo đều tay là cập nhà bè ngay thôi! Mực nướng than hoa thơm phức đang đợi trên bếp kia kìa!",
+      "voice_en": "assets/audio/ep02_3/b03_mai_squid.mp3?v=12.0.2",
+      "next": "b05b_choice_squid"
+    },
+    {
+      "id": "b05b_choice_squid",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} gọi hải sản với Cô Mai",
+      "location_badge": "Làng Chài Cửa Vạn · Vịnh Hạ Long",
+      "prompt": "Chèo kayak xong lên bè gặp ngay bếp mực nướng thơm phức! {{call}} hỏi hoặc gọi món với Cô Mai nhé (cả 2 đều chuẩn):",
+      "options": [
+        {
+          "label": "Is the seafood fresh?",
+          "sub": "Hải sản hôm nay có tươi không cô?",
+          "speak_en": "Is the seafood fresh?",
+          "correct": true,
+          "next": "b06_leo_order"
+        },
+        {
+          "label": "Grilled squid, please!",
+          "sub": "Cho tụi cháu mực nướng nhé cô!",
+          "speak_en": "Grilled squid, please!",
+          "correct": true,
+          "next": "b06_leo_order"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_cuavan_seafood.webp?v=12.0.2"
+    },
+    {
+      "id": "b06_leo_order",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_cuavan_seafood.webp?v=12.0.2",
+      "location_badge": "Nhà Bè Hải Sản Nổi Cửa Vạn",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Mắt sáng rực)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "Ooh! Is the seafood fresh? Grilled squid, please!",
+      "text_vi": "Ôi thơm nức mũi luôn! Hải sản tươi sống đúng không cô? Cho tụi cháu một đĩa mực nướng ngay nhé!",
+      "voice_en": "assets/audio/ep02_3/b04_leo_order.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Gọi món hải sản cực gọn",
+        "explain": "Chỉ cần nói '[Tên món] + please!' là siêu lịch sự. VD: 'Grilled squid, please!' (Mực nướng), 'Steamed shrimp, please!' (Tôm hấp)."
+      },
+      "next": "b07_choice_taste"
+    },
+    {
+      "id": "b07_choice_taste",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_cuavan_seafood.webp?v=12.0.2",
+      "location_badge": "Nhà Bè Hải Sản Nổi Cửa Vạn",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Gắp miếng mực nướng giòn ngọt chấm muối tiêu chanh xong, {{call}} khen món ăn của Cô Mai thế nào?",
+      "options": [
+        {
+          "label": "This tastes amazing!",
+          "sub": "Món này ngon tuyệt đỉnh luôn!",
+          "speak_en": "This tastes amazing!",
+          "correct": true,
+          "set_flag": {
+            "ate_cuavan_squid": true
+          },
+          "next": "b08_mai_happy"
+        },
+        {
+          "label": "Be careful, it's slippery!",
+          "sub": "Cẩn thận nhé, đường trơn đấy!",
+          "correct": false,
+          "wrong_msg": "Đang ngồi bàn ăn khen mực ngon chứ đâu phải đi bậc đá đâu {{call}}! Chọn câu khen ngon nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mai_happy",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_cuavan_seafood.webp?v=12.0.2",
+      "location_badge": "Nhà Bè Hải Sản Nổi Cửa Vạn",
+      "speaker": "auntie_mai_sea",
+      "speaker_label": "Cô Mai (Cười híp mắt)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "TƯƠI ROI RÓI!",
+      "text_en": "Caught this morning! Try a bite, this tastes amazing!",
+      "text_vi": "Mực cô mới kéo lưới sáng sớm nay đấy! Ăn no lấy sức chiều còn leo đỉnh Đảo Ti Tốp ngắm hoàng hôn nhé!",
+      "voice_en": "assets/audio/ep02_3/b05_mai_happy.mp3?v=12.0.2",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_cuavan_seafood.webp?v=12.0.2",
+      "location_badge": "Hoàn Thành Bài 2.3 · Làng Chài Cửa Vạn",
+      "speaker": "dofyn_lifejacket",
+      "text_vi": "Quá đã luôn {{call}} ơi! Vừa chèo kayak an toàn với áo phao cam vừa thưởng thức hải sản tươi ngon — nhận ngay Con Dấu Làng Chài rồi lên Đảo Ti Tốp ở bài 2.4 nhé!",
+      "speaker_label": "Bé Dofyn · Áo Phao Cam An Toàn"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "auntie_mai_sea",
+      "label": "Cô Mai"
+    }
+  ]
+}

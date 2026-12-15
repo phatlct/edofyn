@@ -1,0 +1,221 @@
+{
+  "1": {
+    "season": 1,
+    "title": "Cẩm Nang Địa Điểm · Season 1",
+    "subtitle": "Hành trình Bắc – Trung – Nam đầu tiên cùng Leo & Bé Dofyn",
+    "accent": "#d9483b",
+    "bgTint": "linear-gradient(180deg,#fff7ed 0%,#fffdf8 100%)",
+    "places": [
+      {
+        "id": "s1_hanoi",
+        "regionNum": "1",
+        "nameVi": "Hà Nội · Thủ Đô Ngàn Năm",
+        "nameEn": "Hanoi · The Thousand-Year-Old Capital",
+        "banner": "assets/images/backgrounds/bg_hanoi.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s1_hanoi.mp3?v=12.0.2",
+        "highlights": [
+          "Phở & Cà phê trứng",
+          "Phố Cổ 36 phố phường",
+          "Hồ Hoàn Kiếm"
+        ],
+        "textEn": "Hanoi is the thousand-year-old capital of Vietnam, famous for its leafy boulevards, peaceful lakes, and lively Old Quarter. Every morning, locals gather on tiny plastic stools to enjoy steaming bowls of pho and rich egg coffee. Walk around Hoan Kiem Lake at sunset and you will feel the gentle heartbeat of the city.",
+        "textVi": "Hà Nội là thủ đô ngàn năm tuổi của Việt Nam, nổi tiếng với những đại lộ rợp bóng cây, mặt hồ yên bình và khu Phố Cổ nhộn nhịp. Mỗi sáng, người dân quây quần trên những chiếc ghế nhựa nhỏ thưởng thức bát phở nghi ngút khói và ly cà phê trứng béo ngậy. Dạo quanh Hồ Hoàn Kiếm lúc hoàng hôn, bạn sẽ cảm nhận rõ nhịp đập dịu dàng của thành phố.",
+        "tipVi": "Mẹo đọc: chú ý cụm 'thousand-year-old' (ngàn năm tuổi) và 'steaming bowls of pho' (bát phở nghi ngút khói)."
+      },
+      {
+        "id": "s1_halong",
+        "regionNum": "2",
+        "nameVi": "Vịnh Hạ Long · Kỳ Quan Xanh Ngọc",
+        "nameEn": "Ha Long Bay · Emerald Wonder",
+        "banner": "assets/images/backgrounds/bg_halong_deck.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s1_halong.mp3?v=12.0.2",
+        "highlights": [
+          "Di sản UNESCO",
+          "Hang Sửng Sốt",
+          "Đảo Ti Tốp"
+        ],
+        "textEn": "Ha Long Bay is a breathtaking UNESCO World Heritage site in northern Vietnam with thousands of emerald limestone islands rising from calm green waters. Travelers love cruising on wooden boats, exploring sparkling caves like Sung Sot, and kayaking past floating fishing villages. Watching the golden sunset from Ti Top Island is truly unforgettable.",
+        "textVi": "Vịnh Hạ Long là di sản thiên nhiên thế giới UNESCO ngoạn mục ở miền Bắc Việt Nam với hàng ngàn đảo đá vôi xanh ngọc vươn lên từ làn nước êm ả. Du khách thích đi du thuyền gỗ, khám phá hang động lấp lánh như Hang Sửng Sốt và chèo kayak qua các làng chài nổi. Ngắm hoàng hôn vàng rực từ Đảo Ti Tốp thật sự khó quên.",
+        "tipVi": "Mẹo đọc: 'breathtaking' (đẹp đến nín thở) là tính từ cực hay để khen cảnh đẹp thiên nhiên."
+      },
+      {
+        "id": "s1_central",
+        "regionNum": "3",
+        "nameVi": "Huế & Hội An · Miền Di Sản Thơ Mộng",
+        "nameEn": "Hue & Hoi An · Timeless Heritage",
+        "banner": "assets/images/backgrounds/bg_hoian_bridge_night.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s1_central.mp3?v=12.0.2",
+        "highlights": [
+          "Đại Nội & Sông Hương",
+          "Đèn lồng lụa Hội An",
+          "Cao lầu phố cổ"
+        ],
+        "textEn": "Central Vietnam blends royal history with timeless charm. In Hue, you can stroll through the ancient Imperial City and drift along the poetic Perfume River. Just south lies Hoi An, where glowing silk lanterns light up yellow heritage houses every evening and warm bowls of cao lau noodles await around every corner.",
+        "textVi": "Miền Trung Việt Nam hòa quyện lịch sử cung đình với nét duyên vượt thời gian. Ở Huế, bạn có thể dạo bước qua Hoàng Thành cổ kính và trôi nhẹ trên dòng Sông Hương thơ mộng. Xuôi về phía Nam là Hội An, nơi đèn lồng lụa rực sáng những ngôi nhà cổ tường vàng mỗi tối và những tô cao lầu nóng hổi chờ đón ở mọi góc phố.",
+        "tipVi": "Mẹo đọc: 'blends A with B' = kết hợp/hòa quyện A với B; 'timeless charm' = vẻ đẹp vượt thời gian."
+      },
+      {
+        "id": "s1_south",
+        "regionNum": "4",
+        "nameVi": "Sài Gòn & Miền Tây · Sôi Động & Trù Phú",
+        "nameEn": "Saigon & Mekong Delta · Lively South",
+        "banner": "assets/images/backgrounds/bg_mekong_sunset_farewell.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s1_south.mp3?v=12.0.2",
+        "highlights": [
+          "Cà phê sữa đá vỉa hè",
+          "Chợ Bến Thành",
+          "Chợ nổi Cần Thơ"
+        ],
+        "textEn": "Ho Chi Minh City, fondly called Saigon, buzzes with youthful energy, sidewalk iced milk coffee, and bustling markets like Ben Thanh. A short drive south takes you to the lush Mekong Delta in Can Tho. At dawn, wooden boats fill the floating market with sweet tropical fruit and hot noodle soup.",
+        "textVi": "Thành phố Hồ Chí Minh, thường được gọi thân thương là Sài Gòn, luôn rộn ràng năng lượng trẻ trung, cà phê sữa đá vỉa hè và những khu chợ sầm uất như Bến Thành. Đi xe một đoạn về phía Nam là vùng Đồng bằng sông Cửu Long xanh mướt ở Cần Thơ. Lúc bình minh, ghe thuyền gỗ phủ kín chợ nổi với trái cây nhiệt đới ngọt lịm và tô hủ tiếu nóng hổi.",
+        "tipVi": "Mẹo đọc: 'buzzes with energy' = rộn ràng sức sống; 'bustling markets' = những khu chợ nhộn nhịp."
+      }
+    ]
+  },
+  "2": {
+    "season": 2,
+    "title": "Cẩm Nang Địa Điểm · Season 2",
+    "subtitle": "Chuyến đi mùa hè biển đảo & cao nguyên cùng Mia & Bé Dofyn",
+    "accent": "#0284c7",
+    "bgTint": "linear-gradient(180deg,#f0f9ff 0%,#fffdf8 100%)",
+    "places": [
+      {
+        "id": "s2_nhatrang",
+        "regionNum": "5",
+        "nameVi": "Nha Trang · Thiên Đường Biển Xanh",
+        "nameEn": "Nha Trang · Sunny Coastal Paradise",
+        "banner": "assets/images/backgrounds/bg_nhatrang_ocean_balcony.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s2_nhatrang.mp3?v=12.0.2",
+        "highlights": [
+          "Vịnh biển xanh ngọc",
+          "Lặn san hô Hòn Mun",
+          "Hải sản nướng bờ kè"
+        ],
+        "textEn": "Nha Trang is a sunny coastal paradise in south-central Vietnam known for its long golden beach and clear turquoise bay. Visitors spend cheerful mornings snorkeling around coral reefs at Hon Mun Island and relaxing under swaying palm trees. By evening, seaside restaurants serve fresh grilled seafood with sea breezes.",
+        "textVi": "Nha Trang là thiên đường biển ngập nắng ở Nam Trung Bộ, nổi tiếng với bãi cát vàng trải dài và vịnh nước xanh ngọc trong vắt. Du khách dành những buổi sáng vui tươi lặn ngắm rạn san hô ở Đảo Hòn Mun và thư giãn dưới rặng dừa đung đưa. Đến tối, các quán ven biển phục vụ hải sản nướng tươi ngon giữa làn gió mát.",
+        "tipVi": "Mẹo đọc: 'coastal paradise' (thiên đường ven biển), 'swaying palm trees' (hàng dừa đung đưa)."
+      },
+      {
+        "id": "s2_dalat",
+        "regionNum": "6",
+        "nameVi": "Đà Lạt · Thành Phố Ngàn Hoa",
+        "nameEn": "Da Lat · City of Eternal Spring",
+        "banner": "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s2_dalat.mp3?v=12.0.2",
+        "highlights": [
+          "Rừng thông & sương mù",
+          "Sữa đậu nành nóng",
+          "Bánh tráng nướng"
+        ],
+        "textEn": "High in the Central Highlands, Da Lat stays cool and misty all year round, earning its nickname as the City of Eternal Spring. Pine forests, blooming flower gardens, and cozy wooden cafes wrap every hillside. At night, travelers warm up at the market with hot soy milk and crispy grilled rice paper.",
+        "textVi": "Nằm trên cao nguyên Tây Nguyên, Đà Lạt mát mẻ và mờ sương quanh năm, được mệnh danh là Thành phố Mùa Xuân Vĩnh Cửu. Rừng thông, vườn hoa khoe sắc và những quán cà phê gỗ ấm cúng ôm lấy từng triền đồi. Về đêm, du khách sưởi ấm ở chợ đêm bằng ly sữa đậu nành nóng và bánh tráng nướng giòn rụm.",
+        "tipVi": "Mẹo đọc: 'all year round' = quanh năm suốt tháng; 'warm up' = làm ấm người."
+      },
+      {
+        "id": "s2_phuquoc",
+        "regionNum": "7",
+        "nameVi": "Phú Quốc · Đảo Ngọc Hoàng Hôn Tím",
+        "nameEn": "Phu Quoc · Pearl Island",
+        "banner": "assets/images/backgrounds/bg_phuquoc_baisao_beach.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s2_phuquoc.mp3?v=12.0.2",
+        "highlights": [
+          "Cáp treo vượt biển",
+          "Vườn tiêu thơm nồng",
+          "Chợ đêm biển đảo"
+        ],
+        "textEn": "Phu Quoc is Vietnam's largest tropical island, blessed with powdery white beaches, gentle waves, and dramatic purple sunsets. Beyond swimming and island hopping, visitors ride the world-famous cable car over turquoise seas and browse fragrant pepper farms. At night, the seaside night market sparkles with fresh tropical treats.",
+        "textVi": "Phú Quốc là hòn đảo nhiệt đới lớn nhất Việt Nam, được thiên nhiên ưu ái những bãi cát trắng mịn như phấn, sóng êm và hoàng hôn tím rực rỡ. Ngoài bơi lội và tham quan đảo, du khách còn đi cáp treo vượt biển nổi tiếng thế giới và ghé thăm vườn tiêu thơm nồng. Ban đêm, chợ đêm ven biển lung linh đủ món đặc sản nhiệt đới.",
+        "tipVi": "Mẹo đọc: 'blessed with' = được thiên nhiên ưu ái ban tặng; 'island hopping' = tour đi nhiều đảo."
+      },
+      {
+        "id": "s2_sapa",
+        "regionNum": "8",
+        "nameVi": "Sa Pa · Ruộng Bậc Thang & Biển Mây",
+        "nameEn": "Sa Pa · Terraces & Sea of Clouds",
+        "banner": "assets/images/backgrounds/bg_sapa_cablecar_view.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s2_sapa.mp3?v=12.0.2",
+        "highlights": [
+          "Ruộng bậc thang xanh",
+          "Thổ cẩm dệt tay",
+          "Đỉnh Fansipan"
+        ],
+        "textEn": "Nestled among towering northern mountains, Sa Pa captivates travelers with emerald rice terraces carved into misty valleys. Friendly highland villages showcase colorful handwoven brocade and warm mountain hospitality. Riding the cable car up to Fansipan Peak lets you stand above a soft sea of floating white clouds.",
+        "textVi": "Nép mình giữa những dãy núi phía Bắc sừng sững, Sa Pa làm say lòng du khách với ruộng bậc thang xanh ngọc uốn lượn trong thung lũng mù sương. Các bản làng vùng cao thân thiện nổi bật với vải thổ cẩm dệt tay rực rỡ và lòng hiếu khách ấm áp. Đi cáp treo lên đỉnh Fansipan giúp bạn đứng hẳn trên biển mây trắng bồng bềnh.",
+        "tipVi": "Mẹo đọc: 'nestled among' = nép mình giữa; 'captivates travelers' = làm say lòng du khách."
+      }
+    ]
+  },
+  "3": {
+    "season": 3,
+    "title": "Cẩm Nang Địa Điểm · Season 3",
+    "subtitle": "Sống thật & trải nghiệm bản địa cùng Kenji & Bé Dofyn",
+    "accent": "#7c3aed",
+    "bgTint": "linear-gradient(180deg,#f5f3ff 0%,#fffdf8 100%)",
+    "places": [
+      {
+        "id": "s3_ninhbinh",
+        "regionNum": "9",
+        "nameVi": "Ninh Bình · Hạ Long Trên Cạn",
+        "nameEn": "Ninh Binh · Ha Long Bay on Land",
+        "banner": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s3_ninhbinh.mp3?v=12.0.2",
+        "highlights": [
+          "Đò Tràng An",
+          "Cơm cháy Ninh Bình",
+          "500 bậc Hang Múa"
+        ],
+        "textEn": "Often called Ha Long Bay on land, Ninh Binh enchants visitors with dramatic karst peaks rising beside peaceful rivers and lotus ponds. Local boat rowers guide you gently through cool caves in Trang An. Climbing five hundred stone steps to Hang Mua Peak rewards you with a golden sunset panorama.",
+        "textVi": "Thường được gọi là Hạ Long trên cạn, Ninh Bình mê hoặc du khách bởi những đỉnh núi đá vôi hùng vĩ vươn lên bên dòng sông êm đềm và đầm sen. Các cô chú lái đò bản địa nhẹ nhàng đưa bạn luồn qua những hang đá mát lạnh ở Tràng An. Leo năm trăm bậc đá lên đỉnh Hang Múa sẽ thưởng cho bạn toàn cảnh hoàng hôn vàng rực.",
+        "tipVi": "Mẹo đọc: 'rewards you with...' = đền đáp/thưởng cho bạn bằng... (dùng rất hay khi kể chuyện leo núi)."
+      },
+      {
+        "id": "s3_danang",
+        "regionNum": "10",
+        "nameVi": "Đà Nẵng · Thành Phố Đáng Sống",
+        "nameEn": "Da Nang · Livable Coastal City",
+        "banner": "assets/images/backgrounds/bg_danang_dragonbridge_fire.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s3_danang.mp3?v=12.0.2",
+        "highlights": [
+          "Biển Mỹ Khê",
+          "Nhịp sống phóng khoáng",
+          "Cầu Rồng phun lửa"
+        ],
+        "textEn": "Da Nang is Vietnam's most livable coastal city, where modern bridges meet clean white beaches like My Khe. Morning joggers, friendly neighborhood cafes, and breezy seaside parks create an easygoing daily rhythm. On weekend nights, crowds cheer as the iconic Dragon Bridge breathes real fire and water over the Han River.",
+        "textVi": "Đà Nẵng là thành phố biển đáng sống bậc nhất Việt Nam, nơi những cây cầu hiện đại giao hòa cùng bãi cát trắng sạch như Mỹ Khê. Người chạy bộ sáng sớm, quán cà phê khu phố thân thiện và công viên ven biển lộng gió tạo nên nhịp sống thường ngày thư thái. Tối cuối tuần, đám đông reo hò khi Cầu Rồng biểu tượng phun lửa và phun nước thật trên sông Hàn.",
+        "tipVi": "Mẹo đọc: 'livable city' = thành phố đáng sống; 'easygoing daily rhythm' = nhịp sống thường ngày thư thái."
+      },
+      {
+        "id": "s3_muine",
+        "regionNum": "11",
+        "nameVi": "Mũi Né · Phố Biển Nắng Gió & Đồi Cát",
+        "nameEn": "Mui Ne · Wind, Surf & Sand Dunes",
+        "banner": "assets/images/backgrounds/bg_muine_dunes_sunrise.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s3_muine.mp3?v=12.0.2",
+        "highlights": [
+          "Lướt ván & diều biển",
+          "Đồi Cát Bay bình minh",
+          "Làng chài thuyền thúng"
+        ],
+        "textEn": "Mui Ne is a sun-drenched seaside town famous for steady ocean winds, colorful kitesurfing sails, and rolling red and white sand dunes. Early risers take open-top jeeps to watch the sunrise paint the desert slopes gold. Nearby, hundreds of round basket boats bob gently in the lively fishing village bay.",
+        "textVi": "Mũi Né là thị trấn biển ngập nắng nổi tiếng với gió biển ổn định, những cánh diều lướt ván rực rỡ và triền cát đỏ, cát trắng uốn lượn. Người dậy sớm ngồi xe jeep mui trần ngắm bình minh nhuộm vàng sườn cát. Gần đó, hàng trăm chiếc thuyền thúng tròn dập dềnh nhẹ nhàng trong vịnh làng chài nhộn nhịp.",
+        "tipVi": "Mẹo đọc: 'sun-drenched' = ngập tràn nắng; 'early risers' = những người dậy sớm."
+      },
+      {
+        "id": "s3_hagiang",
+        "regionNum": "12",
+        "nameVi": "Hà Giang · Cực Bắc Hùng Vĩ",
+        "nameEn": "Ha Giang · Majestic Northern Loop",
+        "banner": "assets/images/backgrounds/bg_hagiang_campfire_stars.webp?v=12.0.2",
+        "audio": "assets/audio/guides/s3_hagiang.mp3?v=12.0.2",
+        "highlights": [
+          "Đèo Mã Pí Lèng",
+          "Hoa tam giác mạch",
+          "Phố Cổ Đồng Văn"
+        ],
+        "textEn": "Perched at Vietnam's northernmost frontier, Ha Giang offers the country's most majestic mountain loop. Winding passes like Ma Pi Leng reveal deep emerald canyons, blooming buckwheat fields, and ancient stone roofs in Dong Van Old Quarter. Sharing roasted sweet corn around a starry highland campfire makes the journey truly magical.",
+        "textVi": "Nằm nơi địa đầu cực Bắc Việt Nam, Hà Giang mang đến cung đường phượt núi hùng vĩ bậc nhất cả nước. Những con đèo uốn lượn như Mã Pí Lèng mở ra hẻm vực xanh ngọc sâu thẳm, cánh đồng hoa tam giác mạch nở rộ và mái ngói đá cổ ở Phố Cổ Đồng Văn. Cùng chia nhau bắp ngô nướng bên đống lửa trại dưới trời sao cao nguyên khiến hành trình thêm kỳ diệu.",
+        "tipVi": "Mẹo đọc: 'northernmost frontier' = vùng biên cực Bắc; 'winding passes' = những con đèo uốn lượn."
+      }
+    ]
+  }
+}

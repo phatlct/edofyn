@@ -1,0 +1,401 @@
+{
+  "id": "ep10_1_danang_supermarket",
+  "city": "Đà Nẵng",
+  "title": "Bài 10.1 · Đi Siêu Thị Phố Biển",
+  "level": 4,
+  "ambient": "sunny_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "danang_cashier_my",
+      "label": "Chị Mỹ"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_danang_supermarket_checkout.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/danang_cashier_my.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Where can I find the snacks?",
+      "phonetic": "Que ken ai phai-đ đơ x-nắc-x?",
+      "vi": "Cho mình hỏi quầy đồ ăn vặt ở đâu ạ?",
+      "tip": "Mẫu câu vàng khi đi siêu thị: 'Where can I find + món cần tìm?' — lịch sự và dễ hiểu nhất."
+    },
+    {
+      "en": "Let's get some fresh fruit!",
+      "phonetic": "Lét-x ghét xăm f-rép-sh f-rút!",
+      "vi": "Tụi mình lấy ít trái cây tươi đi!",
+      "tip": "'Fruit' là danh từ không đếm được khi nói chung, nên không cần thêm 's'."
+    },
+    {
+      "en": "Let's grab some crispy snacks!",
+      "phonetic": "Lét-x g-ráp xăm k-rít-x-pi x-nắc-x!",
+      "vi": "Tụi mình lấy ít bánh ăn vặt giòn rụm đi!",
+      "tip": "'Grab' nghe cực thân thiện và tự nhiên khi rủ bạn bè mua nhanh đồ ăn vặt."
+    },
+    {
+      "en": "How much is this per kilo?",
+      "phonetic": "Hao mất-ch iz đít-x pơ ki-lô?",
+      "vi": "Món này giá bao nhiêu một ký ạ?",
+      "tip": "Hỏi giá theo cân nặng chuẩn bản xứ: thêm 'per kilo' vào cuối câu 'How much is this?'."
+    },
+    {
+      "en": "Can I pay by card?",
+      "phonetic": "Ken ai pây bai ka-đ?",
+      "vi": "Mình thanh toán bằng thẻ được không ạ?",
+      "tip": "Luôn dùng 'by card' (không dùng 'with card'); nếu trả tiền mặt là 'in cash'."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi tìm quầy đồ ăn vặt:",
+      "target_en": "Where can I find the snacks?",
+      "options": [
+        {
+          "en": "Where can I find the snacks?",
+          "vi": "Cho mình hỏi quầy đồ ăn vặt ở đâu ạ?",
+          "correct": true
+        },
+        {
+          "en": "How much is this per kilo?",
+          "vi": "Món này giá bao nhiêu một ký ạ?",
+          "correct": false
+        },
+        {
+          "en": "Can I pay by card?",
+          "vi": "Mình thanh toán bằng thẻ được không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi giá theo ký: 'Món này giá bao nhiêu một ký ạ?'",
+      "target_tokens": [
+        "How",
+        "much",
+        "is",
+        "this",
+        "per",
+        "kilo?"
+      ],
+      "distractors": [
+        "snacks"
+      ],
+      "translation_vi": "Món này giá bao nhiêu một ký ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu hỏi thanh toán ở quầy thu ngân rồi chọn đáp án đúng:",
+      "target_en": "Can I pay by card?",
+      "options": [
+        {
+          "en": "Can I pay by card?",
+          "vi": "Mình thanh toán bằng thẻ được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Let's get some fresh fruit!",
+          "vi": "Tụi mình lấy ít trái cây tươi đi!",
+          "correct": false
+        },
+        {
+          "en": "Let's grab some crispy snacks!",
+          "vi": "Tụi mình lấy ít bánh ăn vặt giòn rụm đi!",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Where can I find the snacks?",
+      "vi": "Cho mình hỏi quầy đồ ăn vặt ở đâu ạ?"
+    },
+    {
+      "en": "Let's get some fresh fruit!",
+      "vi": "Tụi mình lấy ít trái cây tươi đi!"
+    },
+    {
+      "en": "Let's grab some crispy snacks!",
+      "vi": "Tụi mình lấy ít bánh ăn vặt giòn rụm đi!"
+    },
+    {
+      "en": "How much is this per kilo?",
+      "vi": "Món này giá bao nhiêu một ký ạ?"
+    },
+    {
+      "en": "Can I pay by card?",
+      "vi": "Mình thanh toán bằng thẻ được không ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_danang_supermarket",
+    "name": "Con Dấu Siêu Thị Biển Đà Nẵng",
+    "subtitle": "Chặng 10 · Đà Nẵng (Bài 10.1)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khởi Động Chặng 10 Đà Nẵng",
+      "location_badge": "Siêu Thị Phố Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} bay tới Chặng 10 — thành phố biển Đà Nẵng nắng vàng rực rỡ! Trước khi ra bãi biển Mỹ Khê picnic ngắm hoàng hôn, {{call}}, Kenji và Bé Dofyn ghé Siêu Thị Phố Biển mua trái cây và đồ ăn vặt nhé!",
+      "next": "b02_my_welcome"
+    },
+    {
+      "id": "b02_my_welcome",
+      "type": "dialogue",
+      "speaker": "danang_cashier_my",
+      "speaker_label": "Chị Mỹ · Nhân Viên Siêu Thị Đà Nẵng",
+      "location_badge": "Siêu Thị Phố Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "text_en": "Welcome to Da Nang Sea Mart! Can I help you find anything today?",
+      "text_vi": "Chào {{call}} và Kenji đến với Siêu Thị Biển Đà Nẵng! Hôm nay chị giúp hai em tìm món gì không nào?",
+      "voice_en": "assets/audio/ep10_1/b01_my_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🛒 Mở Màn Đà Nẵng!",
+      "next": "b03_choice_snacks"
+    },
+    {
+      "id": "b03_choice_snacks",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Siêu Thị Phố Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "prompt": "Siêu thị rộng quá trời! {{call}} hỏi Chị Mỹ xem quầy đồ ăn vặt ở đâu để mua mang ra biển nhé:",
+      "options": [
+        {
+          "label": "Where can I find the snacks?",
+          "sub": "Cho mình hỏi quầy đồ ăn vặt ở đâu ạ?",
+          "speak_en": "Where can I find the snacks?",
+          "correct": true,
+          "next": "b04_my_aisle"
+        },
+        {
+          "label": "Can I pay by card?",
+          "sub": "Mình thanh toán bằng thẻ được không ạ?",
+          "speak_en": "Can I pay by card?",
+          "correct": false,
+          "wrong_msg": "Giỏ hàng còn trống trơn mà {{call}} ơi! Hỏi Chị Mỹ chỗ tìm đồ ăn vặt ('Where can I find the snacks?') trước nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_my_aisle",
+      "type": "dialogue",
+      "speaker": "danang_cashier_my",
+      "speaker_label": "Chị Mỹ · Nhân Viên Siêu Thị Đà Nẵng",
+      "location_badge": "Quầy Số 3 · Trái Cây & Đồ Ăn Vặt",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "text_en": "The snack aisle is right over there on aisle three, next to the drinks!",
+      "text_vi": "Quầy đồ ăn vặt ở ngay dãy số 3 bên kia kìa {{call}}, sát bên quầy nước giải khát nha!",
+      "voice_en": "assets/audio/ep10_1/b02_my_aisle.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_kenji_picnic"
+    },
+    {
+      "id": "b05_kenji_picnic",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Quầy Số 3 · Trái Cây & Đồ Ăn Vặt",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "text_en": "Oh, good question! Hey, should we grab fresh fruit or crispy snacks for our beach picnic?",
+      "text_vi": "Ồ, {{call}} hỏi chuẩn ghê! Nè, cho buổi picnic ngoài biển tụi mình nên lấy trái cây tươi hay bánh ăn vặt giòn rụm?",
+      "voice_en": "assets/audio/ep10_1/b01_kenji_picnic.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_dofyn_basket"
+    },
+    {
+      "id": "b06_dofyn_basket",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Thanh Tra Giỏ Hàng Nhí",
+      "location_badge": "Quầy Số 3 · Trái Cây & Đồ Ăn Vặt",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "text_vi": "Ngồi gọn trong ghế xe đẩy siêu thị, Bé Dofyn ôm chặt lấy trái xoài vàng ươm rồi lại liếc sang gói bánh dừa giòn rụm, mắt long lanh: \"Khó chọn quá {{call}} ơi, bên nào cũng thèm hết trơn! {{call}} chốt giúp con đi~\"",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥭 Bé Dofyn Chọn Món!",
+      "next": "b07_choice_picnic"
+    },
+    {
+      "id": "b07_choice_picnic",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quầy Số 3 · Trái Cây & Đồ Ăn Vặt",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Chọn món cho buổi picnic biển Mỹ Khê theo gu của {{call}} — Chị Mỹ sẽ báo giá hoặc ưu đãi đúng món bạn chọn!",
+      "options": [
+        {
+          "label": "Let's get some fresh fruit!",
+          "sub": "Team lành mạnh: Tụi mình lấy ít trái cây tươi đi!",
+          "speak_en": "Let's get some fresh fruit!",
+          "set_flag": {
+            "danang_mart_pick": "fruit"
+          },
+          "next": "b08a_my_fruit"
+        },
+        {
+          "label": "Let's grab some crispy snacks!",
+          "sub": "Team ăn vặt: Tụi mình lấy ít bánh ăn vặt giòn rụm đi!",
+          "speak_en": "Let's grab some crispy snacks!",
+          "set_flag": {
+            "danang_mart_pick": "snacks"
+          },
+          "next": "b08b_my_snacks"
+        }
+      ]
+    },
+    {
+      "id": "b08a_my_fruit",
+      "type": "dialogue",
+      "speaker": "danang_cashier_my",
+      "speaker_label": "Chị Mỹ · Nhân Viên Siêu Thị Đà Nẵng",
+      "location_badge": "Quầy Trái Cây Tươi · Siêu Thị Biển",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "text_en": "Fresh mango, great pick! Those are forty thousand dong per kilo, super sweet!",
+      "text_vi": "{{call}} chọn xoài tươi quá chuẩn! Xoài cát 40 nghìn một ký, ngọt lịm luôn đó nha!",
+      "voice_en": "assets/audio/ep10_1/b03a_my_fruit.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥭 40k / Ký!",
+      "next": "b09_kenji_price"
+    },
+    {
+      "id": "b08b_my_snacks",
+      "type": "dialogue",
+      "speaker": "danang_cashier_my",
+      "speaker_label": "Chị Mỹ · Nhân Viên Siêu Thị Đà Nẵng",
+      "location_badge": "Quầy Bánh Đặc Sản · Siêu Thị Biển",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_aisle.webp?v=12.0.2",
+      "text_en": "Yum, coconut crackers! Those are on sale today, buy two get one free!",
+      "text_vi": "Ngon xỉu, bánh dừa nướng Đà Nẵng! Hôm nay đang khuyến mãi mua 2 tặng 1 luôn đó {{call}} ơi!",
+      "voice_en": "assets/audio/ep10_1/b03b_my_snacks.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥥 Mua 2 Tặng 1!",
+      "next": "b09_kenji_price"
+    },
+    {
+      "id": "b09_kenji_price",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Quầy Thu Ngân · Siêu Thị Biển Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_checkout.webp?v=12.0.2",
+      "text_en": "Wait, how much is that? Let's check the price before we put it in the basket!",
+      "text_vi": "Khoan đã, giỏ trái cây bên cạnh chưa ghi giá bao nhiêu kìa! Tụi mình hỏi giá trước khi bỏ vào giỏ nhé!",
+      "voice_en": "assets/audio/ep10_1/b02_kenji_price.mp3?v=12.0.2",
+      "puppet_fx": "shy_wobble",
+      "next": "b10_choice_kilo"
+    },
+    {
+      "id": "b10_choice_kilo",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quầy Thu Ngân · Siêu Thị Biển Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_checkout.webp?v=12.0.2",
+      "prompt": "Ở quầy thu ngân có giỏ trái cây chưa dán bảng giá. {{call}} hỏi Chị Mỹ giá theo ký rồi xin thanh toán thẻ nhé — đầu tiên hỏi giá theo ký:",
+      "options": [
+        {
+          "label": "How much is this per kilo?",
+          "sub": "Món này giá bao nhiêu một ký ạ?",
+          "speak_en": "How much is this per kilo?",
+          "correct": true,
+          "next": "b11_choice_card"
+        },
+        {
+          "label": "Where can I find the snacks?",
+          "sub": "Cho mình hỏi quầy đồ ăn vặt ở đâu ạ?",
+          "speak_en": "Where can I find the snacks?",
+          "correct": false,
+          "wrong_msg": "Tụi mình đã tới quầy thu ngân chuẩn bị tính tiền rồi {{call}} ơi! Hỏi giá theo ký ('How much is this per kilo?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b11_choice_card",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quầy Thu Ngân · Siêu Thị Biển Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_checkout.webp?v=12.0.2",
+      "prompt": "Chị Mỹ vừa cân xong và báo tổng hóa đơn siêu hạt dẻ! {{call}} hỏi quẹt thẻ để thanh toán cho nhanh nhé:",
+      "options": [
+        {
+          "label": "Can I pay by card?",
+          "sub": "Mình thanh toán bằng thẻ được không ạ?",
+          "speak_en": "Can I pay by card?",
+          "correct": true,
+          "next": "b12_my_card"
+        },
+        {
+          "label": "How much is this per kilo?",
+          "sub": "Món này giá bao nhiêu một ký ạ?",
+          "speak_en": "How much is this per kilo?",
+          "correct": false,
+          "wrong_msg": "Chị Mỹ cân xong hết rồi — giờ mình hỏi thanh toán bằng thẻ ('Can I pay by card?') nhé {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b12_my_card",
+      "type": "dialogue",
+      "speaker": "danang_cashier_my",
+      "speaker_label": "Chị Mỹ · Nhân Viên Siêu Thị Đà Nẵng",
+      "location_badge": "Quầy Thu Ngân · Siêu Thị Biển Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_checkout.webp?v=12.0.2",
+      "text_en": "Yes, of course! Tap your card right here. Have a great picnic!",
+      "text_vi": "Dạ được chứ {{call}}! Em chạm thẻ ngay máy này nha. Chúc hai em và bé đi picnic biển Mỹ Khê thật vui!",
+      "voice_en": "assets/audio/ep10_1/b04_my_card.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💳 Tít! Xong Đơn!",
+      "next": "b13_kenji_beach"
+    },
+    {
+      "id": "b13_kenji_beach",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Cửa Siêu Thị Phố Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_checkout.webp?v=12.0.2",
+      "text_en": "Awesome, all set! Let's head to My Khe Beach before sunset!",
+      "text_vi": "Tuyệt vời, đủ đồ hết rồi {{call}} ơi! Mình thẳng tiến ra biển Mỹ Khê trước khi mặt trời lặn thôi!",
+      "voice_en": "assets/audio/ep10_1/b03_kenji_beach.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b14_stamp"
+    },
+    {
+      "id": "b14_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Mở Màn Đà Nẵng Cực Mượt!",
+      "location_badge": "Hoàn Thành Bài 10.1 · Đi Siêu Thị Phố Biển",
+      "bg": "assets/images/backgrounds/bg_danang_supermarket_checkout.webp?v=12.0.2",
+      "text_vi": "Quá mượt luôn {{call}} ơi! {{call}} vừa nắm trọn bộ câu đi siêu thị chuẩn bản xứ: hỏi tìm quầy hàng, chọn món picnic, hỏi giá theo ký và chạm thẻ thanh toán. Nhận Con Dấu Siêu Thị Biển Đà Nẵng rồi mai tụi mình đi Tập Gym & Công Viên Biển ở Bài 10.2 nhé!",
+      "grammar_tip": "Bộ câu đi siêu thị: 'Where can I find...?' (Tìm quầy hàng) · 'Let's get/grab some...' (Chọn đồ) · 'How much is this per kilo?' (Hỏi giá theo ký) · 'Can I pay by card?' (Trả thẻ).",
+      "set_flag": {
+        "completed_ep10_1_danang_supermarket": true
+      }
+    }
+  ]
+}

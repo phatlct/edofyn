@@ -1,0 +1,307 @@
+{
+  "id": "ep_s1_finale_farewell",
+  "city": "Sân Bay Tân Sơn Nhất",
+  "title": "Phụ Bản · Tạm Biệt Leo",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_airport_checkin_s1.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_airport_checkin_s1.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+    "assets/images/npcs/airport_staff_linh.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Here is my passport and boarding pass.",
+      "phonetic": "Hia iz mai pát-x-pọt en bo-đing pát-x.",
+      "vi": "Đây là hộ chiếu và thẻ lên máy bay của tôi ạ.",
+      "tip": "Câu dùng 100% ở mọi quầy check-in & cửa kiểm soát an ninh sân bay quốc tế!"
+    },
+    {
+      "en": "Which gate is my flight departing from?",
+      "phonetic": "Quích gây-t iz mai flai-t đi-pa-ting from?",
+      "vi": "Chuyến bay của tôi khởi hành ở cổng số mấy ạ?",
+      "tip": "'Gate' = cổng lên máy bay; 'depart from' = khởi hành từ cổng nào."
+    },
+    {
+      "en": "Have a safe flight home!",
+      "phonetic": "He-v ơ xây-ph flai-t hôm!",
+      "vi": "Chúc bạn bay về nhà thượng lộ bình an nhé!",
+      "tip": "Câu chúc tiễn sân bay ấm áp và tự nhiên nhất khi tạm biệt bạn bè, người thân."
+    },
+    {
+      "en": "Text me when you land safely.",
+      "phonetic": "Ték-x mi quen diu len-đ xây-ph-li.",
+      "vi": "Khi nào hạ cánh an toàn nhớ nhắn tin cho mình nhé.",
+      "tip": "'Text me' = nhắn tin cho mình; 'land' = máy bay hạ cánh — câu đời sống siêu thực tế!"
+    },
+    {
+      "en": "See you again in Vietnam soon!",
+      "phonetic": "Xii diu ơ-ghên in Việt Nam xuun!",
+      "vi": "Hẹn sớm gặp lại bạn ở Việt Nam nhé!",
+      "tip": "Lời hẹn gặp lại giàu tình cảm để khép lại Season 1 thật trọn vẹn."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi cổng khởi hành ở sân bay:",
+      "target_en": "Which gate is my flight departing from?",
+      "options": [
+        {
+          "en": "Which gate is my flight departing from?",
+          "vi": "Chuyến bay của tôi khởi hành ở cổng số mấy ạ?",
+          "correct": true
+        },
+        {
+          "en": "Here is my passport and boarding pass.",
+          "vi": "Đây là hộ chiếu và thẻ lên máy bay của tôi ạ.",
+          "correct": false
+        },
+        {
+          "en": "Text me when you land safely.",
+          "vi": "Khi nào hạ cánh an toàn nhớ nhắn tin cho mình nhé.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để chúc Leo bay bình an: 'Chúc bạn bay về nhà thượng lộ bình an nhé!'",
+      "target_tokens": [
+        "Have",
+        "a",
+        "safe",
+        "flight",
+        "home!"
+      ],
+      "distractors": [
+        "gate"
+      ],
+      "translation_vi": "Chúc bạn bay về nhà thượng lộ bình an nhé!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_airport_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Tiễn Bạn Lên Đường",
+      "location_badge": "Phụ Bản S1 · Sân Bay Tân Sơn Nhất",
+      "bg": "assets/images/backgrounds/bg_airport_checkin_s1.webp?v=12.0.2",
+      "text_vi": "Sau hành trình dài từ Hà Nội tới tận Cần Thơ, cuối cùng cũng đến ngày tụi mình đưa Leo ra sân bay Tân Sơn Nhất về nước. Vali của Leo chất đầy quà Việt Nam — từ nón lá, trà sen tới mứt gừng! Giờ mình cùng Leo ra quầy làm thủ tục với Chị Linh nhé.",
+      "next": "b02_linh_checkin"
+    },
+    {
+      "id": "b02_linh_checkin",
+      "type": "dialogue",
+      "speaker": "airport_staff_linh",
+      "speaker_label": "Chị Linh · Nhân Viên Sân Bay",
+      "location_badge": "Quầy Thủ Tục · Sân Bay Tân Sơn Nhất",
+      "bg": "assets/images/backgrounds/bg_airport_checkin_s1.webp?v=12.0.2",
+      "text_en": "Good morning! May I see your passport and ticket, please?",
+      "text_vi": "Chào buổi sáng {{call}} và Leo! Cho mình xem hộ chiếu và vé máy bay của bạn nhé?",
+      "voice_en": "assets/audio/ep_s1_finale/b01_linh_checkin.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✈ Quầy Làm Thủ Tục!",
+      "next": "b03_leo_passport"
+    },
+    {
+      "id": "b03_leo_passport",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành Season 1",
+      "location_badge": "Quầy Thủ Tục · Sân Bay Tân Sơn Nhất",
+      "bg": "assets/images/backgrounds/bg_airport_checkin_s1.webp?v=12.0.2",
+      "text_en": "Here is my passport and boarding pass. Which gate is my flight departing from?",
+      "text_vi": "Đây là hộ chiếu và thẻ lên máy bay của mình. Chuyến bay của mình khởi hành ở cổng nào ạ?",
+      "voice_en": "assets/audio/ep_s1_finale/b02_leo_passport.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_linh_gate"
+    },
+    {
+      "id": "b04_linh_gate",
+      "type": "dialogue",
+      "speaker": "airport_staff_linh",
+      "speaker_label": "Chị Linh · Nhân Viên Sân Bay",
+      "location_badge": "Cửa Khởi Hành Số 12 · Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+      "text_en": "Gate twelve, right over there! Your flight boards in thirty minutes.",
+      "text_vi": "Cổng số 12, ngay phía bên kia ạ! {{call}} và Leo tranh thủ tạm biệt nha, chuyến bay mở cửa sau 30 phút nữa.",
+      "voice_en": "assets/audio/ep_s1_finale/b03_linh_gate.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Cổng Số 12 · Giờ Chia Tay",
+      "next": "b05_choice_safe_flight"
+    },
+    {
+      "id": "b05_choice_safe_flight",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} chúc Leo bay bình an",
+      "location_badge": "Cửa Khởi Hành Số 12 · Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+      "prompt": "Chuẩn bị tới giờ Leo qua cửa kiểm soát rồi! {{call}} chúc Leo bay về nhà thượng lộ bình an nhé:",
+      "options": [
+        {
+          "label": "Have a safe flight home!",
+          "sub": "Chúc bạn bay về nhà thượng lộ bình an nhé!",
+          "speak_en": "Have a safe flight home!",
+          "correct": true,
+          "explain": "Ấm áp quá! 'Have a safe flight home!' là câu tiễn sân bay chuẩn bản xứ ai nghe cũng thấy vui lòng.",
+          "next": "b06_leo_goodbye"
+        },
+        {
+          "label": "Which gate is my flight departing from?",
+          "sub": "Chuyến bay của tôi khởi hành ở cổng số mấy ạ?",
+          "speak_en": "Which gate is my flight departing from?",
+          "correct": false,
+          "wrong_msg": "Chị Linh vừa báo cổng 12 xong rồi — giờ chúc Leo bay bình an ('Have a safe flight home!') nhé!"
+        },
+        {
+          "label": "Here is my passport and boarding pass.",
+          "sub": "Đây là hộ chiếu và thẻ lên máy bay của tôi ạ.",
+          "speak_en": "Here is my passport and boarding pass.",
+          "correct": false,
+          "wrong_msg": "Câu này dùng lúc đưa giấy tờ ở quầy thủ tục — chọn câu chúc Leo bay về nhà bình an nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_leo_goodbye",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành Season 1",
+      "location_badge": "Cửa Khởi Hành Số 12 · Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+      "text_en": "Thank you so much! I will really miss Vietnam, little Dofyn, and our amazing trip.",
+      "text_vi": "Cảm ơn {{call}} nhiều lắm! Mình sẽ nhớ Việt Nam, nhớ bé Dofyn và chuyến đi tuyệt vời của tụi mình lắm luôn.",
+      "voice_en": "assets/audio/ep_s1_finale/b04_leo_goodbye.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_text_me"
+    },
+    {
+      "id": "b07_choice_text_me",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} dặn Leo khi hạ cánh",
+      "location_badge": "Cửa Khởi Hành Số 12 · Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+      "prompt": "Trước khi Leo kéo vali bước qua cửa lên máy bay, {{call}} dặn Leo nhớ nhắn tin khi hạ cánh an toàn nhé:",
+      "options": [
+        {
+          "label": "Text me when you land safely.",
+          "sub": "Khi nào hạ cánh an toàn nhớ nhắn tin cho mình nhé.",
+          "speak_en": "Text me when you land safely.",
+          "correct": true,
+          "explain": "Chuẩn đời sống! Bạn có thể dùng câu này tiễn bất kỳ người bạn nào đi máy bay.",
+          "next": "b08_leo_promise"
+        },
+        {
+          "label": "Here is my passport and boarding pass.",
+          "sub": "Đây là hộ chiếu và thẻ lên máy bay của tôi ạ.",
+          "speak_en": "Here is my passport and boarding pass.",
+          "correct": false,
+          "wrong_msg": "Chọn câu dặn Leo hạ cánh an toàn nhớ nhắn tin ('Text me when you land safely.') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_leo_promise",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành Season 1",
+      "location_badge": "Cửa Khởi Hành Số 12 · Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+      "text_en": "I promise I will text you when I land safely. See you again in Vietnam soon!",
+      "text_vi": "Mình hứa hạ cánh an toàn sẽ nhắn cho {{call}} liền! Hẹn sớm gặp lại ở Việt Nam nhé!",
+      "voice_en": "assets/audio/ep_s1_finale/b05_leo_promise.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💛 Hẹn Gặp Lại Leo!",
+      "next": "b08b_choice_see_again"
+    },
+    {
+      "id": "b08b_choice_see_again",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Leo vẫy tay chào lần cuối trước cửa lên máy bay! {{call}} đáp lại lời hẹn sớm gặp lại ở Việt Nam nhé:",
+      "options": [
+        {
+          "label": "See you again in Vietnam soon!",
+          "sub": "Hẹn sớm gặp lại cậu ở Việt Nam nhé!",
+          "speak_en": "See you again in Vietnam soon!",
+          "correct": true,
+          "next": "b09_stamp"
+        },
+        {
+          "label": "Which gate is my flight departing from?",
+          "sub": "Chuyến bay của mình khởi hành ở cổng nào ạ?",
+          "speak_en": "Which gate is my flight departing from?",
+          "correct": false,
+          "wrong_msg": "Chị Linh đã báo cổng 12 rồi — {{call}} nói lời hẹn gặp lại Leo ('See you again in Vietnam soon!') thật ấm áp nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+      "location_badge": "Cửa Khởi Hành Số 12 · Hoàng Hôn"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khép Lại Season 1",
+      "location_badge": "Hoàn Thành Phụ Bản · Kết Thúc Season 1",
+      "bg": "assets/images/backgrounds/bg_airport_gate_sunset_s1.webp?v=12.0.2",
+      "text_vi": "Máy bay của Leo đã cất cánh giữa nắng hoàng hôn rồi! Cảm ơn {{call}} đã đồng hành trọn vẹn cùng Leo và Bé Dofyn suốt Season 1. Nghe nói sắp tới có một cô bạn vlogger người Úc tên Mia đang chuẩn bị bay tới Việt Nam cho Season 2 đó — cùng đón chờ nhé!",
+      "grammar_tip": "Mẹo nhớ nhanh sân bay: Đưa giấy tờ dùng 'Here is my passport and boarding pass' · Hỏi cổng dùng 'Which gate is my flight departing from?' · Tiễn bạn dùng 'Have a safe flight home!' & 'Text me when you land safely.'",
+      "set_flag": {
+        "completed_ep_s1_finale_farewell": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Here is my passport and boarding pass.",
+      "vi": "Đây là hộ chiếu và thẻ lên máy bay của tôi ạ."
+    },
+    {
+      "en": "Which gate is my flight departing from?",
+      "vi": "Chuyến bay của tôi khởi hành ở cổng số mấy ạ?"
+    },
+    {
+      "en": "Have a safe flight home!",
+      "vi": "Chúc bạn bay về nhà thượng lộ bình an nhé!"
+    },
+    {
+      "en": "Text me when you land safely.",
+      "vi": "Khi nào hạ cánh an toàn nhớ nhắn tin cho mình nhé."
+    },
+    {
+      "en": "See you again in Vietnam soon!",
+      "vi": "Hẹn sớm gặp lại bạn ở Việt Nam nhé!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_farewell_leo",
+    "name": "Con Dấu Tạm Biệt Leo",
+    "subtitle": "Phụ Bản Kết Season 1 · Sân Bay Tân Sơn Nhất"
+  },
+  "reward_items": [
+    "title_s1_graduate"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "airport_staff_linh",
+      "label": "Chị Linh"
+    }
+  ]
+}

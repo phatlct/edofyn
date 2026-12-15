@@ -1,0 +1,283 @@
+{
+  "id": "ep01_3_vanmieu",
+  "city": "Văn Miếu & Xe Buýt",
+  "title": "Hỏi Đường & Nhờ Giúp Đỡ",
+  "level": 1,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_vanmieu_gate.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/npcs/driver_hanoi.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_vanmieu",
+    "name": "Con Dấu Văn Miếu",
+    "subtitle": "Hoàn thành Bài 1.3 · Văn Miếu & Xe Buýt"
+  },
+  "reward_items": [],
+  "learn_cards": [
+    {
+      "en": "Excuse me!",
+      "phonetic": "Ích-xkiu-z mi!",
+      "vi": "Xin lỗi, cho mình hỏi chút ạ!",
+      "tip": "Muốn nhờ người lạ chỉ đường, luôn mở lời bằng 'Excuse me!' cực kỳ lịch sự."
+    },
+    {
+      "en": "Where is the bus stop?",
+      "phonetic": "Que-r i-z đơ bớt-x xtóp?",
+      "vi": "Trạm xe buýt ở đâu ạ?",
+      "tip": "Công thức hỏi vị trí vạn năng: 'Where is the + [địa điểm]?'."
+    },
+    {
+      "en": "Go straight ahead.",
+      "phonetic": "Gâu xtrết ơ-hét.",
+      "vi": "Đi thẳng về phía trước.",
+      "tip": "'Go straight' = đi thẳng, thêm 'ahead' = thẳng về phía trước."
+    },
+    {
+      "en": "Turn left here.",
+      "phonetic": "Tơn lép-t hia.",
+      "vi": "Rẽ trái ở đây nhé.",
+      "tip": "'Turn left' = rẽ trái; 'Turn right' = rẽ phải."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi đường tới trạm xe buýt:",
+      "target_en": "Where is the bus stop?",
+      "options": [
+        {
+          "en": "Where is the bus stop?",
+          "vi": "Trạm xe buýt ở đâu ạ?",
+          "correct": true
+        },
+        {
+          "en": "Go straight ahead.",
+          "vi": "Đi thẳng về phía trước.",
+          "correct": false
+        },
+        {
+          "en": "Turn left here.",
+          "vi": "Rẽ trái ở đây nhé.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Đi thẳng về phía trước.'",
+      "target_tokens": [
+        "Go",
+        "straight",
+        "ahead."
+      ],
+      "distractors": [
+        "left"
+      ],
+      "translation_vi": "Đi thẳng về phía trước."
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Excuse me!",
+      "vi": "Xin lỗi, cho mình hỏi chút ạ!"
+    },
+    {
+      "en": "Where is the bus stop?",
+      "vi": "Trạm xe buýt ở đâu ạ?"
+    },
+    {
+      "en": "Go straight ahead.",
+      "vi": "Đi thẳng về phía trước."
+    },
+    {
+      "en": "Turn left here.",
+      "vi": "Rẽ trái ở đây nhé."
+    },
+    {
+      "en": "Thank you for your help!",
+      "vi": "Cảm ơn vì sự giúp đỡ của bạn!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_lost_map",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2",
+      "location_badge": "Trạm Xe Buýt Hà Nội",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Đang cầm ngược bản đồ)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "LẠC RỒI!",
+      "text_en": "Uh oh! I think I am holding the map upside down! Where is the bus stop?",
+      "text_vi": "Ôi không {{call}} ơi! Hình như mình đang cầm ngược bản đồ rồi! Trạm xe buýt đi Văn Miếu ở đâu nhỉ?",
+      "voice_en": "assets/audio/ep01_3/b01_leo_map.mp3?v=12.0.2",
+      "next": "b02_ask_driver"
+    },
+    {
+      "id": "b02_ask_driver",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2",
+      "location_badge": "Trạm Xe Buýt Hà Nội",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Có bác tài xế xe buýt đang cười rất tươi đằng kia! {{call}} bắt lời hỏi lịch sự nhé:",
+      "grammar_tip": {
+        "title": "Mở lời nhờ người lạ giúp",
+        "explain": "Dùng 'Excuse me!' (không dùng 'Sorry!') khi muốn gọi ai đó để hỏi đường."
+      },
+      "options": [
+        {
+          "label": "Excuse me!",
+          "sub": "Xin lỗi, cho cháu hỏi chút ạ!",
+          "correct": true,
+          "speak_en": "Excuse me!",
+          "next": "b03_binh_joke"
+        },
+        {
+          "label": "Too expensive!",
+          "sub": "Đắt quá đi mất!",
+          "correct": false,
+          "wrong_msg": "Haha, chưa mua vé xe buýt mà đã chê đắt rồi sao {{call}}? Chọn lại nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b03_binh_joke",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2",
+      "location_badge": "Trạm Xe Buýt Hà Nội",
+      "speaker": "driver_hanoi",
+      "speaker_label": "Bác Bình (Tài xế xe buýt)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "SUÝT NHẦM!",
+      "text_en": "Haha! Easy there, my friend! You almost took the bus to the airport!",
+      "text_vi": "Haha! Bình tĩnh nào {{call}} và Leo ơi! Hai bạn suýt lên nhầm tuyến xe đi ra sân bay rồi đấy!",
+      "voice_en": "assets/audio/ep01_3/b03_binh_airport.mp3?v=12.0.2",
+      "next": "b04_direction_branch"
+    },
+    {
+      "id": "b04_direction_branch",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2",
+      "location_badge": "Trạm Xe Buýt Hà Nội",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Bác Bình chở tới gần Văn Miếu rồi! {{call}} thử hỏi nốt đoạn rẽ vào cổng nhé:",
+      "is_story_branch": true,
+      "options": [
+        {
+          "label": "Where is the bus stop?",
+          "sub": "Hỏi trước trạm dừng chiều về để khỏi lạc",
+          "speak_en": "Where is the bus stop?",
+          "set_flag": {
+            "vanmieu_q": "busstop"
+          },
+          "next": "b05_binh_way"
+        },
+        {
+          "label": "Turn left here.",
+          "sub": "Xác nhận lại: Rẽ trái ở ngay đây đúng không bác?",
+          "speak_en": "Turn left here.",
+          "set_flag": {
+            "vanmieu_q": "turnleft"
+          },
+          "next": "b05_binh_way"
+        }
+      ]
+    },
+    {
+      "id": "b05_binh_way",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2",
+      "location_badge": "Trạm Xe Buýt Hà Nội",
+      "speaker": "driver_hanoi",
+      "speaker_label": "Bác Bình (Tài xế xe buýt)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "CHUẨN LUÔN!",
+      "text_en": "Go straight ahead, then turn left at the big red gate!",
+      "text_vi": "Chuẩn luôn! Hai đứa cứ đi thẳng phía trước, tới cái cổng đỏ to đùng thì rẽ trái là tới Văn Miếu ngay!",
+      "voice_en": "assets/audio/ep01_3/b05_binh_way.mp3?v=12.0.2",
+      "next": "b05b_choice_repeat_way"
+    },
+    {
+      "id": "b05b_choice_repeat_way",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} nhắc lại chỉ đường cho Leo",
+      "location_badge": "Đường Đến Văn Miếu · Hà Nội",
+      "prompt": "Chú Bình vừa chỉ đường xong! {{call}} nhắc lại 1 hướng đi để Leo khỏi cầm ngược bản đồ nữa nhé (cả 2 đều đúng):",
+      "options": [
+        {
+          "label": "Go straight ahead.",
+          "sub": "Đi thẳng về phía trước nhé.",
+          "speak_en": "Go straight ahead.",
+          "correct": true,
+          "next": "b06_arrive_vanmieu"
+        },
+        {
+          "label": "Turn left here.",
+          "sub": "Rẽ trái ở chỗ cổng đỏ lớn nhé.",
+          "speak_en": "Turn left here.",
+          "correct": true,
+          "next": "b06_arrive_vanmieu"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_hanoi_busstop.webp?v=12.0.2"
+    },
+    {
+      "id": "b06_arrive_vanmieu",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_vanmieu_gate.webp?v=12.0.2",
+      "location_badge": "Văn Miếu · Khuê Văn Các",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây mê chụp ảnh)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "ĐẸP XỈU!",
+      "text_en": "Woohoo! We made it to the Temple of Literature! Look at that red pavilion!",
+      "text_vi": "Hoan hô! Mình tới Văn Miếu – Quốc Tử Giám thật rồi {{call}} ơi! Nhìn Khuê Văn Các đỏ rực in bóng xuống hồ sen kìa!",
+      "voice_en": "assets/audio/ep01_3/b06_leo_vanmieu.mp3?v=12.0.2",
+      "next": "b07_leo_thanks"
+    },
+    {
+      "id": "b07_leo_thanks",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_vanmieu_gate.webp?v=12.0.2",
+      "location_badge": "Văn Miếu · Khuê Văn Các",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Khách Tây mê chụp ảnh)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "Thank you for your help! Today is the best adventure ever!",
+      "text_vi": "Cảm ơn {{call}} đã chỉ đường giúp mình nhé! Hôm nay đúng là chuyến phiêu lưu tuyệt nhất quả đất!",
+      "voice_en": "assets/audio/ep01_3/b07_leo_thanks.mp3?v=12.0.2",
+      "next": "b08_reward"
+    },
+    {
+      "id": "b08_reward",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_vanmieu_gate.webp?v=12.0.2",
+      "location_badge": "Hoàn thành Văn Miếu",
+      "speaker": "dofyn",
+      "text_vi": "Xuất sắc {{call}} ơi! Bé Dofyn đóng Con Dấu Văn Miếu cho {{call}} nhé! Chỉ còn Bài 1.4 Phố Đi Bộ nữa là khám phá trọn vẹn Hà Nội rồi!"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "driver_hanoi",
+      "label": "Chú Bình"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "ep06_4_dalat_flower",
+  "city": "Đà Lạt",
+  "title": "Nhờ Chụp Ảnh & Khen Cảnh Đẹp",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_dalat_hydrangea_garden.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_dalat_hydrangea_garden.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_dalat_flower_bridge.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/dalat_photographer_khoa.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Excuse me, could you take a photo for us?",
+      "phonetic": "Ík-x-kiu-z mi, kút iu tây-k ơ phâu-tâu fo ớt-x?",
+      "vi": "Xin lỗi, anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+      "tip": "'Could you...?' lịch sự và mềm mại hơn 'Can you...?', cực hợp khi nhờ người lạ chụp ảnh khi đi du lịch."
+    },
+    {
+      "en": "Just press this button here.",
+      "phonetic": "Chớt-xt p-rét đít bớ-tần hia.",
+      "vi": "Chỉ cần bấm nút này ở đây ạ.",
+      "tip": "'Press this button' = bấm nút này — dùng gọn gàng khi đưa điện thoại hay máy ảnh cho người khác."
+    },
+    {
+      "en": "Can we take one more, please?",
+      "phonetic": "Ken quy tây-k quăn mo, p-li-z?",
+      "vi": "Chụp thêm một tấm nữa được không ạ?",
+      "tip": "'One more' = thêm một cái / một tấm nữa; siêu tiện dùng mọi lúc mọi nơi!"
+    },
+    {
+      "en": "These blue flowers look so pretty!",
+      "phonetic": "Đi-z b-lu ph-lao-ờz lúc xâu p-rí-ti!",
+      "vi": "Những bông hoa xanh này trông xinh quá đi!",
+      "tip": "'Look + tính từ' = trông có vẻ như thế nào (look so pretty / look amazing)."
+    },
+    {
+      "en": "Thank you so much, it looks great!",
+      "phonetic": "Theng-k iu xâu mớt-ch, ít lúc-x g-rây-t!",
+      "vi": "Cảm ơn anh nhiều lắm, ảnh đẹp quá!",
+      "tip": "Câu cảm ơn kèm lời khen ('it looks great!') khiến người chụp giúp bạn vui cực kỳ luôn."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu nhờ chụp ảnh lịch sự:",
+      "target_en": "Excuse me, could you take a photo for us?",
+      "options": [
+        {
+          "en": "Excuse me, could you take a photo for us?",
+          "vi": "Xin lỗi, anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Just press this button here.",
+          "vi": "Chỉ cần bấm nút này ở đây ạ.",
+          "correct": false
+        },
+        {
+          "en": "Can we take one more, please?",
+          "vi": "Chụp thêm một tấm nữa được không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để xin chụp thêm một tấm nữa: 'Chụp thêm một tấm nữa được không ạ?'",
+      "target_tokens": [
+        "Can",
+        "we",
+        "take",
+        "one",
+        "more,",
+        "please?"
+      ],
+      "distractors": [
+        "button"
+      ],
+      "translation_vi": "Chụp thêm một tấm nữa được không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_flower_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 6 Đà Lạt",
+      "location_badge": "Season 2 · Vườn Hoa Cẩm Tú Cầu",
+      "bg": "assets/images/backgrounds/bg_dalat_hydrangea_garden.webp?v=12.0.2",
+      "text_vi": "Điểm dừng cuối cùng ở Đà Lạt là thung lũng hoa cẩm tú cầu xanh tím nở rợp cả đồi thông! Mia muốn chụp một tấm ảnh kỷ niệm có đủ cả ba đứa bên chiếc cầu gỗ hoa — vừa hay gặp Anh Khoa đang cầm máy ảnh đi dạo gần đó. Cùng học cách nhờ chụp ảnh lịch sự và cảm ơn thật tự nhiên nhé {{call}}!",
+      "next": "b02_mia_flowers"
+    },
+    {
+      "id": "b02_mia_flowers",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Vườn Hoa Cẩm Tú Cầu · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_hydrangea_garden.webp?v=12.0.2",
+      "text_en": "Wow, these blue flowers look so pretty! Excuse me, could you take a photo for us?",
+      "text_vi": "Oa {{call}} ơi, mấy bông hoa cẩm tú cầu xanh này xinh quá! Mình nhờ anh kia chụp chung một tấm nhé!",
+      "voice_en": "assets/audio/ep06_4/b01_mia_flowers.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💐 Hoa Cẩm Tú Cầu Nở Rộ!",
+      "next": "b02b_choice_ask_photo"
+    },
+    {
+      "id": "b02b_choice_ask_photo",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} mở lời nhờ Anh Khoa chụp ảnh",
+      "location_badge": "Vườn Hoa Cẩm Tú Cầu · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_hydrangea_garden.webp?v=12.0.2",
+      "prompt": "Góc vườn hoa đẹp quá chừng! Mia nhờ {{call}} hỏi Anh Khoa chụp giúp cả nhóm một tấm ảnh kỷ niệm nhé:",
+      "options": [
+        {
+          "label": "Excuse me, could you take a photo for us?",
+          "sub": "Xin lỗi, anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+          "speak_en": "Excuse me, could you take a photo for us?",
+          "correct": true,
+          "next": "b03_khoa_sure"
+        },
+        {
+          "label": "Thank you so much, it looks great!",
+          "sub": "Cảm ơn anh nhiều lắm, ảnh đẹp quá!",
+          "speak_en": "Thank you so much, it looks great!",
+          "correct": false,
+          "wrong_msg": "Anh Khoa chưa kịp chụp mà mình đã khen ảnh đẹp rồi — mở lời nhờ chụp trước ('Excuse me, could you take a photo for us?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b03_khoa_sure",
+      "type": "dialogue",
+      "speaker": "dalat_photographer_khoa",
+      "speaker_label": "Anh Khoa · Nhiếp Ảnh Phố Núi",
+      "location_badge": "Cầu Gỗ Vòm Hoa · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_flower_bridge.webp?v=12.0.2",
+      "text_en": "Of course! Stand by the wooden bridge and smile big! One, two, three, cheese!",
+      "text_vi": "Tất nhiên rồi! Hai bạn đứng cạnh cầu gỗ rồi cười thật tươi nhé! Một, hai, ba, cười nào!",
+      "voice_en": "assets/audio/ep06_4/b02_khoa_sure.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "📸 Một, Hai, Ba, Cười Nào!",
+      "next": "b04_mia_more"
+    },
+    {
+      "id": "b04_mia_more",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Cầu Gỗ Vòm Hoa · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_flower_bridge.webp?v=12.0.2",
+      "text_en": "Haha, thank you! Can we take one more, please? Just press this button here.",
+      "text_vi": "Haha, cảm ơn anh! Chụp thêm một tấm nữa được không ạ? Chỉ cần bấm nút này ở đây thôi ạ.",
+      "voice_en": "assets/audio/ep06_4/b03_mia_more.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_more"
+    },
+    {
+      "id": "b05_choice_more",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} chỉ nút bấm chụp ảnh",
+      "location_badge": "Cầu Gỗ Vòm Hoa · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_flower_bridge.webp?v=12.0.2",
+      "prompt": "{{call}} đưa điện thoại của mình cho Anh Khoa chụp thêm một kiểu kỷ niệm — nói câu 'Chỉ cần bấm nút này ở đây ạ':",
+      "options": [
+        {
+          "label": "Just press this button here.",
+          "sub": "Chỉ cần bấm nút này ở đây ạ.",
+          "speak_en": "Just press this button here.",
+          "correct": true,
+          "explain": "Cực gọn và dễ hiểu! Dùng được cho cả điện thoại, máy ảnh lẫn thang máy, máy bán hàng tự động.",
+          "next": "b06_khoa_done"
+        },
+        {
+          "label": "These blue flowers look so pretty!",
+          "sub": "Những bông hoa xanh này trông xinh quá đi!",
+          "speak_en": "These blue flowers look so pretty!",
+          "correct": false,
+          "wrong_msg": "Mình đang chỉ nút bấm chụp ảnh ('press this button') — chọn lại câu hướng dẫn nút bấm nhé!"
+        },
+        {
+          "label": "Thank you so much, it looks great!",
+          "sub": "Cảm ơn anh nhiều lắm, ảnh đẹp quá!",
+          "speak_en": "Thank you so much, it looks great!",
+          "correct": false,
+          "wrong_msg": "Anh Khoa chưa bấm chụp tấm mới đâu — chỉ nút bấm trước rồi cảm ơn sau nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_khoa_done",
+      "type": "dialogue",
+      "speaker": "dalat_photographer_khoa",
+      "speaker_label": "Anh Khoa · Nhiếp Ảnh Phố Núi",
+      "location_badge": "Cầu Gỗ Vòm Hoa · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_flower_bridge.webp?v=12.0.2",
+      "text_en": "Got it! The sunlight and hydrangeas behind you look awesome!",
+      "text_vi": "Xong rồi {{call}} và Mia ơi! Nắng sớm với vườn cẩm tú cầu phía sau lên hình đẹp lung linh luôn!",
+      "voice_en": "assets/audio/ep06_4/b04_khoa_done.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Ảnh Lên Màu Cực Đỉnh!",
+      "next": "b07_choice_thanks"
+    },
+    {
+      "id": "b07_choice_thanks",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} xem ảnh và cảm ơn Anh Khoa",
+      "location_badge": "Cầu Gỗ Vòm Hoa · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_flower_bridge.webp?v=12.0.2",
+      "prompt": "Tấm ảnh nào cũng lung linh như phim Ghibli! {{call}} cảm ơn Anh Khoa và khen ảnh đẹp nào:",
+      "options": [
+        {
+          "label": "Thank you so much, it looks great!",
+          "sub": "Cảm ơn anh nhiều lắm, ảnh đẹp quá!",
+          "speak_en": "Thank you so much, it looks great!",
+          "correct": true,
+          "explain": "Rất lịch sự và ấm áp! Khen 'it looks great!' là cách phản hồi tự nhiên nhất khi xem lại ảnh vừa được chụp giúp.",
+          "next": "b08_mia_great"
+        },
+        {
+          "label": "Excuse me, could you take a photo for us?",
+          "sub": "Xin lỗi, anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+          "speak_en": "Excuse me, could you take a photo for us?",
+          "correct": false,
+          "wrong_msg": "Anh Khoa chụp xong rồi — chọn câu cảm ơn và khen ảnh đẹp nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_great",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Vườn Hoa Cẩm Tú Cầu · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_hydrangea_garden.webp?v=12.0.2",
+      "text_en": "Thank you so much, it looks great! Da Lat is truly a dream!",
+      "text_vi": "Cảm ơn anh nhiều lắm, ảnh đẹp quá! Đà Lạt đúng là đẹp như trong mơ vậy!",
+      "voice_en": "assets/audio/ep06_4/b05_mia_great.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌸 Kỷ Niệm Đà Lạt Tuyệt Đẹp!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Đà Lạt",
+      "location_badge": "Hoàn Thành Bài 6.4 · Vườn Hoa Cẩm Tú Cầu",
+      "bg": "assets/images/backgrounds/bg_dalat_flower_bridge.webp?v=12.0.2",
+      "text_vi": "Chúc mừng {{call}} đã đi trọn 4 điểm đến ở Đà Lạt! Từ mua áo ấm, ghé nhà thuốc, săn mây uống trà mật ong tới nhờ chụp ảnh vườn hoa cẩm tú cầu — quá thực chiến luôn! Nhận Con Dấu Hoa Đà Lạt và ghé ngay ★ Góc Ôn Bài Phố Núi để rinh Con Dấu Cao Nguyên nhé!",
+      "grammar_tip": "Combo nhờ chụp ảnh du lịch: 'Excuse me, could you take a photo for us?' · 'Just press this button here.' · 'Can we take one more, please?' · 'Thank you so much, it looks great!'",
+      "set_flag": {
+        "completed_ep06_4_dalat_flower": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Excuse me, could you take a photo for us?",
+      "vi": "Xin lỗi, anh chụp giúp tụi mình một tấm ảnh được không ạ?"
+    },
+    {
+      "en": "Just press this button here.",
+      "vi": "Chỉ cần bấm nút này ở đây ạ."
+    },
+    {
+      "en": "Can we take one more, please?",
+      "vi": "Chụp thêm một tấm nữa được không ạ?"
+    },
+    {
+      "en": "These blue flowers look so pretty!",
+      "vi": "Những bông hoa xanh này trông xinh quá đi!"
+    },
+    {
+      "en": "Thank you so much, it looks great!",
+      "vi": "Cảm ơn anh nhiều lắm, ảnh đẹp quá!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_dalat_hydrangea",
+    "name": "Con Dấu Hoa Đà Lạt",
+    "subtitle": "Season 2 · Bài 6.4 Vườn Hoa Cẩm Tú Cầu"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "dalat_photographer_khoa",
+      "label": "Anh Khoa"
+    }
+  ]
+}

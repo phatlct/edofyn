@@ -1,0 +1,191 @@
+[
+  {
+    "id": "outfit_nonla",
+    "category": "outfit",
+    "name": "Nón Lá Phố Cổ",
+    "desc": "Quà Chặng 1 Hà Nội — Bộ trang phục Nón Lá Phố Cổ vẽ riêng cho cả bạn & Bé Dofyn",
+    "visibility": "public",
+    "status": "active",
+    "preview": "assets/images/dofyn/dofyn_nonla.webp?v=12.0.2"
+  },
+  {
+    "id": "title_pho_lover",
+    "category": "title",
+    "name": "Tín Đồ Phở Sáng",
+    "desc": "Nhận khi hoàn thành Tập 1 Hà Nội",
+    "badge_color": "#d97706",
+    "visibility": "public",
+    "status": "active"
+  },
+  {
+    "id": "title_trasua_vip",
+    "category": "title",
+    "name": "Hội Mê Trà Sữa",
+    "desc": "Danh hiệu độc quyền sự kiện / tri ân",
+    "badge_color": "#db2777",
+    "visibility": "hidden_until_owned",
+    "status": "active"
+  },
+  {
+    "id": "effect_clover",
+    "category": "effect",
+    "name": "Mưa Cỏ 4 Lá",
+    "desc": "Hiệu ứng lấp lánh mỗi khi trả lời đúng",
+    "visibility": "hidden_until_owned",
+    "status": "active"
+  },
+  {
+    "id": "frame_gold_lotus",
+    "category": "frame",
+    "name": "Khung Hộ Chiếu Sen Vàng",
+    "desc": "Viền vàng sang trọng cho Hộ chiếu Du lịch",
+    "visibility": "hidden_until_owned",
+    "status": "active"
+  },
+  {
+    "id": "char_vip_001",
+    "category": "character",
+    "name": "Nhân Vật Độc Quyền #01",
+    "desc": "Nhân vật đặc quyền ẩn — chỉ hiện với chủ sở hữu",
+    "visibility": "hidden_until_owned",
+    "status": "active"
+  },
+  {
+    "id": "char_vip_002",
+    "category": "character",
+    "name": "Slot VIP #02 (Chờ thiết kế)",
+    "desc": "Mẫu slot nháp — game tự ẩn khi status = draft",
+    "visibility": "hidden_until_owned",
+    "status": "draft"
+  },
+  {
+    "id": "frame_ocean_pearl",
+    "category": "frame",
+    "name": "Khung Sóng Ngọc Hạ Long",
+    "desc": "Quà hoàn thành Chặng 2 Vịnh Hạ Long (Bài 2.4) — viền xanh ngọc lấp lánh cho Hộ Chiếu",
+    "visibility": "public",
+    "status": "active"
+  },
+  {
+    "id": "title_lantern_keeper",
+    "category": "title",
+    "name": "Người Thắp Đèn Hội An",
+    "desc": "Quà hoàn thành Chặng 3 Huế & Hội An (Bài 3.4)",
+    "badge_color": "#7c3aed",
+    "visibility": "public",
+    "status": "active"
+  },
+  {
+    "id": "outfit_khanran",
+    "category": "outfit",
+    "name": "Khăn Rằn Miền Tây",
+    "desc": "Quà Chặng 4 Miền Tây — Bộ Áo Bà Ba & Khăn Rằn vẽ riêng cho cả bạn & Bé Dofyn",
+    "visibility": "public",
+    "status": "active",
+    "preview": "assets/images/dofyn/dofyn_khanran.webp?v=12.0.2"
+  },
+  {
+    "id": "title_s1_graduate",
+    "category": "title",
+    "name": "Đại Sứ Xuyên Việt S1",
+    "desc": "Quà kỷ niệm hoàn thành Phụ Bản Kết Season 1 · Tạm Biệt Leo",
+    "badge_color": "#b45309",
+    "visibility": "public",
+    "status": "active"
+  },
+  {
+    "id": "outfit_sunglasses",
+    "category": "outfit",
+    "name": "Kính Râm Biển Nha Trang",
+    "desc": "Quà Chặng 5 Nha Trang — Bộ đồ Biển & Kính Râm vẽ riêng cho cả bạn & Bé Dofyn",
+    "visibility": "public",
+    "status": "active",
+    "preview": "assets/images/dofyn/dofyn_nhatrang.webp?v=12.0.2"
+  },
+  {
+    "id": "outfit_dalat_scarf",
+    "category": "outfit",
+    "name": "Khăn Choàng Len Đà Lạt",
+    "desc": "Quà Chặng 6 Đà Lạt (Bài 6.1 Chợ Đêm Đà Lạt) — Bộ áo khoác & khăn len vẽ riêng cho cả bạn & Bé Dofyn",
+    "visibility": "public",
+    "status": "active",
+    "preview": "assets/images/dofyn/dofyn_dalat.webp?v=12.0.2"
+  },
+  {
+    "id": "outfit_phuquoc_island",
+    "slot": "outfit",
+    "name": "Bộ Đồ Đảo Ngọc Phú Quốc",
+    "desc": "Quà Chặng 7 · Phú Quốc: Mũ cói rộng vành và áo hoa râm bụt biển đảo vẽ tay đồng bộ cho cả bạn và Bé Dofyn.",
+    "rarity": "epic",
+    "preview": "assets/images/dofyn/dofyn_phuquoc.webp?v=12.0.2",
+    "category": "outfit",
+    "visibility": "public",
+    "status": "active"
+  },
+  {
+    "id": "outfit_sapa_brocade",
+    "slot": "outfit",
+    "name": "Bộ Đồ Thổ Cẩm Sa Pa",
+    "desc": "Quà Chặng 8 · Sa Pa: Áo thổ cẩm chàm thêu hoa văn Tây Bắc và mũ len ấm áp vẽ tay đồng bộ cho cả bạn và Bé Dofyn.",
+    "rarity": "epic",
+    "preview": "assets/images/dofyn/dofyn_sapa.webp?v=12.0.2",
+    "category": "outfit",
+    "visibility": "public",
+    "status": "active"
+  },
+  {
+    "id": "frame_s2_sky_wings",
+    "name": "Khung Hộ Chiếu Cánh Bay S2",
+    "slot": "frame",
+    "category": "frame",
+    "visibility": "visible",
+    "status": "active",
+    "description": "Quà Phụ Bản Kết Season 2 · Sân Bay Nội Bài — viền xanh chàm & ánh vàng cánh bay sang trọng cho Hộ Chiếu Du Lịch",
+    "unlock_hint": "Hoàn thành Phụ Bản Kết Season 2 · Sân Bay Nội Bài",
+    "preview": null
+  },
+  {
+    "id": "outfit_ninhbinh_trangan",
+    "name": "Bộ Đồ Chèo Đò Tràng An",
+    "slot": "outfit",
+    "category": "outfit",
+    "visibility": "visible",
+    "status": "active",
+    "description": "Quà Chặng 9 Ninh Bình (Bài 9.2 Đò Tràng An) — Bộ áo nâu linen, mũ cói & hoa sen vẽ riêng cho cả bạn & Bé Dofyn",
+    "unlock_hint": "Hoàn thành Bài 9.2 · Đò Tràng An & Hang Động",
+    "preview": "assets/images/dofyn/dofyn_ninhbinh.webp?v=12.0.2"
+  },
+  {
+    "id": "outfit_danang_sporty",
+    "name": "Bộ Đồ Thể Thao Biển Đà Nẵng",
+    "slot": "outfit",
+    "category": "outfit",
+    "visibility": "visible",
+    "status": "active",
+    "description": "Quà Chặng 10 Đà Nẵng (Bài 10.2 Tập Gym & Công Viên Biển) — Bộ đồ thể thao biển năng động vẽ riêng cho cả bạn & Bé Dofyn",
+    "unlock_hint": "Hoàn thành Bài 10.2 · Tập Gym & Công Viên Biển",
+    "preview": "assets/images/dofyn/dofyn_danang.webp?v=12.0.2"
+  },
+  {
+    "id": "outfit_muine_surfer",
+    "name": "Bộ Đồ Biển Nắng Gió Mũi Né",
+    "slot": "outfit",
+    "category": "outfit",
+    "visibility": "visible",
+    "status": "active",
+    "description": "Quà Chặng 11 Mũi Né (Bài 11.2 Say Nắng & Chăm Sóc Sức Khỏe) — Bộ áo chống nắng biển & mũ rộng vành vẽ riêng cho cả bạn & Bé Dofyn",
+    "unlock_hint": "Hoàn thành Bài 11.2 · Say Nắng & Chăm Sóc Sức Khỏe",
+    "preview": "assets/images/dofyn/dofyn_muine.webp?v=12.0.2"
+  },
+  {
+    "id": "outfit_hagiang_pass",
+    "name": "Bộ Áo Phượt Đèo Hà Giang",
+    "slot": "outfit",
+    "category": "outfit",
+    "visibility": "visible",
+    "status": "active",
+    "description": "Quà Chặng 12 Hà Giang (Bài 12.2 Đổ Xăng & Bơm Lốp Giữa Đèo) — Bộ áo gió thổ cẩm sắc hoa tam giác mạch vẽ riêng cho cả bạn & Bé Dofyn",
+    "unlock_hint": "Hoàn thành Bài 12.2 · Đổ Xăng & Bơm Lốp Giữa Đèo",
+    "preview": "assets/images/dofyn/dofyn_hagiang.webp?v=12.0.2"
+  }
+]

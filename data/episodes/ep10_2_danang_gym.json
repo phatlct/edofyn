@@ -1,0 +1,391 @@
+{
+  "id": "ep10_2_danang_gym",
+  "city": "Đà Nẵng",
+  "title": "Bài 10.2 · Tập Gym & Công Viên Biển",
+  "level": 4,
+  "ambient": "sunny_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "danang_coach_tuan",
+      "label": "Anh Tuấn"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_danang_gym_studio.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/danang_coach_tuan.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_danang.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "How often do you work out?",
+      "phonetic": "Hao óp-phần đu diu quơ-k ao?",
+      "vi": "Bạn tập thể dục thường xuyên không?",
+      "tip": "'Work out' = tập thể dục / tập gym; 'How often...?' dùng để hỏi tần suất thói quen hàng ngày."
+    },
+    {
+      "en": "I jog three times a week.",
+      "phonetic": "Ai gióc-g th-ri tham-z ơ quíc.",
+      "vi": "Mình chạy bộ ba lần một tuần.",
+      "tip": "Công thức nói tần suất cực chuẩn: động từ + số lần + 'a week' (một tuần)."
+    },
+    {
+      "en": "I prefer stretching and yoga.",
+      "phonetic": "Ai p-ri-phơ x-t-rét-chinh en dâu-gờ.",
+      "vi": "Mình thích giãn cơ và tập yoga hơn.",
+      "tip": "'Prefer + V-ing / danh từ' giúp chia sẻ gu vận động nhẹ nhàng, thư giãn cực tự nhiên."
+    },
+    {
+      "en": "Let's warm up together first!",
+      "phonetic": "Lét-x quom ắp tu-ghé-đơ phơ-x-t!",
+      "vi": "Tụi mình khởi động cùng nhau trước nhé!",
+      "tip": "'Warm up' = khởi động làm nóng người trước khi chạy hay tập gym."
+    },
+    {
+      "en": "That workout feels so refreshing!",
+      "phonetic": "Đát quơ-k-ao phiu-z xâu ri-f-rét-shinh!",
+      "vi": "Buổi tập này sảng khoái quá đi!",
+      "tip": "'Workout' viết liền là danh từ (buổi tập), còn 'refreshing' là cảm giác tươi tỉnh, tràn đầy năng lượng."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi tần suất tập thể dục:",
+      "target_en": "How often do you work out?",
+      "options": [
+        {
+          "en": "How often do you work out?",
+          "vi": "Bạn tập thể dục thường xuyên không?",
+          "correct": true
+        },
+        {
+          "en": "Let's warm up together first!",
+          "vi": "Tụi mình khởi động cùng nhau trước nhé!",
+          "correct": false
+        },
+        {
+          "en": "That workout feels so refreshing!",
+          "vi": "Buổi tập này sảng khoái quá đi!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để rủ bạn khởi động trước: 'Tụi mình khởi động cùng nhau trước nhé!'",
+      "target_tokens": [
+        "Let's",
+        "warm",
+        "up",
+        "together",
+        "first!"
+      ],
+      "distractors": [
+        "yoga"
+      ],
+      "translation_vi": "Tụi mình khởi động cùng nhau trước nhé!"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu khen cảm giác sau buổi tập rồi chọn đáp án đúng:",
+      "target_en": "That workout feels so refreshing!",
+      "options": [
+        {
+          "en": "That workout feels so refreshing!",
+          "vi": "Buổi tập này sảng khoái quá đi!",
+          "correct": true
+        },
+        {
+          "en": "I jog three times a week.",
+          "vi": "Mình chạy bộ ba lần một tuần.",
+          "correct": false
+        },
+        {
+          "en": "I prefer stretching and yoga.",
+          "vi": "Mình thích giãn cơ và tập yoga hơn.",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "How often do you work out?",
+      "vi": "Bạn tập thể dục thường xuyên không?"
+    },
+    {
+      "en": "I jog three times a week.",
+      "vi": "Mình chạy bộ ba lần một tuần."
+    },
+    {
+      "en": "I prefer stretching and yoga.",
+      "vi": "Mình thích giãn cơ và tập yoga hơn."
+    },
+    {
+      "en": "Let's warm up together first!",
+      "vi": "Tụi mình khởi động cùng nhau trước nhé!"
+    },
+    {
+      "en": "That workout feels so refreshing!",
+      "vi": "Buổi tập này sảng khoái quá đi!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_danang_gym",
+    "name": "Con Dấu Thể Thao Biển Đà Nẵng",
+    "subtitle": "Chặng 10 · Đà Nẵng (Bài 10.2)"
+  },
+  "reward_items": [
+    "outfit_danang_sporty"
+  ],
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Bình Minh Biển Mỹ Khê",
+      "location_badge": "Công Viên Thể Thao Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "text_vi": "6 giờ sáng, bình minh vừa lên trên bãi biển Mỹ Khê với làn gió biển mát rượi! {{call}}, Kenji và Bé Dofyn ra công viên thể thao ven biển gặp Anh Tuấn — huấn luyện viên năng lượng tràn đầy của phố biển Đà Nẵng!",
+      "next": "b02_tuan_welcome"
+    },
+    {
+      "id": "b02_tuan_welcome",
+      "type": "dialogue",
+      "speaker": "danang_coach_tuan",
+      "speaker_label": "Anh Tuấn · HLV Công Viên Biển",
+      "location_badge": "Công Viên Thể Thao Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "text_en": "Good morning! Nothing beats a sunrise workout by My Khe Beach! Ready to move?",
+      "text_vi": "Chào buổi sáng {{call}} và Kenji! Không gì tuyệt bằng tập thể dục đón bình minh bên biển Mỹ Khê! Sẵn sàng vận động chưa nào?",
+      "voice_en": "assets/audio/ep10_2/b01_tuan_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Sáng Năng Lượng!",
+      "next": "b03_kenji_routine"
+    },
+    {
+      "id": "b03_kenji_routine",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Công Viên Thể Thao Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "text_en": "Morning Coach Tuan! I love running here every day. Hey, ask Coach Tuan about his routine too!",
+      "text_vi": "Chào HLV Tuấn! Mình mê chạy bộ ở đây mỗi ngày lắm. Nè {{call}}, hỏi thăm lịch tập của anh Tuấn xem anh tập thường xuyên cỡ nào đi!",
+      "voice_en": "assets/audio/ep10_2/b01_kenji_routine.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_choice_often"
+    },
+    {
+      "id": "b04_choice_often",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Công Viên Thể Thao Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "prompt": "Thấy Anh Tuấn săn chắc, khỏe khoắn quá! {{call}} hỏi anh xem anh có thường xuyên tập thể dục không nhé:",
+      "options": [
+        {
+          "label": "How often do you work out?",
+          "sub": "Anh tập thể dục thường xuyên không ạ?",
+          "speak_en": "How often do you work out?",
+          "correct": true,
+          "next": "b05_tuan_answer"
+        },
+        {
+          "label": "That workout feels so refreshing!",
+          "sub": "Buổi tập này sảng khoái quá đi!",
+          "speak_en": "That workout feels so refreshing!",
+          "correct": false,
+          "wrong_msg": "Mình mới tới công viên chưa tập phút nào mà {{call}}! Hỏi tần suất tập luyện ('How often do you work out?') trước nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05_tuan_answer",
+      "type": "dialogue",
+      "speaker": "danang_coach_tuan",
+      "speaker_label": "Anh Tuấn · HLV Công Viên Biển",
+      "location_badge": "Công Viên Thể Thao Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "text_en": "Five mornings a week! What about you? Do you like jogging or yoga better?",
+      "text_vi": "Năm buổi sáng mỗi tuần luôn đó {{call}}! Còn {{call}} thì sao? Bạn thích chạy bộ hay tập yoga hơn?",
+      "voice_en": "assets/audio/ep10_2/b02_tuan_answer.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_choice_style"
+    },
+    {
+      "id": "b06_choice_style",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Công Viên Thể Thao Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Chọn đúng gu vận động của {{call}} — Anh Tuấn sẽ xếp bài tập riêng theo sở thích bạn chọn!",
+      "options": [
+        {
+          "label": "I jog three times a week.",
+          "sub": "Team chạy bộ: Mình chạy bộ ba lần một tuần.",
+          "speak_en": "I jog three times a week.",
+          "set_flag": {
+            "danang_workout_style": "jog"
+          },
+          "next": "b07a_tuan_jog"
+        },
+        {
+          "label": "I prefer stretching and yoga.",
+          "sub": "Team nhẹ nhàng: Mình thích giãn cơ và tập yoga hơn.",
+          "speak_en": "I prefer stretching and yoga.",
+          "set_flag": {
+            "danang_workout_style": "yoga"
+          },
+          "next": "b07b_tuan_yoga"
+        }
+      ]
+    },
+    {
+      "id": "b07a_tuan_jog",
+      "type": "dialogue",
+      "speaker": "danang_coach_tuan",
+      "speaker_label": "Anh Tuấn · HLV Công Viên Biển",
+      "location_badge": "Đường Chạy Ven Biển · Mỹ Khê",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "text_en": "Awesome stamina! Let's do a light beachfront jog right after we stretch!",
+      "text_vi": "Thể lực {{call}} đỉnh quá! Khởi động giãn cơ xong tụi mình chạy nhẹ dọc bờ biển Mỹ Khê nhé!",
+      "voice_en": "assets/audio/ep10_2/b03a_tuan_jog.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏃 Chạy Bộ Đón Gió!",
+      "next": "b08_dofyn_stretch"
+    },
+    {
+      "id": "b07b_tuan_yoga",
+      "type": "dialogue",
+      "speaker": "danang_coach_tuan",
+      "speaker_label": "Anh Tuấn · HLV Công Viên Biển",
+      "location_badge": "Khu Thảm Yoga Ven Biển · Mỹ Khê",
+      "bg": "assets/images/backgrounds/bg_danang_beach_park.webp?v=12.0.2",
+      "text_en": "Great balance! Ocean breeze yoga right here on the mats is super relaxing!",
+      "text_vi": "{{call}} giữ cân bằng tuyệt quá! Tập yoga đón gió biển ngay trên thảm này thư giãn cực kỳ luôn!",
+      "voice_en": "assets/audio/ep10_2/b03b_tuan_yoga.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🧘 Yoga Gió Biển!",
+      "next": "b08_dofyn_stretch"
+    },
+    {
+      "id": "b08_dofyn_stretch",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · HLV Khởi Động Nhí",
+      "location_badge": "Phòng Tập Gym & Yoga Ven Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_gym_studio.webp?v=12.0.2",
+      "text_vi": "Bước vào phòng tập cửa kính nhìn thẳng ra biển, Bé Dofyn lon ton leo lên tấm thảm màu xanh, giơ hai bàn tay mũm mĩm lên trời rồi vươn vai bắt chước chú Kenji: \"Một, hai, ba... {{call}} ơi rủ mọi người khởi động cùng con trước nha~\"",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍼 Khởi Động Cùng Dofyn!",
+      "next": "b09_choice_warmup"
+    },
+    {
+      "id": "b09_choice_warmup",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Phòng Tập Gym & Yoga Ven Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_gym_studio.webp?v=12.0.2",
+      "prompt": "Bé Dofyn nhắc khéo rồi kìa! {{call}} rủ Anh Tuấn và Kenji khởi động cùng nhau trước khi vào bài nhé:",
+      "options": [
+        {
+          "label": "Let's warm up together first!",
+          "sub": "Tụi mình khởi động cùng nhau trước nhé!",
+          "speak_en": "Let's warm up together first!",
+          "correct": true,
+          "next": "b10_kenji_warmup"
+        },
+        {
+          "label": "How often do you work out?",
+          "sub": "Bạn tập thể dục thường xuyên không?",
+          "speak_en": "How often do you work out?",
+          "correct": false,
+          "wrong_msg": "Mình hỏi câu này lúc đầu rồi — giờ {{call}} rủ mọi người khởi động trước ('Let's warm up together first!') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b10_kenji_warmup",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Phòng Tập Gym & Yoga Ven Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_gym_studio.webp?v=12.0.2",
+      "text_en": "Haha, look at little Dofyn stretching! Good call! After twenty minutes in the studio, how do you feel?",
+      "text_vi": "Haha, nhìn Bé Dofyn vươn vai cưng xỉu! {{call}} nhắc chuẩn đó! Tập 20 phút trong studio ngắm biển xong, giờ {{call}} thấy trong người thế nào?",
+      "voice_en": "assets/audio/ep10_2/b02_kenji_warmup.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_choice_refreshing"
+    },
+    {
+      "id": "b11_choice_refreshing",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Phòng Tập Gym & Yoga Ven Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_gym_studio.webp?v=12.0.2",
+      "prompt": "Mồ hôi rịn nhẹ, gió biển lùa mát rượi qua cửa kính! {{call}} đáp lời Kenji rằng buổi tập thật sảng khoái nhé:",
+      "options": [
+        {
+          "label": "That workout feels so refreshing!",
+          "sub": "Buổi tập này sảng khoái quá đi!",
+          "speak_en": "That workout feels so refreshing!",
+          "correct": true,
+          "next": "b12_tuan_gift"
+        },
+        {
+          "label": "I jog three times a week.",
+          "sub": "Mình chạy bộ ba lần một tuần.",
+          "speak_en": "I jog three times a week.",
+          "correct": false,
+          "wrong_msg": "Kenji đang hỏi cảm giác ngay sau buổi tập — chọn 'That workout feels so refreshing!' nhé {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b12_tuan_gift",
+      "type": "dialogue",
+      "speaker": "danang_coach_tuan",
+      "speaker_label": "Anh Tuấn · HLV Công Viên Biển",
+      "location_badge": "Phòng Tập Gym & Yoga Ven Biển · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_gym_studio.webp?v=12.0.2",
+      "text_en": "Right? And for crushing today's session, here are matching Da Nang sporty outfits for you and little Dofyn!",
+      "text_vi": "Quá đã đúng không {{call}}? Tặng riêng {{call}} và Bé Dofyn một cặp Bộ Đồ Thể Thao Biển Đà Nẵng vì đã hoàn thành buổi tập siêu xuất sắc hôm nay nhé!",
+      "voice_en": "assets/audio/ep10_2/b04_tuan_gift.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎁 Quà Trang Phục Mới!",
+      "next": "b13_stamp"
+    },
+    {
+      "id": "b13_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Nhận Quà Thể Thao Đà Nẵng!",
+      "location_badge": "Hoàn Thành Bài 10.2 · Tập Gym & Công Viên Biển",
+      "bg": "assets/images/backgrounds/bg_danang_gym_studio.webp?v=12.0.2",
+      "text_vi": "Ôi mê quá {{call}} ơi! {{call}} vừa nhận được Con Dấu Thể Thao Biển Đà Nẵng và mở khóa Bộ Đồ Thể Thao Biển Đà Nẵng (vẽ riêng cho cả {{call}} và Bé Dofyn) trong Hộp Quà / Tủ Đồ rồi đó! Hôm sau mình ghé tiệm làm tóc ở Bài 10.3 nhé!",
+      "grammar_tip": "Bộ câu thể thao & thói quen: 'How often do you work out?' (Hỏi tần suất) · 'I jog three times a week.' / 'I prefer stretching and yoga.' (Gu vận động) · 'Let's warm up together first!' (Khởi động) · 'That workout feels so refreshing!' (Khen sảng khoái).",
+      "set_flag": {
+        "completed_ep10_2_danang_gym": true
+      }
+    }
+  ]
+}

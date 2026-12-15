@@ -1,0 +1,310 @@
+{
+  "id": "ep05_2_nhatrang_beach",
+  "city": "Nha Trang",
+  "title": "Uống Nước Dừa & Thuê Ghế Biển",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_nhatrang_tranphu_beach.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_nhatrang_tranphu_beach.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_nhatrang_coconut_stall.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/beach_vendor_hanh.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Two fresh coconuts, please.",
+      "phonetic": "Tu frésh câu-cơ-nất-x, pli-z.",
+      "vi": "Cho mình hai trái dừa tươi nhé.",
+      "tip": "Cách gọi đồ cực gọn và tự nhiên ở biển hay quán nước: chỉ cần '[số lượng] + [món], please'."
+    },
+    {
+      "en": "Can we rent two beach chairs?",
+      "phonetic": "Ken wi ren-t tu bi-ch che-z?",
+      "vi": "Tụi mình có thể thuê hai cái ghế biển không ạ?",
+      "tip": "'Rent' = thuê (thuê ghế biển, thuê xe máy, thuê phao đều dùng 'rent' được luôn!)."
+    },
+    {
+      "en": "How much is it for two hours?",
+      "phonetic": "Hao mắt-ch iz ít fo tu ao-ơz?",
+      "vi": "Thuê hai tiếng thì bao nhiêu tiền ạ?",
+      "tip": "'For + thời gian' dùng để hỏi giá thuê theo giờ hoặc theo ngày (ví dụ: 'for one day')."
+    },
+    {
+      "en": "Is it safe to swim here?",
+      "phonetic": "Iz ít xây-f tu x-quim hia?",
+      "vi": "Tắm biển ở khúc này có an toàn không ạ?",
+      "tip": "Câu hỏi cực hữu ích khi đi biển lạ để tránh vùng nước sâu hay sóng lớn."
+    },
+    {
+      "en": "This coconut water is so refreshing!",
+      "phonetic": "Đít câu-cơ-nất quo-tơ iz xâu ri-frésh-ing!",
+      "vi": "Nước dừa này uống mát lạnh đã quá!",
+      "tip": "'Refreshing' = mát lạnh, sảng khoái — dùng khen đồ uống mùa hè nghe chuẩn người bản xứ!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi giá thuê ghế biển trong hai tiếng:",
+      "target_en": "How much is it for two hours?",
+      "options": [
+        {
+          "en": "How much is it for two hours?",
+          "vi": "Thuê hai tiếng thì bao nhiêu tiền ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can we rent two beach chairs?",
+          "vi": "Tụi mình có thể thuê hai cái ghế biển không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Is it safe to swim here?",
+          "vi": "Tắm biển ở khúc này có an toàn không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi thuê hai cái ghế biển: 'Tụi mình có thể thuê hai cái ghế biển không ạ?'",
+      "target_tokens": [
+        "Can",
+        "we",
+        "rent",
+        "two",
+        "beach",
+        "chairs?"
+      ],
+      "distractors": [
+        "water"
+      ],
+      "translation_vi": "Tụi mình có thể thuê hai cái ghế biển không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_beach_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Bãi Biển Trần Phú",
+      "location_badge": "Season 2 · Bãi Biển Trần Phú, Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_tranphu_beach.webp?v=12.0.2",
+      "text_vi": "Cất vali xong xuôi là tụi mình kéo Mia ra ngay bãi biển Trần Phú đón nắng gió Nha Trang! Biển xanh trong vắt, hàng dừa mát rượi — ghé quầy nước dừa ven biển của Cô Hạnh gọi dừa tươi và thuê ghế nằm hóng gió thôi {{call}} ơi!",
+      "next": "b02_hanh_welcome"
+    },
+    {
+      "id": "b02_hanh_welcome",
+      "type": "dialogue",
+      "speaker": "beach_vendor_hanh",
+      "speaker_label": "Cô Hạnh · Quầy Dừa Biển Trần Phú",
+      "location_badge": "Quầy Dừa Ven Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_coconut_stall.webp?v=12.0.2",
+      "text_en": "Hello! Welcome to Tran Phu Beach. Would you like some cold drinks or beach chairs?",
+      "text_vi": "Chào {{call}} và Mia ra bãi biển Trần Phú nhé! Hai cháu muốn uống nước dừa mát hay thuê ghế nghỉ không?",
+      "voice_en": "assets/audio/ep05_2/b01_hanh_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥥 Dừa Tươi Mát Lạnh!",
+      "next": "b02b_choice_beach_start"
+    },
+    {
+      "id": "b02b_choice_beach_start",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} gọi đồ với Cô Hạnh",
+      "location_badge": "Bãi Biển Trần Phú · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_coconut_stall.webp?v=12.0.2",
+      "prompt": "Trời biển nắng quá! Mia hỏi {{call}} muốn gọi dừa tươi hay thuê ghế ngồi trước (cả 2 đều đúng):",
+      "options": [
+        {
+          "label": "Two fresh coconuts, please.",
+          "sub": "Cho tụi cháu hai trái dừa tươi nhé ạ.",
+          "speak_en": "Two fresh coconuts, please.",
+          "correct": true,
+          "next": "b03_mia_coconut"
+        },
+        {
+          "label": "Can we rent two beach chairs?",
+          "sub": "Tụi cháu thuê hai chiếc ghế biển được không ạ?",
+          "speak_en": "Can we rent two beach chairs?",
+          "correct": true,
+          "next": "b03_mia_coconut"
+        }
+      ]
+    },
+    {
+      "id": "b03_mia_coconut",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Dừa Ven Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_coconut_stall.webp?v=12.0.2",
+      "text_en": "Yes, please! Two fresh coconuts, please. And can we rent two beach chairs?",
+      "text_vi": "Dạ có ạ! Cho tụi con hai trái dừa tươi nhé. Và tụi con thuê hai cái ghế biển được không cô?",
+      "voice_en": "assets/audio/ep05_2/b02_mia_coconut.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌴 Hai Trái Dừa Tươi!",
+      "next": "b04_choice_price"
+    },
+    {
+      "id": "b04_choice_price",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi giá thuê ghế biển",
+      "location_badge": "Quầy Dừa Ven Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_coconut_stall.webp?v=12.0.2",
+      "prompt": "Trước khi ngồi xuống ghế dưới dù, {{call}} hỏi Cô Hạnh giá thuê ghế trong hai tiếng cho rõ ràng nhé:",
+      "options": [
+        {
+          "label": "How much is it for two hours?",
+          "sub": "Thuê hai tiếng thì bao nhiêu tiền ạ?",
+          "speak_en": "How much is it for two hours?",
+          "correct": true,
+          "explain": "Quá chuẩn! Đi du lịch cứ hỏi rõ giá theo giờ ('for two hours') là yên tâm nhất.",
+          "next": "b05_hanh_price"
+        },
+        {
+          "label": "Two fresh coconuts, please.",
+          "sub": "Cho mình hai trái dừa tươi nhé.",
+          "speak_en": "Two fresh coconuts, please.",
+          "correct": false,
+          "wrong_msg": "Mia vừa gọi hai trái dừa xong rồi — giờ mình hỏi giá thuê ghế trong hai tiếng nhé!"
+        },
+        {
+          "label": "This coconut water is so refreshing!",
+          "sub": "Nước dừa này uống mát lạnh đã quá!",
+          "speak_en": "This coconut water is so refreshing!",
+          "correct": false,
+          "wrong_msg": "Mình chưa uống nước dừa đâu — hỏi Cô Hạnh giá thuê ghế hai tiếng trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b05_hanh_price",
+      "type": "dialogue",
+      "speaker": "beach_vendor_hanh",
+      "speaker_label": "Cô Hạnh · Quầy Dừa Biển Trần Phú",
+      "location_badge": "Quầy Dừa Ven Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_coconut_stall.webp?v=12.0.2",
+      "text_en": "Sure! Two chairs under the umbrella are fifty thousand dong for two hours.",
+      "text_vi": "Được chứ con! Hai ghế dưới dù là năm mươi nghìn đồng cho hai tiếng nhé.",
+      "voice_en": "assets/audio/ep05_2/b03_hanh_price.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_mia_swim"
+    },
+    {
+      "id": "b06_mia_swim",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Bãi Biển Trần Phú · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_tranphu_beach.webp?v=12.0.2",
+      "text_en": "Sounds great! Oh, is it safe to swim here today?",
+      "text_vi": "Nghe hợp lý quá {{call}} ơi! À cô ơi, hôm nay biển có an toàn để tụi cháu xuống bơi không ạ?",
+      "voice_en": "assets/audio/ep05_2/b04_mia_swim.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌊 Biển Trong Xanh Quá!",
+      "next": "b07_choice_refreshing"
+    },
+    {
+      "id": "b07_choice_refreshing",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} khen nước dừa mát lạnh",
+      "location_badge": "Bãi Biển Trần Phú · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_tranphu_beach.webp?v=12.0.2",
+      "prompt": "Cô Hạnh gật đầu bảo biển hôm nay êm ru, rồi bưng hai trái dừa ướp lạnh ra! {{call}} uống một ngụm rồi khen nước dừa mát lạnh sảng khoái nào:",
+      "options": [
+        {
+          "label": "This coconut water is so refreshing!",
+          "sub": "Nước dừa này uống mát lạnh đã quá!",
+          "speak_en": "This coconut water is so refreshing!",
+          "correct": true,
+          "explain": "Đúng chất bản xứ luôn! 'So refreshing' dùng để khen mọi loại nước mát ngày nắng nóng.",
+          "next": "b08_mia_refreshing"
+        },
+        {
+          "label": "Is it safe to swim here?",
+          "sub": "Tắm biển ở khúc này có an toàn không ạ?",
+          "speak_en": "Is it safe to swim here?",
+          "correct": false,
+          "wrong_msg": "Mia vừa hỏi câu tắm biển rồi — giờ mình chọn câu khen nước dừa mát lạnh nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_refreshing",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Bãi Biển Trần Phú · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_tranphu_beach.webp?v=12.0.2",
+      "text_en": "Mmm, this coconut water is so refreshing! I love Nha Trang already!",
+      "text_vi": "Ưm, nước dừa này uống mát lạnh đã quá! Mình mê Nha Trang mất rồi!",
+      "voice_en": "assets/audio/ep05_2/b05_mia_refreshing.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥥 Ngon Mát Xỉu Luôn!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Bãi Biển",
+      "location_badge": "Hoàn Thành Bài 5.2 · Bãi Biển Trần Phú",
+      "bg": "assets/images/backgrounds/bg_nhatrang_tranphu_beach.webp?v=12.0.2",
+      "text_vi": "Tuyệt vời {{call}} ơi! Gọi dừa tươi, thuê ghế biển, hỏi giá theo giờ, hỏi an toàn tắm biển — toàn những câu dùng ngay ngoài bãi biển! Nhận Con Dấu Dừa Tươi rồi chuẩn bị ra đảo Hòn Mun lặn ngắm san hô ở bài 5.3 nhé!",
+      "grammar_tip": "Combo đi biển thực chiến: 'Two fresh coconuts, please' · 'Can we rent...?' · 'How much is it for two hours?' · 'Is it safe to swim here?'",
+      "set_flag": {
+        "completed_ep05_2_nhatrang_beach": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Two fresh coconuts, please.",
+      "vi": "Cho mình hai trái dừa tươi nhé."
+    },
+    {
+      "en": "Can we rent two beach chairs?",
+      "vi": "Tụi mình có thể thuê hai cái ghế biển không ạ?"
+    },
+    {
+      "en": "How much is it for two hours?",
+      "vi": "Thuê hai tiếng thì bao nhiêu tiền ạ?"
+    },
+    {
+      "en": "Is it safe to swim here?",
+      "vi": "Tắm biển ở khúc này có an toàn không ạ?"
+    },
+    {
+      "en": "This coconut water is so refreshing!",
+      "vi": "Nước dừa này uống mát lạnh đã quá!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_nhatrang_coconut",
+    "name": "Con Dấu Dừa Tươi",
+    "subtitle": "Season 2 · Bài 5.2 Bãi Biển Trần Phú"
+  },
+  "reward_items": [
+    "outfit_sunglasses"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "beach_vendor_hanh",
+      "label": "Cô Hạnh"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "id": "ep13_2_bangioc_waterfall",
+  "city": "Cao Bằng",
+  "title": "Bài 13.2 · Thác Bản Giốc & Bè Tre Sát Chân Thác",
+  "level": 3,
+  "ambient": "halong_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "chloe_photographer",
+      "label": "Chloe"
+    },
+    {
+      "id": "caobang_boatman_son",
+      "label": "Anh Sơn"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/chloe_photographer.webp?v=12.0.2",
+    "assets/images/npcs/caobang_boatman_son.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_lifejacket.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Whoa, the waterfall is much bigger than I imagined!",
+      "phonetic": "Quâu, đơ quo-tơ-pho iz mắt-ch bíc-gơ đen ai i-me-din-đ!",
+      "vi": "Ồ, thác nước hùng vĩ hơn mình tưởng tượng nhiều quá!",
+      "tip": "'Much bigger than I imagined' = lớn/hùng vĩ hơn nhiều so với mình tưởng tượng — mẫu câu khen cảnh siêu tự nhiên.",
+      "voice_en": "assets/audio/ep13_2/p01_bigger.mp3?v=12.0.2"
+    },
+    {
+      "en": "Look at the mist and the rainbow over the water!",
+      "phonetic": "Lúc ét đơ mít-xt én đơ rên-bâu âu-vơ đơ quo-tơ!",
+      "vi": "Nhìn làn sương mù và cầu vồng trên mặt nước kìa!",
+      "tip": "'Mist' = làn hơi nước/sương mù bay ra từ thác; 'rainbow' = cầu vồng.",
+      "voice_en": "assets/audio/ep13_2/p02_rainbow.mp3?v=12.0.2"
+    },
+    {
+      "en": "How much is a bamboo raft ride for four people?",
+      "phonetic": "Hao mắt-ch iz ơ bem-bu rép-t rai-đ fo fo pi-pồ?",
+      "vi": "Đi bè tre cho bốn người giá bao nhiêu ạ?",
+      "tip": "'Bamboo raft ride' = chuyến đi bè tre trên sông Quây Sơn sát chân Thác Bản Giốc.",
+      "voice_en": "assets/audio/ep13_2/p03_raft_price.mp3?v=12.0.2"
+    },
+    {
+      "en": "Don't forget to put on your life jackets first.",
+      "phonetic": "Đôn-t fo-ghét tu pút on do lai-f dác-kịt-x phớt-xt.",
+      "vi": "Đừng quên mặc áo phao trước đã nhé.",
+      "tip": "'Don't forget to + V' = Đừng quên làm gì; 'put on' = mặc/đeo lên người.",
+      "voice_en": "assets/audio/ep13_2/p04_life_jacket.mp3?v=12.0.2"
+    },
+    {
+      "en": "Can we get a little closer for a group photo?",
+      "phonetic": "Ken qui ghét ơ lí-tồ clâu-dơ fo ơ grúp phâu-tâu?",
+      "vi": "Mình lại gần thêm chút nữa để chụp ảnh nhóm được không ạ?",
+      "tip": "'Get a little closer' = tiến lại gần hơn một chút; 'group photo' = ảnh chụp chung cả nhóm.",
+      "voice_en": "assets/audio/ep13_2/p05_group_photo.mp3?v=12.0.2"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu trầm trồ thác lớn hơn tưởng tượng:",
+      "target_en": "Whoa, the waterfall is much bigger than I imagined!",
+      "voice_en": "assets/audio/ep13_2/p01_bigger.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Whoa, the waterfall is much bigger than I imagined!",
+          "vi": "Ồ, thác nước hùng vĩ hơn mình tưởng tượng nhiều quá!",
+          "correct": true
+        },
+        {
+          "en": "Look at the mist and the rainbow over the water!",
+          "vi": "Nhìn làn sương mù và cầu vồng trên mặt nước kìa!",
+          "correct": false
+        },
+        {
+          "en": "How much is a bamboo raft ride for four people?",
+          "vi": "Đi bè tre cho bốn người giá bao nhiêu ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi giá đi bè tre cho 4 người:",
+      "target_en": "How much is a bamboo raft ride for four people?",
+      "voice_en": "assets/audio/ep13_2/p03_raft_price.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "How much is a bamboo raft ride for four people?",
+          "vi": "Đi bè tre cho bốn người giá bao nhiêu ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can we get a little closer for a group photo?",
+          "vi": "Mình lại gần thêm chút nữa để chụp ảnh nhóm được không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Don't forget to put on your life jackets first.",
+          "vi": "Đừng quên mặc áo phao trước đã nhé.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu nhắc mọi người mặc áo phao trước:",
+      "target_en": "Don't forget to put on your life jackets first.",
+      "voice_en": "assets/audio/ep13_2/p04_life_jacket.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Don't forget to put on your life jackets first.",
+          "vi": "Đừng quên mặc áo phao trước đã nhé.",
+          "correct": true
+        },
+        {
+          "en": "Whoa, the waterfall is much bigger than I imagined!",
+          "vi": "Ồ, thác nước hùng vĩ hơn mình tưởng tượng nhiều quá!",
+          "correct": false
+        },
+        {
+          "en": "Look at the mist and the rainbow over the water!",
+          "vi": "Nhìn làn sương mù và cầu vồng trên mặt nước kìa!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi tiến lại gần thêm chút để chụp ảnh nhóm:",
+      "target_en": "Can we get a little closer for a group photo?",
+      "voice_en": "assets/audio/ep13_2/p05_group_photo.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Can we get a little closer for a group photo?",
+          "vi": "Mình lại gần thêm chút nữa để chụp ảnh nhóm được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "How much is a bamboo raft ride for four people?",
+          "vi": "Đi bè tre cho bốn người giá bao nhiêu ạ?",
+          "correct": false
+        },
+        {
+          "en": "Don't forget to put on your life jackets first.",
+          "vi": "Đừng quên mặc áo phao trước đã nhé.",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Whoa, the waterfall is much bigger than I imagined!",
+      "vi": "Ồ, thác nước hùng vĩ hơn mình tưởng tượng nhiều quá!"
+    },
+    {
+      "en": "Look at the mist and the rainbow over the water!",
+      "vi": "Nhìn làn sương mù và cầu vồng trên mặt nước kìa!"
+    },
+    {
+      "en": "How much is a bamboo raft ride for four people?",
+      "vi": "Đi bè tre cho bốn người giá bao nhiêu ạ?"
+    },
+    {
+      "en": "Don't forget to put on your life jackets first.",
+      "vi": "Đừng quên mặc áo phao trước đã nhé."
+    },
+    {
+      "en": "Can we get a little closer for a group photo?",
+      "vi": "Mình lại gần thêm chút nữa để chụp ảnh nhóm được không ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_bangioc_waterfall",
+    "name": "Con Dấu Thác Bản Giốc",
+    "subtitle": "Chặng 13 · Cao Bằng (Bài 13.2 · Bè Tre & Cầu Vồng)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Tới Thác Bản Giốc Rồi!",
+      "location_badge": "Thác Bản Giốc · Trùng Khánh, Cao Bằng",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_vi": "Sau hai tiếng ngắm đèo núi xanh rì, cả nhóm 4 người vừa đặt chân tới Thác Bản Giốc! Dòng nước trắng xóa đổ qua nhiều tầng đá xuống dòng sông Quây Sơn xanh ngọc bích, còn có cả một dải cầu vồng lấp lánh giữa làn hơi nước mát rượi!",
+      "next": "b02_chloe_arrive"
+    },
+    {
+      "id": "b02_chloe_arrive",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Bờ Sông Quây Sơn · Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_en": "We made it! Welcome to Ban Gioc Waterfall, one of the largest waterfalls in Southeast Asia!",
+      "text_vi": "Tụi mình tới nơi rồi! Chào mừng đến với Thác Bản Giốc, một trong những thác nước tự nhiên lớn nhất Đông Nam Á!",
+      "voice_en": "assets/audio/ep13_2/b02_chloe_arrive.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b03_choice_wow"
+    },
+    {
+      "id": "b03_choice_wow",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bờ Sông Quây Sơn · Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "prompt": "Đứng trước khung cảnh hùng vĩ có cả cầu vồng lấp lánh, {{call}} thốt lên câu nào trước? (Cả 2 đều chuẩn):",
+      "options": [
+        {
+          "label": "Whoa, the waterfall is much bigger than I imagined!",
+          "sub": "Ồ, thác nước hùng vĩ hơn mình tưởng tượng nhiều quá!",
+          "speak_en": "Whoa, the waterfall is much bigger than I imagined!",
+          "correct": true,
+          "next": "b04_kenji_rainbow"
+        },
+        {
+          "label": "Look at the mist and the rainbow over the water!",
+          "sub": "Nhìn làn sương mù và cầu vồng trên mặt nước kìa!",
+          "speak_en": "Look at the mist and the rainbow over the water!",
+          "correct": true,
+          "next": "b04_kenji_rainbow"
+        }
+      ]
+    },
+    {
+      "id": "b04_kenji_rainbow",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Bờ Sông Quây Sơn · Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_en": "The water is bright turquoise, and you can feel the cool mist from all the way over here!",
+      "text_vi": "Nước sông xanh ngọc trong veo, đứng tận ngoài này mà vẫn cảm nhận được làn hơi nước mát lạnh luôn!",
+      "voice_en": "assets/audio/ep13_2/b04_kenji_rainbow.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_chloe_raft"
+    },
+    {
+      "id": "b06_chloe_raft",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Bến Bè Tre · Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_en": "Let us rent a bamboo raft so we can float right up to the waterfall for an unforgettable view!",
+      "text_vi": "Tụi mình thuê một chiếc bè tre đi sát chân thác để ngắm trọn cảnh đẹp khó quên này đi!",
+      "voice_en": "assets/audio/ep13_2/b06_chloe_raft.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_raft"
+    },
+    {
+      "id": "b07_choice_raft",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bến Bè Tre · Gặp Anh Sơn",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "prompt": "Anh Sơn người Tày đang cầm sào tre đứng đón khách bên bến. {{call}} hỏi giá đi bè tre cho cả 4 người nhé:",
+      "options": [
+        {
+          "label": "How much is a bamboo raft ride for four people?",
+          "sub": "Đi bè tre cho bốn người giá bao nhiêu ạ?",
+          "speak_en": "How much is a bamboo raft ride for four people?",
+          "correct": true,
+          "next": "b07_son_price"
+        },
+        {
+          "label": "Can we get a little closer for a group photo?",
+          "sub": "Mình lại gần thêm chút nữa để chụp ảnh nhóm được không ạ?",
+          "speak_en": "Can we get a little closer for a group photo?",
+          "correct": false,
+          "wrong_msg": "Mình chưa lên bè mà! Hỏi giá đi bè tre cho 4 người trước bằng câu 'How much is a bamboo raft ride for four people?' nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_son_price",
+      "type": "dialogue",
+      "speaker": "caobang_boatman_son",
+      "speaker_label": "Anh Sơn · Chèo Bè Tre Bản Giốc",
+      "location_badge": "Bến Bè Tre · Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_en": "A bamboo raft ride for four people is two hundred thousand dong. Please put on your life jackets before stepping on board!",
+      "text_vi": "Một chuyến bè tre cho bốn người là 200 nghìn đồng ạ. Mọi người nhớ mặc áo phao trước khi bước lên bè nhé!",
+      "voice_en": "assets/audio/ep13_2/b07_son_price.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_kenji_vest"
+    },
+    {
+      "id": "b08_kenji_vest",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Trên Bè Tre · Mặc Áo Phao An Toàn",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_en": "Safety first! Look how cute baby Dofyn looks in his little orange life jacket!",
+      "text_vi": "An toàn là trên hết! Nhìn bé Dofyn mặc chiếc áo phao màu cam nhỏ xíu cưng xỉu kìa!",
+      "voice_en": "assets/audio/ep13_2/b08_kenji_vest.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08b_dofyn_vest"
+    },
+    {
+      "id": "b08b_dofyn_vest",
+      "type": "narration",
+      "speaker": "dofyn_lifejacket",
+      "speaker_label": "Bé Dofyn · Áo Phao Cam Sẵn Sàng!",
+      "location_badge": "Trên Bè Tre · Sát Chân Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_vi": "Bé Dofyn mặc gọn chiếc áo phao cam nhỏ xíu, ngồi ngay ngắn giữa {{call}}, Kenji và Chloe khi chiếc bè tre lướt êm ru trên mặt sông Quây Sơn xanh biếc!",
+      "next": "b09_choice_closer"
+    },
+    {
+      "id": "b09_choice_closer",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Trên Bè Tre · Sát Chân Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "prompt": "Chloe đã giơ sẵn máy ảnh lên rồi! {{call}} hỏi Anh Sơn xem bè có thể tiến gần thêm chút để chụp ảnh nhóm không nhé:",
+      "options": [
+        {
+          "label": "Can we get a little closer for a group photo?",
+          "sub": "Mình lại gần thêm chút nữa để chụp ảnh nhóm được không ạ?",
+          "speak_en": "Can we get a little closer for a group photo?",
+          "correct": true,
+          "next": "b09_son_closer"
+        },
+        {
+          "label": "Don't forget to put on your life jackets first.",
+          "sub": "Đừng quên mặc áo phao trước đã nhé.",
+          "speak_en": "Don't forget to put on your life jackets first.",
+          "correct": false,
+          "wrong_msg": "Cả nhà đã mặc áo phao đầy đủ rồi! Giờ mình nhờ Anh Sơn chèo lại gần thêm chút bằng câu 'Can we get a little closer for a group photo?' nha!"
+        }
+      ]
+    },
+    {
+      "id": "b09_son_closer",
+      "type": "dialogue",
+      "speaker": "caobang_boatman_son",
+      "speaker_label": "Anh Sơn · Chèo Bè Tre Bản Giốc",
+      "location_badge": "Trên Bè Tre · Sát Chân Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_en": "Of course! Hold onto the bamboo rail and I will pole us right near the mist for your group photo!",
+      "text_vi": "Được chứ! Mọi người bám chắc tay vịn tre nhé, anh sẽ đẩy sào lại sát làn sương thác để cả nhóm chụp ảnh!",
+      "voice_en": "assets/audio/ep13_2/b09_son_closer.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b10_chloe_photo"
+    },
+    {
+      "id": "b10_chloe_photo",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Ảnh Kỷ Niệm Đội Hình 4 Người · Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_en": "Everyone smile wide with the rainbow behind us! One, two, three, cheese!",
+      "text_vi": "Cả nhà cười thật tươi với dải cầu vồng phía sau nhé! Một, hai, ba, cười nào!",
+      "voice_en": "assets/audio/ep13_2/b10_chloe_photo.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_outro"
+    },
+    {
+      "id": "b11_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn_lifejacket",
+      "speaker_label": "Bé Dofyn · Tách! Ảnh Cực Đẹp!",
+      "location_badge": "Hoàn Thành Bài 13.2 · Thác Bản Giốc",
+      "bg": "assets/images/backgrounds/bg_caobang_bangioc_waterfall.webp?v=12.0.2",
+      "text_vi": "Tách! Bức ảnh nhóm đầu tiên của đội hình 4 người ({{call}}, Bé Dofyn mặc áo phao cam, Kenji và Chloe) trước cầu vồng Thác Bản Giốc đẹp như tranh Ghibli! Bé Dofyn vỗ tay trao Con Dấu Thác Bản Giốc cho {{call}}!"
+    }
+  ]
+}

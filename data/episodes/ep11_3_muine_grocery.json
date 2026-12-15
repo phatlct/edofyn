@@ -1,0 +1,399 @@
+{
+  "id": "ep11_3_muine_grocery",
+  "city": "Mũi Né",
+  "title": "Bài 11.3 · Tiệm Tạp Hóa Làng Chài",
+  "level": 4,
+  "ambient": "beach_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "muine_grocer_sau",
+      "label": "Cô Sáu"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_muine_fishing_village.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_muine_fishing_village.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/muine_grocer_sau.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_muine.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Do you sell wet wipes and tissues?",
+      "phonetic": "Đu diu xeo quét quai-p-x en tít-suu-z?",
+      "vi": "Cô có bán khăn ướt và khăn giấy không ạ?",
+      "tip": "Mẫu câu hỏi mua đồ thiết yếu ở tạp hóa cực chuẩn: 'Do you sell + tên món đồ?'."
+    },
+    {
+      "en": "Can I have two bottles of cold water?",
+      "phonetic": "Ken ai háp tuu bót-tồ-z ọp câu-đ quó-tơ?",
+      "vi": "Cho con hai chai nước suối lạnh nhé ạ?",
+      "tip": "'Two bottles of...' = hai chai... Lịch sự và tự nhiên hơn 'I want'."
+    },
+    {
+      "en": "Let's grab a pack of dried squid!",
+      "phonetic": "Lét-x g-ráp ơ pác-k ọp đ-rai-đ x-quít!",
+      "vi": "Tụi mình mua một gói mực khô ăn vặt đi!",
+      "tip": "'Grab a pack of...' = lấy nhanh một gói đồ ăn vặt đặc sản."
+    },
+    {
+      "en": "Let's get a fresh green coconut!",
+      "phonetic": "Lét-x ghét ơ f-rét-s g-riin câu-cơ-nắt!",
+      "vi": "Tụi mình mua một quả dừa tươi đi!",
+      "tip": "'Fresh green coconut' = dừa xiêm xanh tươi uống nước giải khát."
+    },
+    {
+      "en": "Could you break this big bill for me?",
+      "phonetic": "Cút diu b-rếch đít-x bích biu pho mi?",
+      "vi": "Cô đổi giúp con tờ tiền lớn này ra tiền lẻ được không ạ?",
+      "tip": "Cụm từ vàng khi đi du lịch: 'break a big bill' = đổi tờ tiền mệnh giá lớn ra tiền lẻ."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi mua khăn ướt và khăn giấy:",
+      "target_en": "Do you sell wet wipes and tissues?",
+      "options": [
+        {
+          "en": "Do you sell wet wipes and tissues?",
+          "vi": "Cô có bán khăn ướt và khăn giấy không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can I have two bottles of cold water?",
+          "vi": "Cho con hai chai nước suối lạnh nhé ạ?",
+          "correct": false
+        },
+        {
+          "en": "Could you break this big bill for me?",
+          "vi": "Cô đổi giúp con tờ tiền lớn này ra tiền lẻ được không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nhờ đổi tiền lẻ: 'Cô đổi giúp con tờ tiền lớn này ra tiền lẻ được không ạ?'",
+      "target_tokens": [
+        "Could",
+        "you",
+        "break",
+        "this",
+        "big",
+        "bill",
+        "for",
+        "me?"
+      ],
+      "distractors": [
+        "coconut"
+      ],
+      "translation_vi": "Cô đổi giúp con tờ tiền lớn này ra tiền lẻ được không ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu mua nước suối lạnh rồi chọn đáp án đúng:",
+      "target_en": "Can I have two bottles of cold water?",
+      "options": [
+        {
+          "en": "Can I have two bottles of cold water?",
+          "vi": "Cho con hai chai nước suối lạnh nhé ạ?",
+          "correct": true
+        },
+        {
+          "en": "Let's grab a pack of dried squid!",
+          "vi": "Tụi mình mua một gói mực khô ăn vặt đi!",
+          "correct": false
+        },
+        {
+          "en": "Let's get a fresh green coconut!",
+          "vi": "Tụi mình mua một quả dừa tươi đi!",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Do you sell wet wipes and tissues?",
+      "vi": "Cô có bán khăn ướt và khăn giấy không ạ?"
+    },
+    {
+      "en": "Can I have two bottles of cold water?",
+      "vi": "Cho con hai chai nước suối lạnh nhé ạ?"
+    },
+    {
+      "en": "Let's grab a pack of dried squid!",
+      "vi": "Tụi mình mua một gói mực khô ăn vặt đi!"
+    },
+    {
+      "en": "Let's get a fresh green coconut!",
+      "vi": "Tụi mình mua một quả dừa tươi đi!"
+    },
+    {
+      "en": "Could you break this big bill for me?",
+      "vi": "Cô đổi giúp con tờ tiền lớn này ra tiền lẻ được không ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_muine_grocery",
+    "name": "Con Dấu Tạp Hóa Làng Chài",
+    "subtitle": "Chặng 11 · Mũi Né (Bài 11.3)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chiều Làng Chài Mũi Né",
+      "location_badge": "Vịnh Thuyền Thúng Làng Chài · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_fishing_village.webp?v=12.0.2",
+      "text_vi": "Chiều tà nắng vàng rực rỡ trên vịnh Làng Chài Mũi Né, hàng trăm chiếc thuyền thúng đủ màu dập dềnh trên mặt nước xanh trong. Trước khi lên xe jeep đi Đồi Cát Bay sáng sớm mai, {{call}}, Kenji và Bé Dofyn ghé tiệm tạp hóa nhỏ của Cô Sáu mua ít đồ lặt vặt và đổi tiền lẻ!",
+      "next": "b02_sau_hi"
+    },
+    {
+      "id": "b02_sau_hi",
+      "type": "dialogue",
+      "speaker": "muine_grocer_sau",
+      "speaker_label": "Cô Sáu · Chủ Tiệm Tạp Hóa Làng Chài",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "Hello, my dears! Welcome to Auntie Sau's village shop! Looking for snacks or beach essentials today?",
+      "text_vi": "Chào mấy đứa nha! Mời ghé tiệm tạp hóa làng chài của Cô Sáu! Hôm nay mấy đứa tìm mua đồ ăn vặt hay đồ đi biển nào?",
+      "voice_en": "assets/audio/ep11_3/b01_sau_hi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🛒 Tạp Hóa Làng Chài!",
+      "next": "b03_kenji_sand"
+    },
+    {
+      "id": "b03_kenji_sand",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "Haha, my hands are still covered in beach sand! Ask Auntie Sau if she has something to wipe our hands!",
+      "text_vi": "Haha, tay mình vẫn còn dính đầy cát biển nè {{call}}! Hỏi Cô Sáu xem tiệm có bán khăn lau tay không nhé!",
+      "voice_en": "assets/audio/ep11_3/b06_kenji_sand.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b04_choice_wipes"
+    },
+    {
+      "id": "b04_choice_wipes",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "prompt": "Đi biển lại đi cùng Bé Dofyn nữa nên rất cần khăn lau! {{call}} hỏi Cô Sáu xem tiệm có bán khăn ướt và khăn giấy không nhé:",
+      "options": [
+        {
+          "label": "Do you sell wet wipes and tissues?",
+          "sub": "Cô có bán khăn ướt và khăn giấy không ạ?",
+          "speak_en": "Do you sell wet wipes and tissues?",
+          "correct": true,
+          "next": "b05_sau_wipes"
+        },
+        {
+          "label": "Could you break this big bill for me?",
+          "sub": "Cô đổi giúp con tờ tiền lớn này ra tiền lẻ được không ạ?",
+          "speak_en": "Could you break this big bill for me?",
+          "correct": false,
+          "wrong_msg": "Tay Kenji đang dính đầy cát kìa {{call}}, mình hỏi mua khăn ướt và khăn giấy ('Do you sell wet wipes and tissues?') trước đã nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05_sau_wipes",
+      "type": "dialogue",
+      "speaker": "muine_grocer_sau",
+      "speaker_label": "Cô Sáu · Chủ Tiệm Tạp Hóa Làng Chài",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "Right on the top shelf, sweetheart! Here are baby-safe wet wipes and soft tissues. Anything cold to drink for the afternoon heat?",
+      "text_vi": "Ngay kệ trên cùng đây con ơi! Khăn ướt dùng được cho em bé và khăn giấy mềm mịn luôn. Mấy đứa có mua thêm đồ uống lạnh cho đỡ khát không?",
+      "voice_en": "assets/audio/ep11_3/b02_sau_wipes.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_choice_water"
+    },
+    {
+      "id": "b06_choice_water",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "prompt": "Trời chiều đi bộ cũng khát nước rồi! {{call}} mua hai chai nước suối lạnh mang theo nhé:",
+      "options": [
+        {
+          "label": "Can I have two bottles of cold water?",
+          "sub": "Cho con hai chai nước suối lạnh nhé ạ?",
+          "speak_en": "Can I have two bottles of cold water?",
+          "correct": true,
+          "next": "b07_sau_water"
+        },
+        {
+          "label": "Do you sell wet wipes and tissues?",
+          "sub": "Cô có bán khăn ướt và khăn giấy không ạ?",
+          "speak_en": "Do you sell wet wipes and tissues?",
+          "correct": false,
+          "wrong_msg": "Cô Sáu vừa lấy khăn ướt rồi mà {{call}}! Giờ mình gọi hai chai nước suối lạnh ('Can I have two bottles of cold water?') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b07_sau_water",
+      "type": "dialogue",
+      "speaker": "muine_grocer_sau",
+      "speaker_label": "Cô Sáu · Chủ Tiệm Tạp Hóa Làng Chài",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "Two icy cold bottles coming right up! Would you like to try a local fishing village treat before you go?",
+      "text_vi": "Hai chai nước mát lạnh có ngay! Trước khi về mấy đứa có muốn thử đặc sản làng chài của cô không?",
+      "voice_en": "assets/audio/ep11_3/b03_sau_water.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_dofyn_candy"
+    },
+    {
+      "id": "b08_dofyn_candy",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khám Phá Tiệm Tạp Hóa",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_vi": "Ngồi trong địu, Bé Dofyn tròn xoe mắt chỉ tay vào hai hũ kẹo dừa đủ màu trên kệ gỗ, miệng bi bô líu lo! Cô Sáu cười tít mắt khen cưng quá trời rồi dúi tặng bé một chiếc vỏ sò ốc biển nhỏ xíu lấp lánh làm đồ chơi!",
+      "comic_badge": "🐚 Quà Vỏ Sò Cho Dofyn!",
+      "next": "b09_branch_treat"
+    },
+    {
+      "id": "b09_branch_treat",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "prompt": "{{call}} chọn một món đặc sản làng chài Mũi Né ăn cùng Kenji nhé (chọn món nào cũng đúng!):",
+      "options": [
+        {
+          "label": "Let's grab a pack of dried squid!",
+          "sub": "Tụi mình mua một gói mực khô ăn vặt đi!",
+          "speak_en": "Let's grab a pack of dried squid!",
+          "next": "b10a_sau_squid"
+        },
+        {
+          "label": "Let's get a fresh green coconut!",
+          "sub": "Tụi mình mua một quả dừa tươi đi!",
+          "speak_en": "Let's get a fresh green coconut!",
+          "next": "b10b_sau_coconut"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b10a_sau_squid",
+      "type": "dialogue",
+      "speaker": "muine_grocer_sau",
+      "speaker_label": "Cô Sáu · Chủ Tiệm Tạp Hóa Làng Chài",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "Ooh, good eye! My husband caught and sun-dried these squid right here in Mui Ne. Sweet, chewy, and delicious!",
+      "text_vi": "Ồ, khéo chọn ghê! Mực này chú Sáu đánh bắt rồi phơi nắng ngay biển Mũi Né đó. Ngọt thịt, dai thơm ngon bá cháy luôn!",
+      "voice_en": "assets/audio/ep11_3/b04a_sau_squid.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_bill"
+    },
+    {
+      "id": "b10b_sau_coconut",
+      "type": "dialogue",
+      "speaker": "muine_grocer_sau",
+      "speaker_label": "Cô Sáu · Chủ Tiệm Tạp Hóa Làng Chài",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "Best choice on a warm afternoon! Let me chop the top open and pop in a straw. Super sweet and refreshing!",
+      "text_vi": "Quá chuẩn cho buổi chiều nắng ấm! Để cô chặt miệng dừa rồi cắm ống hút cho, nước ngọt thanh mát rượi luôn nha!",
+      "voice_en": "assets/audio/ep11_3/b04b_sau_coconut.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_bill"
+    },
+    {
+      "id": "b11_kenji_bill",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "Uh-oh! We need small bills for the jeep ride to the sand dunes tomorrow morning, and I only have a five hundred thousand dong note!",
+      "text_vi": "Á à {{call}} ơi! Sáng mai tụi mình cần tiền lẻ trả vé xe jeep lên Đồi Cát Bay mà trong ví mình chỉ còn đúng tờ 500 nghìn!",
+      "voice_en": "assets/audio/ep11_3/b07_kenji_bill.mp3?v=12.0.2",
+      "puppet_fx": "shock_shake",
+      "comic_badge": "💵 Cần Đổi Tiền Lẻ!",
+      "next": "b12_choice_change"
+    },
+    {
+      "id": "b12_choice_change",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "prompt": "Tiện thanh toán ở tiệm, {{call}} nhờ Cô Sáu đổi giúp tờ tiền lớn ra tiền lẻ nhé:",
+      "options": [
+        {
+          "label": "Could you break this big bill for me?",
+          "sub": "Cô đổi giúp con tờ tiền lớn này ra tiền lẻ được không ạ?",
+          "speak_en": "Could you break this big bill for me?",
+          "correct": true,
+          "next": "b13_sau_change"
+        },
+        {
+          "label": "Can I have two bottles of cold water?",
+          "sub": "Cho con hai chai nước suối lạnh nhé ạ?",
+          "speak_en": "Can I have two bottles of cold water?",
+          "correct": false,
+          "wrong_msg": "Mình lấy nước rồi mà {{call}}! Nhờ Cô Sáu đổi tiền lẻ ('Could you break this big bill for me?') để mai đi đồi cát nha!"
+        }
+      ]
+    },
+    {
+      "id": "b13_sau_change",
+      "type": "dialogue",
+      "speaker": "muine_grocer_sau",
+      "speaker_label": "Cô Sáu · Chủ Tiệm Tạp Hóa Làng Chài",
+      "location_badge": "Tiệm Tạp Hóa Cô Sáu · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_village_grocery.webp?v=12.0.2",
+      "text_en": "No problem at all! Here's your change in neat twenty and fifty thousand notes. Have an amazing sunrise at the sand dunes tomorrow!",
+      "text_vi": "Chuyện nhỏ con ơi! Đây cô thối toàn tờ 20 nghìn với 50 nghìn mới tinh luôn nè. Chúc mấy đứa sáng mai đón bình minh trên Đồi Cát Bay thật đẹp nha!",
+      "voice_en": "assets/audio/ep11_3/b05_sau_change.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b14_dofyn_wave"
+    },
+    {
+      "id": "b14_dofyn_wave",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Tạm Biệt Làng Chài",
+      "location_badge": "Vịnh Thuyền Thúng Làng Chài · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_fishing_village.webp?v=12.0.2",
+      "text_vi": "Bước ra ngoài khi hoàng hôn nhuộm vàng cả vịnh thuyền thúng, Bé Dofyn vẫy tay 'bai bai' Cô Sáu liên hồi, tay kia nắm chặt chiếc vỏ sò lấp lánh. Túi đồ vặt và xấp tiền lẻ đã sẵn sàng cho sáng mai lên Đồi Cát Bay!",
+      "next": "b15_outro"
+    },
+    {
+      "id": "b15_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Bài 11.3",
+      "location_badge": "Vịnh Thuyền Thúng Làng Chài · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_fishing_village.webp?v=12.0.2",
+      "text_vi": "Giỏi quá {{call}} ơi! {{call}} vừa nhận được Con Dấu Tạp Hóa Làng Chài Mũi Né! Vào luyện nhanh 5 câu mua sắm & đổi tiền lẻ thực chiến trước khi đón bình minh Đồi Cát Bay nha!"
+    }
+  ]
+}

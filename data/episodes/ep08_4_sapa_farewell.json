@@ -1,0 +1,305 @@
+{
+  "id": "ep08_4_sapa_farewell",
+  "city": "Sa Pa",
+  "title": "Tổng Kết Vlog & Hẹn Gặp Lại",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_sapa_hotpot_restaurant.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_sapa_hotpot_restaurant.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_sapa_salmon_hotpot.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/sapa_chef_son.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "We had an amazing trip together!",
+      "phonetic": "Quy hét ăn ơ-mây-zing t-ríp tư-ge-đơ!",
+      "vi": "Tụi mình đã có một chuyến đi tuyệt vời cùng nhau!",
+      "tip": "'Had an amazing trip' = đã có một chuyến đi tuyệt vời ('had' là quá khứ của 'have')."
+    },
+    {
+      "en": "Thank you for being a great friend!",
+      "phonetic": "Theng-k iu pho bi-ing ơ g-rây-t f-ren-đ!",
+      "vi": "Cảm ơn bạn đã là một người bạn tuyệt vời!",
+      "tip": "'Thank you for + V-ing' dùng để cảm ơn chân thành về điều ai đó đã làm cho mình."
+    },
+    {
+      "en": "Let us keep in touch!",
+      "phonetic": "Lét ớt-x kíp in tớt-ch!",
+      "vi": "Tụi mình nhớ giữ liên lạc nhé!",
+      "tip": "'Keep in touch' = giữ liên lạc — câu chia tay ấm áp nhất với bạn bè quốc tế."
+    },
+    {
+      "en": "Have a safe flight home!",
+      "phonetic": "Hép ơ xây-f f-lai-t hôm!",
+      "vi": "Chúc bạn có chuyến bay về nhà thật an toàn!",
+      "tip": "'Have a safe flight / trip!' = Chúc thượng lộ bình an — câu chúc không thể thiếu khi tiễn bạn."
+    },
+    {
+      "en": "See you on our next adventure!",
+      "phonetic": "Xi iu on ao-ơ néch-xt ợt-ven-chơ!",
+      "vi": "Hẹn gặp lại bạn ở chuyến phiêu lưu tiếp theo nhé!",
+      "tip": "'Next adventure' = chuyến phiêu lưu tiếp theo — tràn đầy năng lượng tích cực!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hẹn giữ liên lạc:",
+      "target_en": "Let us keep in touch!",
+      "options": [
+        {
+          "en": "Let us keep in touch!",
+          "vi": "Tụi mình nhớ giữ liên lạc nhé!",
+          "correct": true
+        },
+        {
+          "en": "Have a safe flight home!",
+          "vi": "Chúc bạn có chuyến bay về nhà thật an toàn!",
+          "correct": false
+        },
+        {
+          "en": "We had an amazing trip together!",
+          "vi": "Tụi mình đã có một chuyến đi tuyệt vời cùng nhau!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để chúc bạn bay về an toàn: 'Chúc bạn có chuyến bay về nhà thật an toàn!'",
+      "target_tokens": [
+        "Have",
+        "a",
+        "safe",
+        "flight",
+        "home!"
+      ],
+      "distractors": [
+        "touch"
+      ],
+      "translation_vi": "Chúc bạn có chuyến bay về nhà thật an toàn!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_farewell_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 8 Sa Pa",
+      "location_badge": "Season 2 · Tiệc Lẩu Cá Hồi Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_hotpot_restaurant.webp?v=12.0.2",
+      "text_vi": "Lửa lò sưởi đang cháy tí tách, ngoài cửa sổ là núi rừng Sa Pa chìm trong sương chiều tím biếc! Hôm nay Chú Sơn chuẩn bị một nồi Lẩu Cá Hồi Sa Pa nghi ngút khói để tụi mình và Mia tổng kết Season 2 xuyên qua Nha Trang, Đà Lạt, Phú Quốc và Sa Pa! Cùng nâng ly chúc mừng và gửi lời hẹn gặp lại thật ấm áp nhé {{call}}!",
+      "next": "b02_son_hotpot"
+    },
+    {
+      "id": "b02_son_hotpot",
+      "type": "dialogue",
+      "speaker": "sapa_chef_son",
+      "speaker_label": "Chú Sơn · Quán Lẩu Cá Hồi Sa Pa",
+      "location_badge": "Quán Lẩu Cá Hồi · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_salmon_hotpot.webp?v=12.0.2",
+      "text_en": "Welcome! Here is your hot Sa Pa salmon hotpot. Enjoy your farewell dinner!",
+      "text_vi": "Chào {{call}} và Mia! Nồi lẩu cá hồi Sa Pa nóng hổi của hai cháu đây, ăn cho ấm bụng nhé!",
+      "voice_en": "assets/audio/ep08_4/b01_son_hotpot.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍲 Lẩu Cá Hồi Nóng Hổi!",
+      "next": "b02b_choice_toast"
+    },
+    {
+      "id": "b02b_choice_toast",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} nâng ly chúc mừng cùng Mia & Chú Sơn",
+      "location_badge": "Quán Lẩu Cá Hồi · Sa Pa",
+      "prompt": "Nồi lẩu cá hồi Sa Pa nóng hổi nghi ngút khói! {{call}} mở lời chia sẻ cảm xúc cuối chuyến đi với Mia nhé (cả 2 đều ấm áp):",
+      "options": [
+        {
+          "label": "We had an amazing trip together!",
+          "sub": "Tụi mình đã có một chuyến đi thật tuyệt vời bên nhau!",
+          "speak_en": "We had an amazing trip together!",
+          "correct": true,
+          "next": "b03_mia_toast"
+        },
+        {
+          "label": "Thank you for being a great friend!",
+          "sub": "Cảm ơn cậu vì đã là một người bạn đồng hành tuyệt vời!",
+          "speak_en": "Thank you for being a great friend!",
+          "correct": true,
+          "next": "b03_mia_toast"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_sapa_salmon_hotpot.webp?v=12.0.2"
+    },
+    {
+      "id": "b03_mia_toast",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Tiệc Tổng Kết Season 2 · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_salmon_hotpot.webp?v=12.0.2",
+      "text_en": "Thank you so much! We had an amazing trip together! From Nha Trang to Sa Pa, every memory is special.",
+      "text_vi": "Cảm ơn chú nhiều lắm ạ! Tụi mình đã có một chuyến đi tuyệt vời cùng nhau! Từ Nha Trang đến Sa Pa, kỷ niệm nào cũng thật đặc biệt.",
+      "voice_en": "assets/audio/ep08_4/b02_mia_toast.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥂 Kỷ Niệm Season 2!",
+      "next": "b04_son_cheers"
+    },
+    {
+      "id": "b04_son_cheers",
+      "type": "dialogue",
+      "speaker": "sapa_chef_son",
+      "speaker_label": "Chú Sơn · Quán Lẩu Cá Hồi Sa Pa",
+      "location_badge": "Tiệc Tổng Kết Season 2 · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_salmon_hotpot.webp?v=12.0.2",
+      "text_en": "Cheers to your wonderful journey! You are always welcome back in Vietnam.",
+      "text_vi": "Nâng ly chúc mừng hành trình tuyệt đẹp của các cháu! Việt Nam lúc nào cũng chào đón các cháu quay trở lại.",
+      "voice_en": "assets/audio/ep08_4/b03_son_cheers.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_touch"
+    },
+    {
+      "id": "b05_choice_touch",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hẹn giữ liên lạc với Mia",
+      "location_badge": "Tiệc Tổng Kết Season 2 · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_salmon_hotpot.webp?v=12.0.2",
+      "prompt": "Mia xúc động lắm khi sắp kết thúc chuyến quay vlog mùa hè! {{call}} nhắn Mia nhớ giữ liên lạc nhé:",
+      "options": [
+        {
+          "label": "Let us keep in touch!",
+          "sub": "Tụi mình nhớ giữ liên lạc nhé!",
+          "speak_en": "Let us keep in touch!",
+          "correct": true,
+          "explain": "Ấm áp quá! 'Let us keep in touch!' (hoặc nói gọn 'Let's keep in touch!') là câu hẹn giữ liên lạc chuẩn bản xứ nhất.",
+          "next": "b06_mia_touch"
+        },
+        {
+          "label": "We had an amazing trip together!",
+          "sub": "Tụi mình đã có một chuyến đi tuyệt vời cùng nhau!",
+          "speak_en": "We had an amazing trip together!",
+          "correct": false,
+          "wrong_msg": "Mia vừa nói câu đó rồi — giờ chọn câu hẹn giữ liên lạc ('Let us keep in touch!') nhé!"
+        },
+        {
+          "label": "Have a safe flight home!",
+          "sub": "Chúc bạn có chuyến bay về nhà thật an toàn!",
+          "speak_en": "Have a safe flight home!",
+          "correct": false,
+          "wrong_msg": "Hẹn giữ liên lạc trước rồi chút nữa chúc Mia bay về an toàn nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_mia_touch",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Tiệc Tổng Kết Season 2 · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_hotpot_restaurant.webp?v=12.0.2",
+      "text_en": "Thank you for being a great friend! Let us keep in touch, okay?",
+      "text_vi": "Cảm ơn bạn đã là một người bạn tuyệt vời! Tụi mình nhớ giữ liên lạc nhé, được không?",
+      "voice_en": "assets/audio/ep08_4/b04_mia_touch.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_flight"
+    },
+    {
+      "id": "b07_choice_flight",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} chúc Mia có chuyến bay về nhà an toàn",
+      "location_badge": "Tiệc Tổng Kết Season 2 · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_hotpot_restaurant.webp?v=12.0.2",
+      "prompt": "Trước khi chia tay Mia để bạn ấy chuẩn bị bay về nhà, {{call}} gửi lời chúc thượng lộ bình an nhé:",
+      "options": [
+        {
+          "label": "Have a safe flight home!",
+          "sub": "Chúc bạn có chuyến bay về nhà thật an toàn!",
+          "speak_en": "Have a safe flight home!",
+          "correct": true,
+          "explain": "Chuẩn luôn! 'Have a safe flight home!' là lời chúc tinh tế và chân thành nhất khi tiễn bạn quốc tế.",
+          "next": "b08_mia_next"
+        },
+        {
+          "label": "Thank you for being a great friend!",
+          "sub": "Cảm ơn bạn đã là một người bạn tuyệt vời!",
+          "speak_en": "Thank you for being a great friend!",
+          "correct": false,
+          "wrong_msg": "Chọn câu chúc chuyến bay về nhà an toàn ('Have a safe flight home!') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_next",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Tiệc Tổng Kết Season 2 · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_hotpot_restaurant.webp?v=12.0.2",
+      "text_en": "I will upload our Vietnam vlog soon. See you on our next adventure!",
+      "text_vi": "{{call}} ơi, về nhà mình sẽ dựng vlog Việt Nam ngay! Hẹn gặp lại ở chuyến phiêu lưu tiếp theo nhé!",
+      "voice_en": "assets/audio/ep08_4/b05_mia_next.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌟 Hẹn Gặp Season 3!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Sa Pa",
+      "location_badge": "Hoàn Thành Bài 8.4 · Tiệc Lẩu Cá Hồi Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_hotpot_restaurant.webp?v=12.0.2",
+      "text_vi": "Chúc mừng {{call}} đã hoàn thành xuất sắc bài cuối cùng của Chặng 8 · Sa Pa! Nhận ngay Con Dấu Tây Bắc và ghé ★ Góc Ôn Bài Tây Bắc để rinh Con Dấu Mùa Hè S2 — chính thức tốt nghiệp 100% Season 2 cùng Bé Dofyn và Mia nhé!",
+      "grammar_tip": "Combo chia tay & hẹn gặp lại: 'We had an amazing trip!' · 'Let us keep in touch!' · 'Have a safe flight home!' · 'See you on our next adventure!'",
+      "set_flag": {
+        "completed_ep08_4_sapa_farewell": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "We had an amazing trip together!",
+      "vi": "Tụi mình đã có một chuyến đi tuyệt vời cùng nhau!"
+    },
+    {
+      "en": "Thank you for being a great friend!",
+      "vi": "Cảm ơn bạn đã là một người bạn tuyệt vời!"
+    },
+    {
+      "en": "Let us keep in touch!",
+      "vi": "Tụi mình nhớ giữ liên lạc nhé!"
+    },
+    {
+      "en": "Have a safe flight home!",
+      "vi": "Chúc bạn có chuyến bay về nhà thật an toàn!"
+    },
+    {
+      "en": "See you on our next adventure!",
+      "vi": "Hẹn gặp lại bạn ở chuyến phiêu lưu tiếp theo nhé!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_sapa_northwest",
+    "name": "Con Dấu Tây Bắc",
+    "subtitle": "Season 2 · Bài 8.4 Tiệc Lẩu Cá Hồi Sa Pa"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "sapa_chef_son",
+      "label": "Chú Sơn"
+    }
+  ]
+}

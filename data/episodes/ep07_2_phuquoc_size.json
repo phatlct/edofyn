@@ -1,0 +1,307 @@
+{
+  "id": "ep07_2_phuquoc_size",
+  "city": "Phú Quốc",
+  "title": "Đổi Size Dép & Hỏi Màu Khác",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_phuquoc_beach_shop_front.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_phuquoc_beach_shop_front.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/phuquoc_shop_mai.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "These sandals are a bit too tight.",
+      "phonetic": "Đi-z xen-đồz a ơ bít tu tai-t.",
+      "vi": "Đôi dép này hơi chật một chút ạ.",
+      "tip": "'A bit too tight' = hơi chật một chút (nghe nhẹ nhàng, lịch sự hơn nói thẳng 'too tight')."
+    },
+    {
+      "en": "Do you have a bigger size?",
+      "phonetic": "Đu iu he-v ơ bí-gờ xai-z?",
+      "vi": "Chị có cỡ lớn hơn không ạ?",
+      "tip": "Đổi 'bigger' (lớn hơn) thành 'smaller' (nhỏ hơn) là hỏi đổi mọi cỡ giày, dép, áo quần!"
+    },
+    {
+      "en": "Do you have this in blue?",
+      "phonetic": "Đu iu he-v đít in b-lu?",
+      "vi": "Chị có mẫu này màu xanh dương không ạ?",
+      "tip": "Công thức vàng đi shop: 'Do you have this in + màu sắc?' (blue, white, green, black...)."
+    },
+    {
+      "en": "These fit me much better!",
+      "phonetic": "Đi-z phít mi mớt-ch bé-tờ!",
+      "vi": "Đôi này đi vừa chân hơn hẳn luôn!",
+      "tip": "'Fit' = vừa vặn (giày dép, quần áo); 'much better' = tốt hơn / vừa hơn nhiều."
+    },
+    {
+      "en": "I will take this pair, please.",
+      "phonetic": "Ai quiu tây-k đít pe, p-li-z.",
+      "vi": "Cho mình lấy đôi này nhé ạ.",
+      "tip": "'This pair' = đôi này (dùng cho dép, giày, tất, kính mắt, quần dài)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi đổi sang cỡ lớn hơn:",
+      "target_en": "Do you have a bigger size?",
+      "options": [
+        {
+          "en": "Do you have a bigger size?",
+          "vi": "Chị có cỡ lớn hơn không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Do you have this in blue?",
+          "vi": "Chị có mẫu này màu xanh dương không ạ?",
+          "correct": false
+        },
+        {
+          "en": "I will take this pair, please.",
+          "vi": "Cho mình lấy đôi này nhé ạ.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi xem tiệm có mẫu này màu xanh dương không: 'Chị có mẫu này màu xanh dương không ạ?'",
+      "target_tokens": [
+        "Do",
+        "you",
+        "have",
+        "this",
+        "in",
+        "blue?"
+      ],
+      "distractors": [
+        "tight"
+      ],
+      "translation_vi": "Chị có mẫu này màu xanh dương không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_shop_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 7 Phú Quốc",
+      "location_badge": "Season 2 · Cửa Hàng Đồ Biển Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_front.webp?v=12.0.2",
+      "text_vi": "Đi dạo ven biển Bãi Sao xong, quai dép cũ của Mia bị tuột nên tụi mình ghé ngay cửa hàng đồ biển xinh xắn của Chị Mai gần bờ biển! Trong tiệm có đủ các kiểu dép biển, nón cói và áo mùa hè — cùng giúp Mia đổi size dép vừa chân và chọn đúng màu xanh biển yêu thích nhé {{call}}!",
+      "next": "b02_mia_tight"
+    },
+    {
+      "id": "b02_mia_tight",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Cửa Hàng Đồ Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2",
+      "text_en": "Hello! I tried these sandals on, but they are a bit too tight.",
+      "text_vi": "Chào chị ạ! Em vừa đi thử đôi dép này nhưng thấy hơi chật một chút ạ.",
+      "voice_en": "assets/audio/ep07_2/b01_mia_tight.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🩴 Hơi Chật Một Chút!",
+      "next": "b03_mai_size"
+    },
+    {
+      "id": "b03_mai_size",
+      "type": "dialogue",
+      "speaker": "phuquoc_shop_mai",
+      "speaker_label": "Chị Mai · Tiệm Đồ Biển Đảo Ngọc",
+      "location_badge": "Cửa Hàng Đồ Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2",
+      "text_en": "No problem at all! Let me bring you one size bigger right away.",
+      "text_vi": "Không sao đâu {{call}} và Mia ơi! Để chị lấy ngay cỡ lớn hơn cho hai bạn thử nhé.",
+      "voice_en": "assets/audio/ep07_2/b02_mai_size.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Đổi Cỡ Ngay!",
+      "next": "b03b_choice_color"
+    },
+    {
+      "id": "b03b_choice_color",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} giúp Mia hỏi màu & size dép",
+      "location_badge": "Tiệm Đồ Biển · Phú Quốc",
+      "prompt": "Chị Mai sắp vào kho lấy dép mới! {{call}} muốn hỏi thêm màu xanh biển hay size lớn hơn cho Mia (cả 2 đều chuẩn):",
+      "options": [
+        {
+          "label": "Do you have this in blue?",
+          "sub": "Chị có mẫu này màu xanh dương không ạ?",
+          "speak_en": "Do you have this in blue?",
+          "correct": true,
+          "next": "b04_mia_color"
+        },
+        {
+          "label": "Do you have a bigger size?",
+          "sub": "Chị có cỡ lớn hơn một chút không ạ?",
+          "speak_en": "Do you have a bigger size?",
+          "correct": true,
+          "next": "b04_mia_color"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2"
+    },
+    {
+      "id": "b04_mia_color",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Cửa Hàng Đồ Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2",
+      "text_en": "Thank you! Also, do you have this in blue or light green?",
+      "text_vi": "Em cảm ơn chị! Với lại chị có mẫu này màu xanh dương hoặc xanh lá nhạt không ạ?",
+      "voice_en": "assets/audio/ep07_2/b03_mia_color.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_size"
+    },
+    {
+      "id": "b05_choice_size",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi cỡ lớn hơn cho mình luôn",
+      "location_badge": "Cửa Hàng Đồ Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2",
+      "prompt": "{{call}} cũng muốn thử một đôi dép đi biển cho êm chân nhưng đôi trên kệ hơi nhỏ — hỏi Chị Mai xem có cỡ lớn hơn không nhé:",
+      "options": [
+        {
+          "label": "Do you have a bigger size?",
+          "sub": "Chị có cỡ lớn hơn không ạ?",
+          "speak_en": "Do you have a bigger size?",
+          "correct": true,
+          "explain": "Chuẩn mua sắm luôn! Nhớ cặp đôi cực tiện: 'a bigger size' (cỡ lớn hơn) và 'a smaller size' (cỡ nhỏ hơn).",
+          "next": "b06_mai_blue"
+        },
+        {
+          "label": "These sandals are a bit too tight.",
+          "sub": "Đôi dép này hơi chật một chút ạ.",
+          "speak_en": "These sandals are a bit too tight.",
+          "correct": false,
+          "wrong_msg": "Mình muốn hỏi thẳng xem tiệm có cỡ lớn hơn ('a bigger size') không nhé!"
+        },
+        {
+          "label": "I will take this pair, please.",
+          "sub": "Cho mình lấy đôi này nhé ạ.",
+          "speak_en": "I will take this pair, please.",
+          "correct": false,
+          "wrong_msg": "Đôi trên kệ hơi nhỏ nên mình chưa chốt mua — hỏi cỡ lớn hơn trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_mai_blue",
+      "type": "dialogue",
+      "speaker": "phuquoc_shop_mai",
+      "speaker_label": "Chị Mai · Tiệm Đồ Biển Đảo Ngọc",
+      "location_badge": "Cửa Hàng Đồ Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2",
+      "text_en": "Yes! Here is a sky-blue pair in size thirty-eight. Try them on!",
+      "text_vi": "Có luôn nè! Đây là đôi màu xanh da trời cỡ 38. Em xỏ thử xem có êm chân không nhé!",
+      "voice_en": "assets/audio/ep07_2/b04_mai_blue.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🐚 Xanh Biển Cỡ 38!",
+      "next": "b07_choice_take"
+    },
+    {
+      "id": "b07_choice_take",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} chốt mua đôi dép vừa chân",
+      "location_badge": "Cửa Hàng Đồ Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_inside.webp?v=12.0.2",
+      "prompt": "Xỏ vào vừa in, đi cực kỳ nhẹ và êm! {{call}} chốt lấy đôi dép này với Chị Mai nào:",
+      "options": [
+        {
+          "label": "I will take this pair, please.",
+          "sub": "Cho mình lấy đôi này nhé ạ.",
+          "speak_en": "I will take this pair, please.",
+          "correct": true,
+          "explain": "Rất gọn gàng và lịch sự! 'I will take this pair, please' là câu chốt đơn chuẩn nhất khi mua giày dép.",
+          "next": "b08_mia_take"
+        },
+        {
+          "label": "Do you have this in blue?",
+          "sub": "Chị có mẫu này màu xanh dương không ạ?",
+          "speak_en": "Do you have this in blue?",
+          "correct": false,
+          "wrong_msg": "Chị Mai đã lấy đúng đôi màu xanh rồi — chọn câu chốt mua ('I will take this pair') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_take",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Cửa Hàng Đồ Biển · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_front.webp?v=12.0.2",
+      "text_en": "Ooh, these fit me much better! I will take this pair, please.",
+      "text_vi": "Ồ {{call}} ơi, đôi này đi vừa êm chân hơn hẳn luôn! Em lấy đôi này nhé chị Mai!",
+      "voice_en": "assets/audio/ep07_2/b05_mia_take.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💙 Đi Êm Hơn Hẳn!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Phú Quốc",
+      "location_badge": "Hoàn Thành Bài 7.2 · Cửa Hàng Đồ Biển",
+      "bg": "assets/images/backgrounds/bg_phuquoc_beach_shop_front.webp?v=12.0.2",
+      "text_vi": "Chuẩn dân đi shop quốc tế luôn {{call}} ơi! Báo chật, xin cỡ lớn hơn, hỏi màu khác và chốt mua đôi vừa chân — câu nào cũng ngắn gọn, dùng được ngay! Nhận ngay Con Dấu Đảo Ngọc nhé!",
+      "grammar_tip": "Combo đổi size & màu: 'a bit too tight' · 'Do you have a bigger / smaller size?' · 'Do you have this in blue?' · 'I will take this pair, please.'",
+      "set_flag": {
+        "completed_ep07_2_phuquoc_size": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "These sandals are a bit too tight.",
+      "vi": "Đôi dép này hơi chật một chút ạ."
+    },
+    {
+      "en": "Do you have a bigger size?",
+      "vi": "Chị có cỡ lớn hơn không ạ?"
+    },
+    {
+      "en": "Do you have this in blue?",
+      "vi": "Chị có mẫu này màu xanh dương không ạ?"
+    },
+    {
+      "en": "These fit me much better!",
+      "vi": "Đôi này đi vừa chân hơn hẳn luôn!"
+    },
+    {
+      "en": "I will take this pair, please.",
+      "vi": "Cho mình lấy đôi này nhé ạ."
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_phuquoc_pearl",
+    "name": "Con Dấu Đảo Ngọc",
+    "subtitle": "Season 2 · Bài 7.2 Cửa Hàng Đồ Biển"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "phuquoc_shop_mai",
+      "label": "Chị Mai"
+    }
+  ]
+}

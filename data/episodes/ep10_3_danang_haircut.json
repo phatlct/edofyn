@@ -1,0 +1,401 @@
+{
+  "id": "ep10_3_danang_haircut",
+  "city": "Đà Nẵng",
+  "title": "Bài 10.3 · Cắt Tóc & Làm Đẹp",
+  "level": 4,
+  "ambient": "sunny_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "danang_stylist_vy",
+      "label": "Chị Vy"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_danang_salon_reception.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_danang_salon_reception.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/danang_stylist_vy.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Do I need an appointment?",
+      "phonetic": "Đu ai ní-đ ần ơ-pói-mần-t?",
+      "vi": "Mình có cần đặt lịch trước không ạ?",
+      "tip": "Mẫu câu chuẩn khi bước vào tiệm tóc, spa hay phòng khám mà chưa đặt trước."
+    },
+    {
+      "en": "Just a light trim, please.",
+      "phonetic": "Dớt-x ơ lai-t t-rim, p-lii-z.",
+      "vi": "Chỉ tỉa nhẹ phần đuôi tóc thôi ạ.",
+      "tip": "Muốn giữ nguyên độ dài, chỉ cắt gọn đuôi tóc thì nhớ dùng 'a light trim' nhé!"
+    },
+    {
+      "en": "Could you make it shorter?",
+      "phonetic": "Cu-đ diu mếch ít sót-tơ?",
+      "vi": "Chị cắt ngắn hơn một chút được không ạ?",
+      "tip": "Câu yêu cầu chỉnh sửa cực lịch sự bằng 'Could you make it + tính từ so sánh hơn?'."
+    },
+    {
+      "en": "Does this include a hair wash?",
+      "phonetic": "Đơ-z đít-x in-k-lú-đ ơ he quót-sh?",
+      "vi": "Gói này có bao gồm gội đầu không ạ?",
+      "tip": "'Does this include...?' dùng được ở mọi nơi: salon, khách sạn, tour du lịch!"
+    },
+    {
+      "en": "I love my new haircut!",
+      "phonetic": "Ai lấp-v mai niu he-cắt!",
+      "vi": "Mình mê kiểu tóc mới này quá!",
+      "tip": "Lời khen làm thợ tóc vui cả ngày ngay khi soi gương xong!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi có cần đặt lịch trước không:",
+      "target_en": "Do I need an appointment?",
+      "options": [
+        {
+          "en": "Do I need an appointment?",
+          "vi": "Mình có cần đặt lịch trước không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Does this include a hair wash?",
+          "vi": "Gói này có bao gồm gội đầu không ạ?",
+          "correct": false
+        },
+        {
+          "en": "I love my new haircut!",
+          "vi": "Mình mê kiểu tóc mới này quá!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi dịch vụ đi kèm: 'Gói này có bao gồm gội đầu không ạ?'",
+      "target_tokens": [
+        "Does",
+        "this",
+        "include",
+        "a",
+        "hair",
+        "wash?"
+      ],
+      "distractors": [
+        "trim"
+      ],
+      "translation_vi": "Gói này có bao gồm gội đầu không ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu yêu cầu cắt ngắn hơn chút rồi chọn đáp án đúng:",
+      "target_en": "Could you make it shorter?",
+      "options": [
+        {
+          "en": "Could you make it shorter?",
+          "vi": "Chị cắt ngắn hơn một chút được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Just a light trim, please.",
+          "vi": "Chỉ tỉa nhẹ phần đuôi tóc thôi ạ.",
+          "correct": false
+        },
+        {
+          "en": "Do I need an appointment?",
+          "vi": "Mình có cần đặt lịch trước không ạ?",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Do I need an appointment?",
+      "vi": "Mình có cần đặt lịch trước không ạ?"
+    },
+    {
+      "en": "Just a light trim, please.",
+      "vi": "Chỉ tỉa nhẹ phần đuôi tóc thôi ạ."
+    },
+    {
+      "en": "Could you make it shorter?",
+      "vi": "Chị cắt ngắn hơn một chút được không ạ?"
+    },
+    {
+      "en": "Does this include a hair wash?",
+      "vi": "Gói này có bao gồm gội đầu không ạ?"
+    },
+    {
+      "en": "I love my new haircut!",
+      "vi": "Mình mê kiểu tóc mới này quá!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_danang_haircut",
+    "name": "Con Dấu Tiệm Tóc Phố Biển",
+    "subtitle": "Chặng 10 · Đà Nẵng (Bài 10.3)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Ghé Tiệm Tóc Xinh Đà Nẵng",
+      "location_badge": "Ocean Breeze Salon · Đà Nẵng",
+      "bg": "assets/images/backgrounds/bg_danang_salon_reception.webp?v=12.0.2",
+      "text_vi": "Chiều nắng dịu, đi ngang một tiệm tóc gỗ xinh xắn thơm mùi tinh dầu sả chanh ở phố biển Đà Nẵng, {{call}}, Kenji và Bé Dofyn quyết định ghé vào tút tát lại mái tóc trước buổi hẹn tối Cầu Rồng! Chị Vy chủ tiệm đang mỉm cười ra đón kìa!",
+      "next": "b02_vy_welcome"
+    },
+    {
+      "id": "b02_vy_welcome",
+      "type": "dialogue",
+      "speaker": "danang_stylist_vy",
+      "speaker_label": "Chị Vy · Nhà Tạo Mẫu Tóc",
+      "location_badge": "Quầy Lễ Tân · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_reception.webp?v=12.0.2",
+      "text_en": "Hello and welcome to Ocean Breeze Salon! Are you here for a haircut today?",
+      "text_vi": "Chào {{call}} và Kenji đến với Ocean Breeze Salon! Hôm nay tụi mình ghé cắt tóc đúng không nào?",
+      "voice_en": "assets/audio/ep10_3/b01_vy_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✂️ Tiệm Tóc Xinh!",
+      "next": "b03_kenji_walkin"
+    },
+    {
+      "id": "b03_kenji_walkin",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Quầy Lễ Tân · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_reception.webp?v=12.0.2",
+      "text_en": "Hi Vy! We just walked past and loved the cozy vibe. Should we check if we can walk in?",
+      "text_vi": "Chào chị Vy! Tụi em đi ngang thấy tiệm ấm cúng quá nên ghé vô luôn. Nè {{call}}, hỏi chị Vy xem có cần đặt lịch trước không đi!",
+      "voice_en": "assets/audio/ep10_3/b01_kenji_walkin.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_choice_appt"
+    },
+    {
+      "id": "b04_choice_appt",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quầy Lễ Tân · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_reception.webp?v=12.0.2",
+      "prompt": "Tụi mình ghé bất chợt chưa đặt trước. {{call}} hỏi Chị Vy xem có cần đặt lịch hẹn không nhé:",
+      "options": [
+        {
+          "label": "Do I need an appointment?",
+          "sub": "Mình có cần đặt lịch trước không ạ?",
+          "speak_en": "Do I need an appointment?",
+          "correct": true,
+          "next": "b05_vy_walkin"
+        },
+        {
+          "label": "I love my new haircut!",
+          "sub": "Mình mê kiểu tóc mới này quá!",
+          "speak_en": "I love my new haircut!",
+          "correct": false,
+          "wrong_msg": "Mình còn đang đứng ở quầy lễ tân chưa cắt mà {{call}}! Hỏi có cần đặt lịch ('Do I need an appointment?') trước nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05_vy_walkin",
+      "type": "dialogue",
+      "speaker": "danang_stylist_vy",
+      "speaker_label": "Chị Vy · Nhà Tạo Mẫu Tóc",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_en": "No worries, I have a free slot right now! Come sit by the mirror. What style would you like today?",
+      "text_vi": "Không sao đâu {{call}}, chị đang trống lịch ngay bây giờ luôn! Mời em ngồi vào ghế gương nha. Hôm nay em muốn cắt kiểu thế nào?",
+      "voice_en": "assets/audio/ep10_3/b02_vy_walkin.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_choice_style"
+    },
+    {
+      "id": "b06_choice_style",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Chọn kiểu tóc bạn muốn hôm nay — Chị Vy sẽ tư vấn và cắt đúng theo yêu cầu của {{call}}!",
+      "options": [
+        {
+          "label": "Just a light trim, please.",
+          "sub": "Giữ dáng tự nhiên: Chỉ tỉa nhẹ phần đuôi tóc thôi ạ.",
+          "speak_en": "Just a light trim, please.",
+          "set_flag": {
+            "danang_hair_style": "trim"
+          },
+          "next": "b07a_vy_trim"
+        },
+        {
+          "label": "Could you make it shorter?",
+          "sub": "Đổi gió mát mẻ: Chị cắt ngắn hơn một chút được không ạ?",
+          "speak_en": "Could you make it shorter?",
+          "set_flag": {
+            "danang_hair_style": "shorter"
+          },
+          "next": "b07b_vy_shorter"
+        }
+      ]
+    },
+    {
+      "id": "b07a_vy_trim",
+      "type": "dialogue",
+      "speaker": "danang_stylist_vy",
+      "speaker_label": "Chị Vy · Nhà Tạo Mẫu Tóc",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_en": "Got it! Just a neat light trim to keep your hair healthy and breezy!",
+      "text_vi": "Chị hiểu rồi {{call}}! Chỉ tỉa nhẹ thật gọn để tóc em vừa khỏe vừa bay bổng đón gió biển nha!",
+      "voice_en": "assets/audio/ep10_3/b03a_vy_trim.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Tỉa Nhẹ Bồng Bềnh",
+      "next": "b08_dofyn_mirror"
+    },
+    {
+      "id": "b07b_vy_shorter",
+      "type": "dialogue",
+      "speaker": "danang_stylist_vy",
+      "speaker_label": "Chị Vy · Nhà Tạo Mẫu Tóc",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_en": "You got it! A fresh shorter cut is perfect for this sunny Da Nang weather!",
+      "text_vi": "Ok luôn {{call}}! Kiểu tóc ngắn gọn gàng cực hợp với nắng biển Đà Nẵng luôn đó!",
+      "voice_en": "assets/audio/ep10_3/b03b_vy_shorter.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✂️ Tóc Ngắn Mát Mẻ",
+      "next": "b08_dofyn_mirror"
+    },
+    {
+      "id": "b08_dofyn_mirror",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khách Nhí Thích Mùi Sả Chanh",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_vi": "Ngồi trên ghế nhỏ cạnh gương, Bé Dofyn đưa tay sờ lên chỏm tóc dựng đứng bé xíu của mình rồi cười khúc khích: \"Chị Vy ơi, tóc con có được gội đầu thơm thơm không ạ? {{call}} hỏi thử xem gói cắt có kèm gội đầu không nha~\"",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🫧 Dofyn Mê Gội Đầu!",
+      "next": "b09_choice_wash"
+    },
+    {
+      "id": "b09_choice_wash",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "prompt": "Nghe Bé Dofyn nhắc mới nhớ! {{call}} hỏi Chị Vy xem gói cắt tóc này có bao gồm gội đầu không nhé:",
+      "options": [
+        {
+          "label": "Does this include a hair wash?",
+          "sub": "Gói này có bao gồm gội đầu không ạ?",
+          "speak_en": "Does this include a hair wash?",
+          "correct": true,
+          "next": "b10_vy_wash"
+        },
+        {
+          "label": "Do I need an appointment?",
+          "sub": "Mình có cần đặt lịch trước không ạ?",
+          "speak_en": "Do I need an appointment?",
+          "correct": false,
+          "wrong_msg": "Mình đang ngồi cắt rồi — giờ {{call}} hỏi gói này có kèm gội đầu không ('Does this include a hair wash?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b10_vy_wash",
+      "type": "dialogue",
+      "speaker": "danang_stylist_vy",
+      "speaker_label": "Chị Vy · Nhà Tạo Mẫu Tóc",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_en": "Yes, it includes a relaxing lemongrass hair wash! All done, take a look in the mirror!",
+      "text_vi": "Có chứ {{call}}, bao gồm cả gội đầu sả chanh siêu thư giãn luôn! Xong rồi nè, em soi gương thử xem!",
+      "voice_en": "assets/audio/ep10_3/b04_vy_wash.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_wow"
+    },
+    {
+      "id": "b11_kenji_wow",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_en": "Whoa, that looks super sharp and fresh! Little Dofyn is clapping too! What do you think?",
+      "text_vi": "Oa, kiểu tóc mới của {{call}} trông cực gọn và sáng bừng luôn! Bé Dofyn cũng đang vỗ tay khen kìa! {{call}} thấy sao?",
+      "voice_en": "assets/audio/ep10_3/b02_kenji_wow.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "👏 Đẹp Xuất Sắc!",
+      "next": "b12_choice_love"
+    },
+    {
+      "id": "b12_choice_love",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "prompt": "Soi gương thấy quá ưng ý! {{call}} khen kiểu tóc mới thật rạng rỡ với Chị Vy và Kenji nhé:",
+      "options": [
+        {
+          "label": "I love my new haircut!",
+          "sub": "Mình mê kiểu tóc mới này quá!",
+          "speak_en": "I love my new haircut!",
+          "correct": true,
+          "next": "b13_vy_closing"
+        },
+        {
+          "label": "Just a light trim, please.",
+          "sub": "Chỉ tỉa nhẹ phần đuôi tóc thôi ạ.",
+          "speak_en": "Just a light trim, please.",
+          "correct": false,
+          "wrong_msg": "Chị Vy cắt xong siêu đẹp rồi — khen ngay 'I love my new haircut!' đi {{call}}!"
+        }
+      ]
+    },
+    {
+      "id": "b13_vy_closing",
+      "type": "dialogue",
+      "speaker": "danang_stylist_vy",
+      "speaker_label": "Chị Vy · Nhà Tạo Mẫu Tóc",
+      "location_badge": "Khu Gương Cắt Tóc · Ocean Breeze Salon",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_en": "So glad you love it! Enjoy your night out by the Dragon Bridge!",
+      "text_vi": "Nghe {{call}} thích chị vui quá! Chúc {{call}}, Kenji và Bé Dofyn đi chơi tối bên Cầu Rồng thật lung linh nha!",
+      "voice_en": "assets/audio/ep10_3/b05_vy_closing.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b14_stamp"
+    },
+    {
+      "id": "b14_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Tóc Đẹp Đi Chơi Cầu Rồng!",
+      "location_badge": "Hoàn Thành Bài 10.3 · Cắt Tóc & Làm Đẹp",
+      "bg": "assets/images/backgrounds/bg_danang_salon_mirrors.webp?v=12.0.2",
+      "text_vi": "Tóc mới thơm mùi sả chanh đẹp quá trời {{call}} ơi! Từ giờ đi salon ở bất kỳ đâu {{call}} cũng tự tin hỏi đặt lịch, dặn tỉa nhẹ hay cắt ngắn, hỏi gội đầu và khen thợ tóc cực duyên rồi. Tối nay tụi mình ra Cầu Rồng ở Bài 10.4 nhé!",
+      "grammar_tip": "Bộ câu đi salon làm đẹp: 'Do I need an appointment?' (Đặt lịch) · 'Just a light trim, please.' / 'Could you make it shorter?' (Mô tả kiểu tóc) · 'Does this include a hair wash?' (Hỏi dịch vụ kèm) · 'I love my new haircut!' (Khen tóc mới).",
+      "set_flag": {
+        "completed_ep10_3_danang_haircut": true
+      }
+    }
+  ]
+}

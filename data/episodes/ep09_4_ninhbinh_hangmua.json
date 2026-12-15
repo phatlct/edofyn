@@ -1,0 +1,415 @@
+{
+  "id": "ep09_4_ninhbinh_hangmua",
+  "city": "Ninh Bình",
+  "title": "Bài 9.4 · Đỉnh Hang Múa Hoàng Hôn",
+  "level": 4,
+  "ambient": "sunset_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "ninhbinh_guide_nam",
+      "label": "Anh Nam"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/ninhbinh_guide_nam.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "How many steps to the top?",
+      "phonetic": "Hao me-ni x-tép-x tu đơ tóp?",
+      "vi": "Còn bao nhiêu bậc thang nữa mới lên tới đỉnh ạ?",
+      "tip": "'How many + danh từ số nhiều' dùng để hỏi số lượng đếm được ('steps' = bậc thang)."
+    },
+    {
+      "en": "Let's take a short break!",
+      "phonetic": "Lét-x tếch ơ sót b-rếch!",
+      "vi": "Tụi mình nghỉ chân một chút đi!",
+      "tip": "Cụm 'take a short break' cực tự nhiên khi đi bộ, leo núi hay làm việc mệt."
+    },
+    {
+      "en": "Keep going, we're almost there!",
+      "phonetic": "Kíp gâu-inh, quia ô-mâu-x-t đe!",
+      "vi": "Cố lên nào, mình sắp tới đỉnh rồi!",
+      "tip": "Câu cổ vũ bạn bè kinh điển: 'Keep going' (cố đi tiếp) + 'almost there' (sắp tới nơi)."
+    },
+    {
+      "en": "Can you take a photo for us?",
+      "phonetic": "Ken diu tếch ơ phâu-tâu pho ớt-x?",
+      "vi": "Anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+      "tip": "Mẫu câu đi du lịch dùng nhiều nhất mọi thời đại! Nhớ dùng 'take a photo' nhé."
+    },
+    {
+      "en": "This sunset is worth every step!",
+      "phonetic": "Đít-x xăn-xét iz quơ-th é-v-ri x-tép!",
+      "vi": "Hoàng hôn này xứng đáng từng bước leo luôn!",
+      "tip": "'Worth every step' = bõ công leo từng bậc thang — khen cảnh đẹp cực Tây!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi còn bao nhiêu bậc thang tới đỉnh:",
+      "target_en": "How many steps to the top?",
+      "options": [
+        {
+          "en": "How many steps to the top?",
+          "vi": "Còn bao nhiêu bậc thang nữa mới lên tới đỉnh ạ?",
+          "correct": true
+        },
+        {
+          "en": "Let's take a short break!",
+          "vi": "Tụi mình nghỉ chân một chút đi!",
+          "correct": false
+        },
+        {
+          "en": "Can you take a photo for us?",
+          "vi": "Anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nhờ chụp ảnh: 'Anh chụp giúp tụi mình một tấm ảnh được không ạ?'",
+      "target_tokens": [
+        "Can",
+        "you",
+        "take",
+        "a",
+        "photo",
+        "for",
+        "us?"
+      ],
+      "distractors": [
+        "sunset"
+      ],
+      "translation_vi": "Anh chụp giúp tụi mình một tấm ảnh được không ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu cổ vũ khi sắp lên tới đỉnh núi rồi chọn đáp án đúng:",
+      "target_en": "Keep going, we're almost there!",
+      "options": [
+        {
+          "en": "Keep going, we're almost there!",
+          "vi": "Cố lên nào, mình sắp tới đỉnh rồi!",
+          "correct": true
+        },
+        {
+          "en": "This sunset is worth every step!",
+          "vi": "Hoàng hôn này xứng đáng từng bước leo luôn!",
+          "correct": false
+        },
+        {
+          "en": "Let's take a short break!",
+          "vi": "Tụi mình nghỉ chân một chút đi!",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "How many steps to the top?",
+      "vi": "Còn bao nhiêu bậc thang nữa mới lên tới đỉnh ạ?"
+    },
+    {
+      "en": "Let's take a short break!",
+      "vi": "Tụi mình nghỉ chân một chút đi!"
+    },
+    {
+      "en": "Keep going, we're almost there!",
+      "vi": "Cố lên nào, mình sắp tới đỉnh rồi!"
+    },
+    {
+      "en": "Can you take a photo for us?",
+      "vi": "Anh chụp giúp tụi mình một tấm ảnh được không ạ?"
+    },
+    {
+      "en": "This sunset is worth every step!",
+      "vi": "Hoàng hôn này xứng đáng từng bước leo luôn!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_ninhbinh_hangmua",
+    "name": "Con Dấu Đỉnh Hang Múa",
+    "subtitle": "Chặng 9 · Ninh Bình (Bài 9.4)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khởi Hành Leo Núi",
+      "location_badge": "Bậc Thang Đá Hang Múa · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "text_vi": "Chiều nắng mật ong phủ vàng khắp đầm sen dưới chân núi! Hôm nay {{call}}, Kenji và Bé Dofyn cùng Anh Nam — nhiếp ảnh gia địa phương — chinh phục 500 bậc đá Hang Múa để săn hoàng hôn đỉnh rồng đá!",
+      "next": "b02_nam_start"
+    },
+    {
+      "id": "b02_nam_start",
+      "type": "dialogue",
+      "speaker": "ninhbinh_guide_nam",
+      "speaker_label": "Anh Nam · Nhiếp Ảnh Gia Leo Núi",
+      "location_badge": "Bậc Thang Đá Hang Múa · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "text_en": "Hey guys! Ready to climb Hang Mua for sunset? Just pace yourselves on these stone stairs!",
+      "text_vi": "Chào {{call}} và Kenji! Sẵn sàng leo Hang Múa săn hoàng hôn chưa nào? Cứ đi đều sức trên mấy bậc đá này thôi nha!",
+      "voice_en": "assets/audio/ep09_4/b01_nam_start.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "📸 Săn Hoàng Hôn!",
+      "next": "b03_choice_steps"
+    },
+    {
+      "id": "b03_choice_steps",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bậc Thang Đá Hang Múa · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "prompt": "Nhìn dãy bậc thang đá uốn lượn dài tít tắp lên sườn núi, {{call}} hỏi Anh Nam xem còn bao nhiêu bậc nữa tới đỉnh nhé:",
+      "options": [
+        {
+          "label": "How many steps to the top?",
+          "sub": "Còn bao nhiêu bậc thang nữa mới lên tới đỉnh ạ?",
+          "speak_en": "How many steps to the top?",
+          "correct": true,
+          "next": "b04_nam_answer"
+        },
+        {
+          "label": "Can you take a photo for us?",
+          "sub": "Anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+          "speak_en": "Can you take a photo for us?",
+          "correct": false,
+          "wrong_msg": "Mình mới leo lưng chừng núi thôi {{call}} ơi! Hỏi Anh Nam còn bao nhiêu bậc thang ('How many steps to the top?') trước nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_nam_answer",
+      "type": "dialogue",
+      "speaker": "ninhbinh_guide_nam",
+      "speaker_label": "Anh Nam · Nhiếp Ảnh Gia Leo Núi",
+      "location_badge": "Lưng Chừng Núi Hang Múa · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "text_en": "About five hundred steps total! We are already halfway up, so don't worry!",
+      "text_vi": "Tổng cộng khoảng 500 bậc đó {{call}}! Tụi mình đã leo được nửa đường rồi, đừng lo nhé!",
+      "voice_en": "assets/audio/ep09_4/b02_nam_answer.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_dofyn_cute"
+    },
+    {
+      "id": "b05_dofyn_cute",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đội Trưởng Cổ Vũ Nhí",
+      "location_badge": "Lưng Chừng Núi Hang Múa · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "text_vi": "Ngồi gọn trong chiếc địu nhỏ trên vai {{call}}, Bé Dofyn vỗ hai bàn tay mũm mĩm cổ vũ: \"Cố lên {{call}} ơi, cố lên chú Kenji ơi! Lên đỉnh con cho xem tượng rồng đá khổng lồ luôn nè~\"",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍼 Cố Lên Nào!",
+      "next": "b06_kenji_tired"
+    },
+    {
+      "id": "b06_kenji_tired",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Lưng Chừng Núi Hang Múa · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "text_en": "Haha, thanks little Dofyn! Wait, my legs are burning. Should we stop for water or push straight up?",
+      "text_vi": "Haha, cảm ơn Bé Dofyn nha! Khoan đã {{call}} ơi, chân mình mỏi nhừ rồi... tụi mình dừng uống ngụm nước hay ráng leo thẳng lên đỉnh luôn?",
+      "voice_en": "assets/audio/ep09_4/b01_kenji_tired.mp3?v=12.0.2",
+      "puppet_fx": "shy_wobble",
+      "next": "b07_choice_pace"
+    },
+    {
+      "id": "b07_choice_pace",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Lưng Chừng Núi Hang Múa · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Kenji đang thở dốc hỏi ý {{call}}! Chọn nhịp leo theo đúng gu của bạn — Anh Nam sẽ phản hồi ngay theo lựa chọn đó:",
+      "options": [
+        {
+          "label": "Let's take a short break!",
+          "sub": "Chill nhẹ nhàng: Tụi mình nghỉ chân uống nước một chút đi!",
+          "speak_en": "Let's take a short break!",
+          "set_flag": {
+            "hangmua_pace": "break"
+          },
+          "next": "b08a_nam_break"
+        },
+        {
+          "label": "Keep going, we're almost there!",
+          "sub": "Tràn đầy năng lượng: Cố lên nào, mình sắp tới đỉnh rồi!",
+          "speak_en": "Keep going, we're almost there!",
+          "set_flag": {
+            "hangmua_pace": "push"
+          },
+          "next": "b08b_nam_push"
+        }
+      ]
+    },
+    {
+      "id": "b08a_nam_break",
+      "type": "dialogue",
+      "speaker": "ninhbinh_guide_nam",
+      "speaker_label": "Anh Nam · Nhiếp Ảnh Gia Leo Núi",
+      "location_badge": "Trạm Nghỉ Giữa Sườn Núi · Hang Múa",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "text_en": "Smart choice! Grab a sip of water right here and look back at the pink lotus pond!",
+      "text_vi": "{{call}} chọn quá chuẩn luôn! Uống ngụm nước ngay bậc đá này rồi quay lại ngắm đầm sen hồng rực dưới thung lũng kìa!",
+      "voice_en": "assets/audio/ep09_4/b03a_nam_break.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💧 Nghỉ Chân Ngắm Sen",
+      "next": "b09_summit_arrive"
+    },
+    {
+      "id": "b08b_nam_push",
+      "type": "dialogue",
+      "speaker": "ninhbinh_guide_nam",
+      "speaker_label": "Anh Nam · Nhiếp Ảnh Gia Leo Núi",
+      "location_badge": "Gần Đỉnh Rồng Đá · Hang Múa",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_stairs.webp?v=12.0.2",
+      "text_en": "Love that energy! Just fifty more steps and the stone dragon peak is right ahead!",
+      "text_vi": "Anh mê tinh thần của {{call}} quá! Chỉ còn đúng 50 bậc nữa là chạm đỉnh rồng đá ngay phía trước rồi!",
+      "voice_en": "assets/audio/ep09_4/b03b_nam_push.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🔥 Còn 50 Bậc Nữa!",
+      "next": "b09_summit_arrive"
+    },
+    {
+      "id": "b09_summit_arrive",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Đỉnh Rồng Đá Hang Múa · Hoàng Hôn Tam Cốc",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+      "text_en": "Whoa, we made it! Look at the golden river winding through the mountains! Hey Nam, got your camera ready?",
+      "text_vi": "Oa, lên tới đỉnh rồi {{call}} ơi! Nhìn dòng sông vàng uốn lượn giữa những ngọn núi kìa! Anh Nam ơi, máy ảnh sẵn sàng chưa ạ?",
+      "voice_en": "assets/audio/ep09_4/b02_kenji_summit.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🐉 Chạm Đỉnh Hang Múa!",
+      "next": "b10_choice_photo"
+    },
+    {
+      "id": "b10_choice_photo",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Đỉnh Rồng Đá Hang Múa · Hoàng Hôn Tam Cốc",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+      "prompt": "Nắng hoàng hôn đang đẹp nhất trong ngày! {{call}} cùng Kenji và Bé Dofyn nhờ Anh Nam chụp giúp một tấm ảnh kỷ niệm nhé:",
+      "options": [
+        {
+          "label": "Can you take a photo for us?",
+          "sub": "Anh chụp giúp tụi mình một tấm ảnh được không ạ?",
+          "speak_en": "Can you take a photo for us?",
+          "correct": true,
+          "next": "b11_nam_photo"
+        },
+        {
+          "label": "How many steps to the top?",
+          "sub": "Còn bao nhiêu bậc thang nữa mới lên tới đỉnh ạ?",
+          "speak_en": "How many steps to the top?",
+          "correct": false,
+          "wrong_msg": "Tụi mình đã đứng ngay trên đỉnh rồng đá rồi mà {{call}}! Nhờ Anh Nam chụp ảnh ('Can you take a photo for us?') đi nào!"
+        }
+      ]
+    },
+    {
+      "id": "b11_nam_photo",
+      "type": "dialogue",
+      "speaker": "ninhbinh_guide_nam",
+      "speaker_label": "Anh Nam · Nhiếp Ảnh Gia Leo Núi",
+      "location_badge": "Đỉnh Rồng Đá Hang Múa · Hoàng Hôn Tam Cốc",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+      "text_en": "Of course! Squeeze in tight with little Dofyn! Three, two, one, smile! Got it!",
+      "text_vi": "Tất nhiên rồi {{call}}! Xích sát vào với Kenji và Bé Dofyn nào — 3, 2, 1, cười tươi lên! Tách — bắt trọn hoàng hôn siêu đẹp luôn!",
+      "voice_en": "assets/audio/ep09_4/b04_nam_photo.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Tách! Ảnh Cực Phẩm!",
+      "next": "b12_dofyn_sunset"
+    },
+    {
+      "id": "b12_dofyn_sunset",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Ngắm Mặt Trời Lặn",
+      "location_badge": "Đỉnh Rồng Đá Hang Múa · Hoàng Hôn Tam Cốc",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+      "text_vi": "Bé Dofyn chỉ ngón tay bé xíu vào vầng mặt trời cam rực đang chìm dần sau dãy núi đá vôi, mắt tròn xoe thích thú: \"Oa, mặt trời giống quả cam khổng lồ quá {{call}} ơi! Mình nói câu chốt thật chill cùng chú Kenji đi!\"",
+      "puppet_fx": "happy_bounce",
+      "next": "b13_choice_sunset"
+    },
+    {
+      "id": "b13_choice_sunset",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Đỉnh Rồng Đá Hang Múa · Hoàng Hôn Tam Cốc",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+      "prompt": "Gió chiều thổi mát rượi trên đỉnh Hang Múa! {{call}} cảm thán rằng hoàng hôn này xứng đáng với từng bước leo nhé:",
+      "options": [
+        {
+          "label": "This sunset is worth every step!",
+          "sub": "Hoàng hôn này xứng đáng từng bước leo luôn!",
+          "speak_en": "This sunset is worth every step!",
+          "correct": true,
+          "next": "b14_kenji_closing"
+        },
+        {
+          "label": "Let's take a short break!",
+          "sub": "Tụi mình nghỉ chân một chút đi!",
+          "speak_en": "Let's take a short break!",
+          "correct": false,
+          "wrong_msg": "Mình đã đứng ngắm hoàng hôn trên đỉnh rồi — {{call}} chọn câu khen hoàng hôn xứng đáng từng bước leo ('This sunset is worth every step!') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b14_kenji_closing",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành Season 3",
+      "location_badge": "Đỉnh Rồng Đá Hang Múa · Hoàng Hôn Tam Cốc",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+      "text_en": "You said it! Every single step was worth it. Ready for our next adventure in Da Nang?",
+      "text_vi": "{{call}} nói quá chuẩn luôn! Từng bước chân đều xứng đáng. Sẵn sàng cho hành trình tiếp theo ở Đà Nẵng chưa nào?",
+      "voice_en": "assets/audio/ep09_4/b03_kenji_closing.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Hoàn Thành Ninh Bình!",
+      "next": "b15_stamp"
+    },
+    {
+      "id": "b15_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chinh Phục Hang Múa!",
+      "location_badge": "Hoàn Thành Bài 9.4 · Đỉnh Hang Múa Hoàng Hôn",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_hangmua_sunset.webp?v=12.0.2",
+      "text_vi": "Tuyệt vời quá {{call}} ơi! {{call}} đã hoàn thành trọn vẹn 4/4 bài của Chặng 9 · Ninh Bình rồi! Từ nhận phòng homestay, chèo đò Tràng An, ăn cơm cháy tới săn hoàng hôn đỉnh Hang Múa — tiếng Anh thực chiến của {{call}} lên trình thấy rõ luôn!",
+      "grammar_tip": "Bộ câu leo núi & săn ảnh: 'How many steps to the top?' (Hỏi số bậc) · 'Let's take a short break!' / 'Keep going, we're almost there!' (Nghỉ chân / Cổ vũ) · 'Can you take a photo for us?' (Nhờ chụp ảnh) · 'This sunset is worth every step!' (Khen cảnh bõ công leo).",
+      "set_flag": {
+        "completed_ep09_4_ninhbinh_hangmua": true
+      }
+    }
+  ]
+}

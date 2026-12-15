@@ -1,0 +1,305 @@
+{
+  "id": "ep03_hoian",
+  "city": "Phố Cổ Hội An",
+  "title": "Đêm Đèn Lồng",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_hoian_lantern_street.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hoian_lantern_street.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hoian_bridge_night.webp?v=12.0.2",
+    "assets/images/npcs/lantern_lan.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What time should we meet?",
+      "phonetic": "Quót tai-m sút qui mít?",
+      "vi": "Mấy giờ mình gặp nhau nhỉ?",
+      "tip": "'What time' = mấy giờ; 'should we...' = chúng mình nên... không? Rất tự nhiên khi rủ bạn hẹn giờ!"
+    },
+    {
+      "en": "Let's meet at seven o'clock.",
+      "phonetic": "Lét-x mít ẹt xé-vần ơ-clóc.",
+      "vi": "Mình gặp nhau lúc bảy giờ nhé.",
+      "tip": "Dùng 'at' trước giờ đúng (at seven o'clock = lúc 7 giờ đúng). Đừng quên bật âm 't' ở 'meet'!"
+    },
+    {
+      "en": "Would you like to try this?",
+      "phonetic": "Quút diu lai-k tu trai đít-x?",
+      "vi": "Bạn có muốn thử cái này không?",
+      "tip": "'Would you like to...' là cách mời siêu lịch sự và ấm áp — dùng khi mời đồ ăn, trà hoặc trải nghiệm mới."
+    },
+    {
+      "en": "The lanterns look so magical!",
+      "phonetic": "Đơ len-tầnz lúc xâu mé-gi-cồ!",
+      "vi": "Đèn lồng trông huyền ảo quá đi!",
+      "tip": "'Lantern' = đèn lồng; 'look so magical' = trông thật kỳ diệu / lung linh như cổ tích."
+    },
+    {
+      "en": "I'd love to, thank you!",
+      "phonetic": "Ai-đ lấp tu, thenh kiu!",
+      "vi": "Mình rất thích, cảm ơn bạn nhé!",
+      "tip": "'I'd love to' (= I would love to) là câu nhận lời mời hào hứng và lịch sự hơn hẳn chỉ nói 'Yes'."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi hẹn giờ gặp nhau:",
+      "target_en": "What time should we meet?",
+      "options": [
+        {
+          "en": "What time should we meet?",
+          "vi": "Mấy giờ mình gặp nhau nhỉ?",
+          "correct": true
+        },
+        {
+          "en": "Let's meet at seven o'clock.",
+          "vi": "Mình gặp nhau lúc bảy giờ nhé.",
+          "correct": false
+        },
+        {
+          "en": "Would you like to try this?",
+          "vi": "Bạn có muốn thử cái này không?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nhận lời mời hào hứng: 'Mình rất thích, cảm ơn bạn nhé!'",
+      "target_tokens": [
+        "I'd",
+        "love",
+        "to,",
+        "thank",
+        "you!"
+      ],
+      "distractors": [
+        "meet"
+      ],
+      "translation_vi": "Mình rất thích, cảm ơn bạn nhé!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hoian_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Phố Cổ Hội An · Hoàng Hôn Lên Đèn",
+      "bg": "assets/images/backgrounds/bg_hoian_lantern_street.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} đặt chân tới Chặng 3 — Phố Cổ Hội An! Trời vừa chập tối, cả con phố tường vàng bỗng bừng sáng hàng trăm chiếc đèn lồng lụa. Kia là Cô Lan nghệ nhân đèn lồng đang mỉm cười chào đón chúng ta!",
+      "next": "b02_lan_welcome"
+    },
+    {
+      "id": "b02_lan_welcome",
+      "type": "dialogue",
+      "speaker": "lantern_lan",
+      "speaker_label": "Cô Lan · Nghệ Nhân Đèn Lồng",
+      "location_badge": "Phố Đèn Lồng Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_lantern_street.webp?v=12.0.2",
+      "text_en": "Welcome to Hoi An! The lanterns look so magical tonight, right?",
+      "text_vi": "Chào mừng {{call}} và Leo đến Hội An! Tối nay đèn lồng trông huyền ảo quá phải không?",
+      "voice_en": "assets/audio/ep03_1/b01_lan_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Đèn Lồng Lung Linh!",
+      "next": "b02b_choice_lanterns"
+    },
+    {
+      "id": "b02b_choice_lanterns",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Cô Lan vừa khen phố đèn lồng tối nay đẹp huyền ảo. {{call}} cùng Leo hưởng ứng lời cô nhé:",
+      "options": [
+        {
+          "label": "The lanterns look so magical!",
+          "sub": "Những chiếc đèn lồng trông thật huyền ảo ạ!",
+          "speak_en": "The lanterns look so magical!",
+          "correct": true,
+          "next": "b03_leo_meet"
+        },
+        {
+          "label": "Would you like to try this?",
+          "sub": "Cô có muốn thử cái này không?",
+          "speak_en": "Would you like to try this?",
+          "correct": false,
+          "wrong_msg": "Câu này dùng để mời ai đó thử món gì rồi — {{call}} chọn câu khen đèn lồng ('The lanterns look so magical!') nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_hoian_lantern_street.webp?v=12.0.2",
+      "location_badge": "Phố Đèn Lồng Hội An"
+    },
+    {
+      "id": "b03_leo_meet",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Phố Đèn Lồng Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_lantern_street.webp?v=12.0.2",
+      "text_en": "Wow, so bright and colorful! What time should we meet by the river?",
+      "text_vi": "Ồ, sáng và rực rỡ quá {{call}} ơi! Mấy giờ mình gặp nhau bên bờ sông nhỉ?",
+      "voice_en": "assets/audio/ep03_1/b02_leo_meet.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_choice_time"
+    },
+    {
+      "id": "b04_choice_time",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} trả lời Leo & Cô Lan",
+      "location_badge": "Phố Đèn Lồng Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_lantern_street.webp?v=12.0.2",
+      "prompt": "Leo hỏi mấy giờ gặp nhau bên sông Hoài để thả hoa đăng. {{call}} hẹn lúc 7 giờ đúng nhé:",
+      "options": [
+        {
+          "label": "Let's meet at seven o'clock.",
+          "sub": "Mình gặp nhau lúc bảy giờ nhé.",
+          "speak_en": "Let's meet at seven o'clock.",
+          "correct": true,
+          "explain": "Chuẩn rồi! 'Let's meet at seven o'clock' là mẫu câu hẹn giờ chuẩn mực, rõ ràng và thân thiện.",
+          "next": "b05_lan_seven"
+        },
+        {
+          "label": "What time should we meet?",
+          "sub": "Mấy giờ mình gặp nhau nhỉ?",
+          "speak_en": "What time should we meet?",
+          "correct": false,
+          "wrong_msg": "Leo vừa hỏi câu này rồi — giờ mình cần chốt giờ gặp ('Let's meet at seven o'clock.') nhé!"
+        },
+        {
+          "label": "The lanterns look so magical!",
+          "sub": "Đèn lồng trông huyền ảo quá đi!",
+          "speak_en": "The lanterns look so magical!",
+          "correct": false,
+          "wrong_msg": "Câu này dùng để khen đèn lồng đẹp, chưa trả lời giờ hẹn với Leo nè!"
+        }
+      ]
+    },
+    {
+      "id": "b05_lan_seven",
+      "type": "dialogue",
+      "speaker": "lantern_lan",
+      "speaker_label": "Cô Lan · Nghệ Nhân Đèn Lồng",
+      "location_badge": "Chùa Cầu · Đêm Hoa Đăng Sông Hoài",
+      "bg": "assets/images/backgrounds/bg_hoian_bridge_night.webp?v=12.0.2",
+      "text_en": "Let's meet at seven o'clock near the old bridge. We can release flower lanterns!",
+      "text_vi": "Mình gặp nhau lúc bảy giờ gần Chùa Cầu nhé. Chúng ta có thể thả đèn hoa đăng!",
+      "voice_en": "assets/audio/ep03_1/b03_lan_seven.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏮 Thả Hoa Đăng Sông Hoài!",
+      "next": "b06_lan_try"
+    },
+    {
+      "id": "b06_lan_try",
+      "type": "dialogue",
+      "speaker": "lantern_lan",
+      "speaker_label": "Cô Lan · Nghệ Nhân Đèn Lồng",
+      "location_badge": "Chùa Cầu · Đêm Hoa Đăng Sông Hoài",
+      "bg": "assets/images/backgrounds/bg_hoian_bridge_night.webp?v=12.0.2",
+      "text_en": "Before we go, would you like to try this sweet lotus tea?",
+      "text_vi": "Trước khi đi, {{call}} và Leo có muốn thử tách trà sen ngọt thanh này không?",
+      "voice_en": "assets/audio/ep03_1/b04_lan_try.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_invite"
+    },
+    {
+      "id": "b07_choice_invite",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} đáp lời mời của Cô Lan",
+      "location_badge": "Chùa Cầu · Đêm Hoa Đăng Sông Hoài",
+      "bg": "assets/images/backgrounds/bg_hoian_bridge_night.webp?v=12.0.2",
+      "prompt": "Cô Lan nhiệt tình mời thử trà sen Hội An. {{call}} nhận lời thật vui vẻ và lịch sự nào:",
+      "options": [
+        {
+          "label": "I'd love to, thank you!",
+          "sub": "Mình rất thích, cảm ơn cô ạ!",
+          "speak_en": "I'd love to, thank you!",
+          "correct": true,
+          "explain": "Tuyệt vời! 'I'd love to, thank you!' là cách nhận lời mời ấm áp nhất trong tiếng Anh giao tiếp.",
+          "next": "b08_leo_love"
+        },
+        {
+          "label": "Would you like to try this?",
+          "sub": "Cô có muốn thử cái này không?",
+          "speak_en": "Would you like to try this?",
+          "correct": false,
+          "wrong_msg": "Câu này là để mình đi mời người khác — còn nhận lời mời thì dùng 'I'd love to, thank you!' nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_leo_love",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Chùa Cầu · Đêm Hoa Đăng Sông Hoài",
+      "bg": "assets/images/backgrounds/bg_hoian_bridge_night.webp?v=12.0.2",
+      "text_en": "I'd love to, thank you! Hoi An feels like a warm dream.",
+      "text_vi": "Mình rất thích, cảm ơn cô! Đi cùng {{call}} ở Hội An cứ như một giấc mơ ấm áp vậy.",
+      "voice_en": "assets/audio/ep03_1/b05_leo_love.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌸 Chùa Cầu Rực Rỡ!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Bài 3.1 · Phố Cổ Hội An",
+      "bg": "assets/images/backgrounds/bg_hoian_bridge_night.webp?v=12.0.2",
+      "text_vi": "Xuất sắc quá {{call}} ơi! {{call}} vừa nắm trọn bộ mẫu câu hẹn giờ và mời/nhận lời mời cực lịch sự giữa đêm đèn lồng Hội An rồi đó. Cùng nhận Con Dấu Chùa Cầu mở màn Chặng 3 nào!",
+      "grammar_tip": "Mẹo nhớ nhanh: Hỏi giờ dùng 'What time should we meet?' · Chốt giờ dùng 'Let's meet at + giờ' · Mời lịch sự dùng 'Would you like to...?' và nhận lời dùng 'I'd love to, thank you!'",
+      "set_flag": {
+        "completed_ep03_hoian": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What time should we meet?",
+      "vi": "Mấy giờ mình gặp nhau nhỉ?"
+    },
+    {
+      "en": "Let's meet at seven o'clock.",
+      "vi": "Mình gặp nhau lúc bảy giờ nhé."
+    },
+    {
+      "en": "Would you like to try this?",
+      "vi": "Bạn có muốn thử cái này không?"
+    },
+    {
+      "en": "The lanterns look so magical!",
+      "vi": "Đèn lồng trông huyền ảo quá đi!"
+    },
+    {
+      "en": "I'd love to, thank you!",
+      "vi": "Mình rất thích, cảm ơn bạn nhé!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_hoian_bridge",
+    "name": "Con Dấu Chùa Cầu",
+    "subtitle": "Hoàn thành Bài 3.1 · Đêm Đèn Lồng Phố Cổ Hội An"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "lantern_lan",
+      "label": "Cô Lan"
+    }
+  ]
+}

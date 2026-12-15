@@ -1,0 +1,307 @@
+{
+  "id": "ep05_4_nhatrang_seafood",
+  "city": "Nha Trang",
+  "title": "Gọi Hải Sản Tươi & Xin Khăn Giấy",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_nhatrang_seafood_grill.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/seafood_chef_hung.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What seafood is fresh today?",
+      "phonetic": "Quót xi-fu-đ iz frésh tơ-đây?",
+      "vi": "Hôm nay có hải sản gì tươi nhất ạ?",
+      "tip": "'Seafood' = hải sản (danh từ không đếm được, không thêm 's'); câu hỏi tủ khi đi quán hải sản!"
+    },
+    {
+      "en": "Can we have grilled shrimp, please?",
+      "phonetic": "Ken wi he-v gril-đ sh-rim-p, pli-z?",
+      "vi": "Cho tụi mình một đĩa tôm nướng nhé.",
+      "tip": "'Grilled' = nướng trên than/vỉ; đổi 'shrimp' thành 'fish' hay 'squid' (mực) là gọi được mọi món nướng!"
+    },
+    {
+      "en": "Please make it not too spicy.",
+      "phonetic": "Pli-z mây-k ít nót tu x-pai-xi.",
+      "vi": "Làm ơn nấu đừng cay quá nhé ạ.",
+      "tip": "Câu cực hữu ích khi đi ăn cùng trẻ nhỏ hoặc người không ăn được cay — ngắn gọn và lịch sự."
+    },
+    {
+      "en": "Could we get some napkins, please?",
+      "phonetic": "Cút wi gét xăm nép-kìn-z, pli-z?",
+      "vi": "Cho tụi mình xin thêm ít khăn giấy với ạ?",
+      "tip": "'Napkins' = khăn giấy ăn trên bàn; ăn hải sản bóc vỏ lúc nào cũng cần câu này!"
+    },
+    {
+      "en": "Can we have the bill, please?",
+      "phonetic": "Ken wi he-v đơ biu, pli-z?",
+      "vi": "Cho tụi mình tính tiền nhé ạ.",
+      "tip": "'The bill' (Anh-Anh & phổ biến ở châu Á/Úc) hoặc 'the check' (Anh-Mỹ) đều có nghĩa là hóa đơn tính tiền."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu xin thêm khăn giấy trên bàn ăn:",
+      "target_en": "Could we get some napkins, please?",
+      "options": [
+        {
+          "en": "Could we get some napkins, please?",
+          "vi": "Cho tụi mình xin thêm ít khăn giấy với ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can we have the bill, please?",
+          "vi": "Cho tụi mình tính tiền nhé ạ.",
+          "correct": false
+        },
+        {
+          "en": "Can we have grilled shrimp, please?",
+          "vi": "Cho tụi mình một đĩa tôm nướng nhé.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để dặn đầu bếp đừng nấu cay quá: 'Làm ơn nấu đừng cay quá nhé ạ.'",
+      "target_tokens": [
+        "Please",
+        "make",
+        "it",
+        "not",
+        "too",
+        "spicy."
+      ],
+      "distractors": [
+        "bill"
+      ],
+      "translation_vi": "Làm ơn nấu đừng cay quá nhé ạ."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_seafood_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Bờ Kè Hải Sản Nha Trang",
+      "location_badge": "Season 2 · Bờ Kè Hải Sản, Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+      "text_vi": "Lặn biển ở Hòn Mun xong bụng đói cồn cào rồi! Chiều hoàng hôn gió mát rượi, {{call}}, Mia và Bé Dofyn ghé quán hải sản Bờ Kè của Chú Hùng bên vịnh Nha Trang. Mùi tôm nướng, sò điệp mỡ hành thơm nức cả một góc biển!",
+      "next": "b02_hung_welcome"
+    },
+    {
+      "id": "b02_hung_welcome",
+      "type": "dialogue",
+      "speaker": "seafood_chef_hung",
+      "speaker_label": "Chú Hùng · Bếp Nướng Bờ Kè Nha Trang",
+      "location_badge": "Quán Hải Sản Bờ Kè · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+      "text_en": "Good evening! Welcome to Nha Trang Seafood Street. What would you like to eat tonight?",
+      "text_vi": "Chào buổi tối {{call}} và Mia tới Phố Hải Sản Nha Trang! Hai cháu muốn thưởng thức món gì nào?",
+      "voice_en": "assets/audio/ep05_4/b01_hung_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🦐 Hải Sản Tươi Rói!",
+      "next": "b02b_choice_order_seafood"
+    },
+    {
+      "id": "b02b_choice_order_seafood",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} mở lời gọi hải sản cùng Mia",
+      "location_badge": "Phố Hải Sản Đêm · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+      "prompt": "Hải sản tươi rói thơm nức mũi! {{call}} chọn cách mở lời với Chú Hùng theo gu của bạn (cả 2 đều đúng):",
+      "options": [
+        {
+          "label": "What seafood is fresh today?",
+          "sub": "Hôm nay quán có hải sản gì tươi nhất ạ?",
+          "speak_en": "What seafood is fresh today?",
+          "correct": true,
+          "next": "b03_mia_fresh"
+        },
+        {
+          "label": "Can we have grilled shrimp, please?",
+          "sub": "Cho tụi cháu gọi món tôm nướng nhé ạ?",
+          "speak_en": "Can we have grilled shrimp, please?",
+          "correct": true,
+          "next": "b03_mia_fresh"
+        }
+      ]
+    },
+    {
+      "id": "b03_mia_fresh",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Nướng Hải Sản · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_grill.webp?v=12.0.2",
+      "text_en": "It smells amazing! What seafood is fresh today? Can we have grilled shrimp, please?",
+      "text_vi": "Thơm nức mũi luôn! Hôm nay có hải sản gì tươi nhất chú ơi? Cho tụi con một đĩa tôm nướng nhé!",
+      "voice_en": "assets/audio/ep05_4/b02_mia_fresh.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🔥 Tôm Nướng Thơm Quá!",
+      "next": "b04_hung_spicy"
+    },
+    {
+      "id": "b04_hung_spicy",
+      "type": "dialogue",
+      "speaker": "seafood_chef_hung",
+      "speaker_label": "Chú Hùng · Bếp Nướng Bờ Kè Nha Trang",
+      "location_badge": "Quầy Nướng Hải Sản · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_grill.webp?v=12.0.2",
+      "text_en": "Our sea shrimp and scallops were just caught! Would you like them with chili sauce?",
+      "text_vi": "Tôm biển với sò điệp nhà chú vừa đánh bắt lên tươi rói luôn! {{call}} và Mia ăn cay được không nhỉ?",
+      "voice_en": "assets/audio/ep05_4/b03_hung_spicy.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_spicy"
+    },
+    {
+      "id": "b05_choice_spicy",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} dặn đừng làm cay quá",
+      "location_badge": "Quầy Nướng Hải Sản · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_grill.webp?v=12.0.2",
+      "prompt": "Mia không ăn được cay nhiều lắm! {{call}} dặn Chú Hùng làm đừng cay quá nhé:",
+      "options": [
+        {
+          "label": "Please make it not too spicy.",
+          "sub": "Làm ơn nấu đừng cay quá nhé ạ.",
+          "speak_en": "Please make it not too spicy.",
+          "correct": true,
+          "explain": "Chuẩn xác và lịch sự! Câu này dùng ở mọi quán ăn châu Á lẫn quán Tây đều cực kỳ tự nhiên.",
+          "next": "b06_mia_napkins"
+        },
+        {
+          "label": "Can we have the bill, please?",
+          "sub": "Cho tụi mình tính tiền nhé ạ.",
+          "speak_en": "Can we have the bill, please?",
+          "correct": false,
+          "wrong_msg": "Mình mới đang gọi món, chưa ăn xong đâu — dặn chú đừng làm cay quá trước nhé!"
+        },
+        {
+          "label": "What seafood is fresh today?",
+          "sub": "Hôm nay có hải sản gì tươi nhất ạ?",
+          "speak_en": "What seafood is fresh today?",
+          "correct": false,
+          "wrong_msg": "Chú Hùng vừa giới thiệu tôm với sò điệp rồi — giờ dặn chú đừng làm cay quá nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_mia_napkins",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quán Hải Sản Bờ Kè · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+      "text_en": "Please make it not too spicy. Oh, and could we get some napkins, please?",
+      "text_vi": "Chú làm đừng cay quá nhé ạ. À, cho tụi con xin thêm ít khăn giấy với ạ!",
+      "voice_en": "assets/audio/ep05_4/b04_mia_napkins.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_bill"
+    },
+    {
+      "id": "b07_choice_bill",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} gọi tính tiền bữa tối",
+      "location_badge": "Quán Hải Sản Bờ Kè · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+      "prompt": "Tôm nướng giòn ngọt, sò điệp béo ngậy — cả nhóm ăn no căng bụng! {{call}} gọi Chú Hùng tính tiền nhé:",
+      "options": [
+        {
+          "label": "Can we have the bill, please?",
+          "sub": "Cho tụi mình tính tiền nhé ạ.",
+          "speak_en": "Can we have the bill, please?",
+          "correct": true,
+          "explain": "Chuẩn 100%! Chỉ cần mỉm cười, giơ nhẹ tay và nói câu này ở bất kỳ nhà hàng nào.",
+          "next": "b08_mia_bill"
+        },
+        {
+          "label": "Could we get some napkins, please?",
+          "sub": "Cho tụi mình xin thêm ít khăn giấy với ạ?",
+          "speak_en": "Could we get some napkins, please?",
+          "correct": false,
+          "wrong_msg": "Mình đã ăn xong bữa tối rồi — chọn câu gọi tính tiền ('the bill') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_bill",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quán Hải Sản Bờ Kè · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+      "text_en": "That was the best dinner ever! Can we have the bill, please?",
+      "text_vi": "Đó là bữa tối ngon nhất từ trước tới giờ luôn! Cho tụi con tính tiền nhé chú ơi!",
+      "voice_en": "assets/audio/ep05_4/b05_mia_bill.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "⭐ Bữa Tối Điểm 10!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Chặng 5",
+      "location_badge": "Hoàn Thành Bài 5.4 · Bờ Kè Hải Sản",
+      "bg": "assets/images/backgrounds/bg_nhatrang_seafood_boke.webp?v=12.0.2",
+      "text_vi": "Xuất sắc {{call}} ơi! Tụi mình đã hoàn thành trọn vẹn 4 bài ở Nha Trang! Nhận Con Dấu Hải Sản rồi ghé ngay ★ Góc Ôn Bài Biển Nha Trang để ôn tập trọn bộ câu thực chiến và rinh Con Dấu Sóng Xanh trước khi lên cao nguyên Đà Lạt nhé!",
+      "grammar_tip": "Combo nhà hàng hải sản thực chiến: 'What seafood is fresh today?' · 'not too spicy' · 'some napkins, please' · 'Can we have the bill, please?'",
+      "set_flag": {
+        "completed_ep05_4_nhatrang_seafood": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What seafood is fresh today?",
+      "vi": "Hôm nay có hải sản gì tươi nhất ạ?"
+    },
+    {
+      "en": "Can we have grilled shrimp, please?",
+      "vi": "Cho tụi mình một đĩa tôm nướng nhé."
+    },
+    {
+      "en": "Please make it not too spicy.",
+      "vi": "Làm ơn nấu đừng cay quá nhé ạ."
+    },
+    {
+      "en": "Could we get some napkins, please?",
+      "vi": "Cho tụi mình xin thêm ít khăn giấy với ạ?"
+    },
+    {
+      "en": "Can we have the bill, please?",
+      "vi": "Cho tụi mình tính tiền nhé ạ."
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_nhatrang_seafood",
+    "name": "Con Dấu Hải Sản",
+    "subtitle": "Season 2 · Bài 5.4 Bờ Kè Hải Sản Nha Trang"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "seafood_chef_hung",
+      "label": "Chú Hùng"
+    }
+  ]
+}

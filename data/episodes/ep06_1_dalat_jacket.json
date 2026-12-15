@@ -1,0 +1,309 @@
+{
+  "id": "ep06_1_dalat_jacket",
+  "city": "Đà Lạt",
+  "title": "Trời Trở Lạnh & Mua Áo Khoác",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_dalat_sweater_stall.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/dalat_stall_lan.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "It is so chilly tonight!",
+      "phonetic": "Ít iz xâu chí-li tơ-nai-t!",
+      "vi": "Tối nay trời se lạnh quá đi!",
+      "tip": "'Chilly' = se lạnh, mát lạnh kiểu Đà Lạt buổi tối (nhẹ hơn 'freezing' = lạnh cóng)."
+    },
+    {
+      "en": "I need a warm jacket.",
+      "phonetic": "Ai ni-đ ơ quo-m chék-kịt.",
+      "vi": "Mình cần mua một chiếc áo khoác ấm.",
+      "tip": "'Warm jacket' = áo khoác ấm; nói ngắn gọn 'I need...' cực hữu ích khi đi mua sắm."
+    },
+    {
+      "en": "Can I try this one on?",
+      "phonetic": "Ken ai trai đít quăn on?",
+      "vi": "Mình có thể mặc thử cái này không ạ?",
+      "tip": "'Try ... on' = mặc thử / đeo thử quần áo, giày dép, mũ nón trước khi mua."
+    },
+    {
+      "en": "Do you have this in medium?",
+      "phonetic": "Đu iu he-v đít in mí-đi-ầm?",
+      "vi": "Cô có mẫu này cỡ vừa (size M) không ạ?",
+      "tip": "Chỉ cần thay 'medium' (M) bằng 'small' (S) hoặc 'large' (L) là hỏi được mọi cỡ đồ!"
+    },
+    {
+      "en": "This scarf feels so soft and warm!",
+      "phonetic": "Đít x-ca-f fiu-z xâu xó-ft en quo-m!",
+      "vi": "Chiếc khăn choàng này sờ mềm và ấm quá!",
+      "tip": "'Feels + tính từ' = sờ vào / mặc vào thấy có cảm giác thế nào (soft = mềm, warm = ấm)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi mặc thử áo khoác:",
+      "target_en": "Can I try this one on?",
+      "options": [
+        {
+          "en": "Can I try this one on?",
+          "vi": "Mình có thể mặc thử cái này không ạ?",
+          "correct": true
+        },
+        {
+          "en": "Do you have this in medium?",
+          "vi": "Cô có mẫu này cỡ vừa (size M) không ạ?",
+          "correct": false
+        },
+        {
+          "en": "I need a warm jacket.",
+          "vi": "Mình cần mua một chiếc áo khoác ấm.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi xem shop có cỡ vừa (size M) không: 'Cô có mẫu này cỡ vừa không ạ?'",
+      "target_tokens": [
+        "Do",
+        "you",
+        "have",
+        "this",
+        "in",
+        "medium?"
+      ],
+      "distractors": [
+        "chilly"
+      ],
+      "translation_vi": "Cô có mẫu này cỡ vừa (size M) không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_dalat_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 6 Đà Lạt",
+      "location_badge": "Season 2 · Chợ Đêm Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+      "text_vi": "Tạm biệt nắng biển Nha Trang, tụi mình vừa lên tới cao nguyên Đà Lạt mờ sương! Trời vừa sụp tối là gió lạnh ùa về — Mia vẫn đang mặc áo mỏng nên run cầm cập luôn. Ghé quầy áo len ấm áp của Cô Lan giữa Chợ Đêm Đà Lạt mua áo khoác và khăn choàng ngay thôi {{call}} ơi!",
+      "next": "b02_mia_chilly"
+    },
+    {
+      "id": "b02_mia_chilly",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Chợ Đêm Đà Lạt · Sương Mù",
+      "bg": "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+      "text_en": "Brrr! It is so chilly tonight in Da Lat! I really need a warm jacket.",
+      "text_vi": "Brrr! {{call}} ơi, tối nay ở Đà Lạt lạnh quá trời! Mình cần mua ngay một chiếc áo khoác ấm thôi!",
+      "voice_en": "assets/audio/ep06_1/b01_mia_chilly.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "❄️ Đà Lạt Se Lạnh Quá!",
+      "next": "b03_lan_welcome"
+    },
+    {
+      "id": "b03_lan_welcome",
+      "type": "dialogue",
+      "speaker": "dalat_stall_lan",
+      "speaker_label": "Cô Lan · Quầy Áo Len Chợ Đêm",
+      "location_badge": "Quầy Áo Len & Khăn Choàng · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_sweater_stall.webp?v=12.0.2",
+      "text_en": "Welcome to Da Lat Night Market! We have cozy jackets and soft wool scarves right here.",
+      "text_vi": "Chào {{call}} và Mia tới Chợ Đêm Đà Lạt! Sạp cô có đủ áo khoác ấm và khăn len mềm mịn lắm nè.",
+      "voice_en": "assets/audio/ep06_1/b02_lan_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🧣 Áo Len & Khăn Ấm!",
+      "next": "b03b_choice_jacket_need"
+    },
+    {
+      "id": "b03b_choice_jacket_need",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} trò chuyện cùng Cô Lan & Mia",
+      "location_badge": "Chợ Đêm Đà Lạt · Sạp Áo Ấm",
+      "bg": "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+      "prompt": "Gió đêm Đà Lạt se lạnh quá! {{call}} chọn câu đáp lại Cô Lan theo ý mình (cả 2 đều tự nhiên):",
+      "options": [
+        {
+          "label": "I need a warm jacket.",
+          "sub": "Cháu cần tìm một chiếc áo khoác ấm ạ.",
+          "speak_en": "I need a warm jacket.",
+          "correct": true,
+          "next": "b04_mia_tryon"
+        },
+        {
+          "label": "Can I try this one on?",
+          "sub": "Cháu mặc thử chiếc áo này được không ạ?",
+          "speak_en": "Can I try this one on?",
+          "correct": true,
+          "next": "b04_mia_tryon"
+        }
+      ]
+    },
+    {
+      "id": "b04_mia_tryon",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Áo Len & Khăn Choàng · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_sweater_stall.webp?v=12.0.2",
+      "text_en": "Ooh, I love this cream jacket! Can I try this one on, please?",
+      "text_vi": "Ôi, mình mê chiếc áo khoác màu kem này quá! Cô cho con mặc thử cái này được không ạ?",
+      "voice_en": "assets/audio/ep06_1/b03_mia_tryon.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_medium"
+    },
+    {
+      "id": "b05_choice_medium",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi cỡ áo vừa (size M)",
+      "location_badge": "Quầy Áo Len & Khăn Choàng · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_sweater_stall.webp?v=12.0.2",
+      "prompt": "Chiếc áo treo ngoài sào hơi nhỏ — {{call}} giúp Mia hỏi Cô Lan xem có mẫu này cỡ vừa (size M) không nhé:",
+      "options": [
+        {
+          "label": "Do you have this in medium?",
+          "sub": "Cô có mẫu này cỡ vừa (size M) không ạ?",
+          "speak_en": "Do you have this in medium?",
+          "correct": true,
+          "explain": "Chuẩn không cần chỉnh! Cứ nhớ công thức 'Do you have this in + small / medium / large?' là đi mua sắm ở đâu cũng tự tin.",
+          "next": "b06_lan_medium"
+        },
+        {
+          "label": "It is so chilly tonight!",
+          "sub": "Tối nay trời se lạnh quá đi!",
+          "speak_en": "It is so chilly tonight!",
+          "correct": false,
+          "wrong_msg": "Mình đang cần hỏi cỡ áo vừa ('medium') — chọn lại câu hỏi size nhé!"
+        },
+        {
+          "label": "This scarf feels so soft and warm!",
+          "sub": "Chiếc khăn choàng này sờ mềm và ấm quá!",
+          "speak_en": "This scarf feels so soft and warm!",
+          "correct": false,
+          "wrong_msg": "Mình chưa thử khăn choàng đâu — hỏi Cô Lan xem có áo cỡ vừa (medium) trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_lan_medium",
+      "type": "dialogue",
+      "speaker": "dalat_stall_lan",
+      "speaker_label": "Cô Lan · Quầy Áo Len Chợ Đêm",
+      "location_badge": "Quầy Áo Len & Khăn Choàng · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_sweater_stall.webp?v=12.0.2",
+      "text_en": "Of course! Here is a medium size, and try this plaid scarf too.",
+      "text_vi": "Có chứ con! Đây là cỡ vừa nè, con quàng thử thêm chiếc khăn sọc caro này cho ấm cổ nhé.",
+      "voice_en": "assets/audio/ep06_1/b04_lan_medium.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_warm"
+    },
+    {
+      "id": "b07_choice_warm",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} khen khăn choàng mềm và ấm",
+      "location_badge": "Quầy Áo Len & Khăn Choàng · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_sweater_stall.webp?v=12.0.2",
+      "prompt": "Vừa quàng chiếc khăn len Đà Lạt lên cổ là thấy ấm sực ngay! {{call}} khen chiếc khăn mềm và ấm cùng Mia nào:",
+      "options": [
+        {
+          "label": "This scarf feels so soft and warm!",
+          "sub": "Chiếc khăn choàng này sờ mềm và ấm quá!",
+          "speak_en": "This scarf feels so soft and warm!",
+          "correct": true,
+          "explain": "Rất tự nhiên! 'Feels so soft and warm' mô tả cực chuẩn cảm giác mặc đồ len ngày lạnh.",
+          "next": "b08_mia_warm"
+        },
+        {
+          "label": "Can I try this one on?",
+          "sub": "Mình có thể mặc thử cái này không ạ?",
+          "speak_en": "Can I try this one on?",
+          "correct": false,
+          "wrong_msg": "Mình đã quàng thử khăn xong rồi — chọn câu khen khăn sờ mềm và ấm nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_warm",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Chợ Đêm Đà Lạt · Sương Mù",
+      "bg": "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+      "text_en": "Whoa, this scarf feels so soft and warm! We are ready for Da Lat!",
+      "text_vi": "Ôi, chiếc khăn choàng này mềm và ấm quá trời! Tụi mình sẵn sàng khám phá Đà Lạt rồi!",
+      "voice_en": "assets/audio/ep06_1/b05_mia_warm.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Ấm Áp Lên Đường!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Đà Lạt",
+      "location_badge": "Hoàn Thành Bài 6.1 · Chợ Đêm Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_night_market.webp?v=12.0.2",
+      "text_vi": "Quá xịn {{call}} ơi! Trời lạnh, mua áo khoác, xin mặc thử, hỏi size M — toàn câu đi shop quần áo thực chiến 100%! Nhận Con Dấu Sương Mù và mở ngay Bộ Khăn Choàng Len Đà Lạt vẽ riêng cho cả {{call}} lẫn Bé Dofyn trong Tủ Đồ nhé!",
+      "grammar_tip": "Combo mua quần áo thực chiến: 'It is so chilly' · 'Can I try this one on?' · 'Do you have this in small / medium / large?'",
+      "set_flag": {
+        "completed_ep06_1_dalat_jacket": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "It is so chilly tonight!",
+      "vi": "Tối nay trời se lạnh quá đi!"
+    },
+    {
+      "en": "I need a warm jacket.",
+      "vi": "Mình cần mua một chiếc áo khoác ấm."
+    },
+    {
+      "en": "Can I try this one on?",
+      "vi": "Mình có thể mặc thử cái này không ạ?"
+    },
+    {
+      "en": "Do you have this in medium?",
+      "vi": "Cô có mẫu này cỡ vừa (size M) không ạ?"
+    },
+    {
+      "en": "This scarf feels so soft and warm!",
+      "vi": "Chiếc khăn choàng này sờ mềm và ấm quá!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_dalat_mist",
+    "name": "Con Dấu Sương Mù",
+    "subtitle": "Season 2 · Bài 6.1 Chợ Đêm Đà Lạt"
+  },
+  "reward_items": [
+    "outfit_dalat_scarf"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "dalat_stall_lan",
+      "label": "Cô Lan"
+    }
+  ]
+}

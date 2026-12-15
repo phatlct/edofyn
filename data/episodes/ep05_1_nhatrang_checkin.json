@@ -1,0 +1,299 @@
+{
+  "id": "ep05_1_nhatrang_checkin",
+  "city": "Nha Trang",
+  "title": "Đón Mia & Nhận Phòng Khách Sạn",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_nhatrang_ocean_balcony.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/receptionist_vy.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "I have a reservation under Mia.",
+      "phonetic": "Ai he-v ơ re-zơ-vây-sần ăn-đơ Mi-a.",
+      "vi": "Mình có đặt phòng trước dưới tên Mia.",
+      "tip": "'Reservation under + tên' dùng được ở cả khách sạn lẫn nhà hàng — siêu gọn và chuẩn bản xứ!"
+    },
+    {
+      "en": "Can we check in early, please?",
+      "phonetic": "Ken wi chék in ơ-li, pli-z?",
+      "vi": "Chúng mình có thể nhận phòng sớm được không ạ?",
+      "tip": "'Check in' = nhận phòng, 'check out' = trả phòng; thêm 'early' khi bạn tới sớm hơn giờ quy định."
+    },
+    {
+      "en": "What is the Wi-Fi password here?",
+      "phonetic": "Quót iz đơ Quai-fai pát-x-quơđ hia?",
+      "vi": "Mật khẩu Wi-Fi ở đây là gì vậy ạ?",
+      "tip": "Câu sống còn khi đi du lịch, quán cà phê hay khách sạn — nhớ đọc 'password' là PÁT-x-quơđ nhé!"
+    },
+    {
+      "en": "What time is breakfast served?",
+      "phonetic": "Quót tai-m iz brék-fớt xơ-vđ?",
+      "vi": "Bữa sáng phục vụ lúc mấy giờ ạ?",
+      "tip": "Câu hỏi cực lịch sự ở quầy lễ tân khách sạn để không bị lỡ bữa sáng buffet."
+    },
+    {
+      "en": "Our room has an amazing ocean view!",
+      "phonetic": "Ao-ơ rum hez ần ơ-mây-zing âu-sần viu!",
+      "vi": "Phòng của tụi mình có góc nhìn ra biển tuyệt quá!",
+      "tip": "'Ocean view' = hướng nhìn ra biển (còn 'city view' = nhìn ra thành phố, 'mountain view' = nhìn ra núi)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi mật khẩu Wi-Fi ở khách sạn:",
+      "target_en": "What is the Wi-Fi password here?",
+      "options": [
+        {
+          "en": "What is the Wi-Fi password here?",
+          "vi": "Mật khẩu Wi-Fi ở đây là gì vậy ạ?",
+          "correct": true
+        },
+        {
+          "en": "What time is breakfast served?",
+          "vi": "Bữa sáng phục vụ lúc mấy giờ ạ?",
+          "correct": false
+        },
+        {
+          "en": "Can we check in early, please?",
+          "vi": "Chúng mình có thể nhận phòng sớm được không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để xin nhận phòng sớm: 'Chúng mình có thể nhận phòng sớm được không ạ?'",
+      "target_tokens": [
+        "Can",
+        "we",
+        "check",
+        "in",
+        "early,",
+        "please?"
+      ],
+      "distractors": [
+        "view"
+      ],
+      "translation_vi": "Chúng mình có thể nhận phòng sớm được không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_s2_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khởi Hành Season 2",
+      "location_badge": "Season 2 · Khách Sạn Biển Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} tới Season 2 — Hành Trình Mùa Hè & Cao Nguyên! Lần này tụi mình đồng hành cùng Mia, cô bạn vlogger người Úc siêu vui tính vừa đáp chuyến bay tới Nha Trang. Cùng Mia ra quầy lễ tân gặp Chị Vy nhận phòng khách sạn ven biển nhé!",
+      "next": "b02_vy_welcome"
+    },
+    {
+      "id": "b02_vy_welcome",
+      "type": "dialogue",
+      "speaker": "receptionist_vy",
+      "speaker_label": "Chị Vy · Lễ Tân Khách Sạn",
+      "location_badge": "Sảnh Khách Sạn Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+      "text_en": "Welcome to Nha Trang Beach Hotel! How can I help you today?",
+      "text_vi": "Chào mừng {{call}} và Mia tới Khách sạn Biển Nha Trang! Chị có thể giúp gì cho hai bạn hôm nay nhỉ?",
+      "voice_en": "assets/audio/ep05_1/b01_vy_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌴 Chào Mừng Tới Nha Trang!",
+      "next": "b02b_choice_early"
+    },
+    {
+      "id": "b02b_choice_early",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} mở lời xin nhận phòng sớm",
+      "location_badge": "Quầy Lễ Tân · Khách Sạn Biển Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+      "prompt": "Tụi mình tới sớm hơn giờ quy định một chút! Mia quay sang nhờ {{call}} hỏi Chị Vy xem có nhận phòng sớm được không:",
+      "options": [
+        {
+          "label": "Can we check in early, please?",
+          "sub": "Tụi mình có thể nhận phòng sớm được không ạ?",
+          "speak_en": "Can we check in early, please?",
+          "correct": true,
+          "next": "b03_mia_checkin"
+        },
+        {
+          "label": "Our room has an amazing ocean view!",
+          "sub": "Phòng tụi mình có tầm nhìn ra biển tuyệt quá!",
+          "speak_en": "Our room has an amazing ocean view!",
+          "correct": false,
+          "wrong_msg": "Mình còn đang ở sảnh lễ tân chưa lên phòng — hỏi xin nhận phòng sớm ('Can we check in early, please?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b03_mia_checkin",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Sảnh Khách Sạn Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+      "text_en": "Hi there! I have a reservation under Mia. Can we check in early, please?",
+      "text_vi": "Chào chị! Em có đặt phòng trước dưới tên Mia. Tụi em có thể nhận phòng sớm được không ạ?",
+      "voice_en": "assets/audio/ep05_1/b02_mia_checkin.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "📸 Xin Chào! Mình Là Mia!",
+      "next": "b04_vy_ready"
+    },
+    {
+      "id": "b04_vy_ready",
+      "type": "dialogue",
+      "speaker": "receptionist_vy",
+      "speaker_label": "Chị Vy · Lễ Tân Khách Sạn",
+      "location_badge": "Sảnh Khách Sạn Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+      "text_en": "Yes, your room is ready! Here are your key cards, on the fifth floor.",
+      "text_vi": "Dạ được ạ, phòng của hai bạn đã sẵn sàng rồi! Đây là thẻ từ mở cửa phòng ở tầng 5 nhé.",
+      "voice_en": "assets/audio/ep05_1/b03_vy_ready.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_wifi"
+    },
+    {
+      "id": "b05_choice_wifi",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi mật khẩu Wi-Fi",
+      "location_badge": "Sảnh Khách Sạn Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+      "prompt": "Chị Vy vừa đưa thẻ phòng cho {{call}} và Mia! Chọn 1 thông tin bạn muốn hỏi thêm cho cả nhóm (cả 2 câu đều chuẩn):",
+      "options": [
+        {
+          "label": "What is the Wi-Fi password here?",
+          "sub": "Mật khẩu Wi-Fi ở đây là gì ạ?",
+          "speak_en": "What is the Wi-Fi password here?",
+          "correct": true,
+          "next": "b06_mia_wifi"
+        },
+        {
+          "label": "What time is breakfast served?",
+          "sub": "Bữa sáng phục vụ lúc mấy giờ ạ?",
+          "speak_en": "What time is breakfast served?",
+          "correct": true,
+          "next": "b06_mia_wifi"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b06_mia_wifi",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Sảnh Khách Sạn Biển · Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_hotel_lobby.webp?v=12.0.2",
+      "text_en": "Awesome, thank you! What is the Wi-Fi password here, and what time is breakfast served?",
+      "text_vi": "Tuyệt quá, cảm ơn chị! Mật khẩu Wi-Fi ở đây là gì, và bữa sáng phục vụ lúc mấy giờ vậy ạ?",
+      "voice_en": "assets/audio/ep05_1/b04_mia_wifi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_mia_view"
+    },
+    {
+      "id": "b07_mia_view",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Ban Công Hướng Biển · Tầng 5",
+      "bg": "assets/images/backgrounds/bg_nhatrang_ocean_balcony.webp?v=12.0.2",
+      "text_en": "Whoa, open the curtains! Our room has an amazing ocean view!",
+      "text_vi": "Oa {{call}} ơi, kéo rèm ra xem kìa! Phòng tụi mình nhìn thẳng ra biển xanh đẹp mê hồn luôn!",
+      "voice_en": "assets/audio/ep05_1/b05_mia_view.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌊 View Biển Nha Trang!",
+      "next": "b08_choice_view"
+    },
+    {
+      "id": "b08_choice_view",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} khen phòng view biển cùng Mia",
+      "location_badge": "Ban Công Hướng Biển · Tầng 5",
+      "bg": "assets/images/backgrounds/bg_nhatrang_ocean_balcony.webp?v=12.0.2",
+      "prompt": "Gió biển Nha Trang thổi mát rượi! {{call}} cùng Mia khen góc nhìn ra biển tuyệt đẹp này nào:",
+      "options": [
+        {
+          "label": "Our room has an amazing ocean view!",
+          "sub": "Phòng của tụi mình có góc nhìn ra biển tuyệt quá!",
+          "speak_en": "Our room has an amazing ocean view!",
+          "correct": true,
+          "explain": "Rất tự nhiên! Bạn cũng có thể đổi 'ocean view' thành 'city view' hay 'mountain view' tùy chuyến đi.",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "Can we check in early, please?",
+          "sub": "Chúng mình có thể nhận phòng sớm được không ạ?",
+          "speak_en": "Can we check in early, please?",
+          "correct": false,
+          "wrong_msg": "Mình đã lên tới phòng rồi — chọn câu khen góc nhìn ra biển tuyệt quá nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Season 2",
+      "location_badge": "Hoàn Thành Bài 5.1 · Khách Sạn Biển Nha Trang",
+      "bg": "assets/images/backgrounds/bg_nhatrang_ocean_balcony.webp?v=12.0.2",
+      "text_vi": "Khởi đầu Season 2 quá mượt luôn {{call}} ơi! Nhận phòng, xin Wi-Fi, hỏi giờ ăn sáng — toàn câu đi du lịch thực chiến 100%! Nhận Con Dấu Biển Nha Trang rồi chuẩn bị cùng Mia ra bãi biển Trần Phú uống nước dừa ở bài 5.2 nhé!",
+      "grammar_tip": "Combo khách sạn thực chiến: 'I have a reservation under...' · 'Can we check in early?' · 'What is the Wi-Fi password?' · 'What time is breakfast served?'",
+      "set_flag": {
+        "completed_ep05_1_nhatrang_checkin": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "I have a reservation under Mia.",
+      "vi": "Mình có đặt phòng trước dưới tên Mia."
+    },
+    {
+      "en": "Can we check in early, please?",
+      "vi": "Chúng mình có thể nhận phòng sớm được không ạ?"
+    },
+    {
+      "en": "What is the Wi-Fi password here?",
+      "vi": "Mật khẩu Wi-Fi ở đây là gì vậy ạ?"
+    },
+    {
+      "en": "What time is breakfast served?",
+      "vi": "Bữa sáng phục vụ lúc mấy giờ ạ?"
+    },
+    {
+      "en": "Our room has an amazing ocean view!",
+      "vi": "Phòng của tụi mình có góc nhìn ra biển tuyệt quá!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_nhatrang_hotel",
+    "name": "Con Dấu Biển Nha Trang",
+    "subtitle": "Khởi hành Season 2 · Bài 5.1 Khách Sạn Biển"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "receptionist_vy",
+      "label": "Chị Vy"
+    }
+  ]
+}

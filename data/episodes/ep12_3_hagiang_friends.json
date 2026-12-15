@@ -1,0 +1,396 @@
+{
+  "id": "ep12_3_hagiang_friends",
+  "city": "Hà Giang",
+  "title": "Bài 12.3 · Kết Bạn Ở Quán Cà Phê Cổng Trời",
+  "level": 4,
+  "ambient": "mountain_mist",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "hagiang_traveler_emma",
+      "label": "Emma"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/hagiang_traveler_emma.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_hagiang.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Mind if we join your table?",
+      "phonetic": "Mai-n-đ íp quy gioi-n do tây-bồ?",
+      "vi": "Bạn có phiền nếu tụi mình ngồi chung bàn không?",
+      "tip": "Câu mở lời kết bạn cực tự nhiên và lịch sự ở quán cà phê đông khách: 'Mind if we join...?'."
+    },
+    {
+      "en": "Where are you traveling from?",
+      "phonetic": "Que a diu t-rá-vơ-ling f-rom?",
+      "vi": "Bạn đi du lịch từ đâu tới vậy?",
+      "tip": "Cách hỏi quê quán/xuất phát điểm của du khách quốc tế thân thiện hơn 'Where are you from?'."
+    },
+    {
+      "en": "You should try the hot ginger tea!",
+      "phonetic": "Diu sút t-rai đơ hót gin-giơ tii!",
+      "vi": "Bạn nên thử trà gừng nóng ở đây đi!",
+      "tip": "'You should try...' = Bạn nên thử... (dùng để gợi ý đồ ăn/đồ uống ngon)."
+    },
+    {
+      "en": "Don't miss Ma Pi Leng Pass!",
+      "phonetic": "Đâu-n-t mít-x Mã Pí Lèng pát-x!",
+      "vi": "Đừng bỏ lỡ đèo Mã Pí Lèng nhé!",
+      "tip": "'Don't miss + địa danh' = câu gợi ý điểm đến nhất định phải ghé."
+    },
+    {
+      "en": "Let's swap social media to stay in touch!",
+      "phonetic": "Lét-x x-quóp xâu-sồ mii-đi-ơ tu x-tây in tát-ch!",
+      "vi": "Tụi mình trao đổi mạng xã hội để giữ liên lạc nha!",
+      "tip": "'Swap social media' = đổi nick mạng xã hội; 'stay in touch' = giữ liên lạc."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi lịch sự xin ngồi ghép bàn:",
+      "target_en": "Mind if we join your table?",
+      "options": [
+        {
+          "en": "Mind if we join your table?",
+          "vi": "Bạn có phiền nếu tụi mình ngồi chung bàn không?",
+          "correct": true
+        },
+        {
+          "en": "Where are you traveling from?",
+          "vi": "Bạn đi du lịch từ đâu tới vậy?",
+          "correct": false
+        },
+        {
+          "en": "Let's swap social media to stay in touch!",
+          "vi": "Tụi mình trao đổi mạng xã hội để giữ liên lạc nha!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi: 'Bạn đi du lịch từ đâu tới vậy?'",
+      "target_tokens": [
+        "Where",
+        "are",
+        "you",
+        "traveling",
+        "from?"
+      ],
+      "distractors": [
+        "table"
+      ],
+      "translation_vi": "Bạn đi du lịch từ đâu tới vậy?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu rủ trao đổi mạng xã hội để giữ liên lạc rồi chọn đáp án đúng:",
+      "target_en": "Let's swap social media to stay in touch!",
+      "options": [
+        {
+          "en": "Let's swap social media to stay in touch!",
+          "vi": "Tụi mình trao đổi mạng xã hội để giữ liên lạc nha!",
+          "correct": true
+        },
+        {
+          "en": "You should try the hot ginger tea!",
+          "vi": "Bạn nên thử trà gừng nóng ở đây đi!",
+          "correct": false
+        },
+        {
+          "en": "Don't miss Ma Pi Leng Pass!",
+          "vi": "Đừng bỏ lỡ đèo Mã Pí Lèng nhé!",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Mind if we join your table?",
+      "vi": "Bạn có phiền nếu tụi mình ngồi chung bàn không?"
+    },
+    {
+      "en": "Where are you traveling from?",
+      "vi": "Bạn đi du lịch từ đâu tới vậy?"
+    },
+    {
+      "en": "You should try the hot ginger tea!",
+      "vi": "Bạn nên thử trà gừng nóng ở đây đi!"
+    },
+    {
+      "en": "Don't miss Ma Pi Leng Pass!",
+      "vi": "Đừng bỏ lỡ đèo Mã Pí Lèng nhé!"
+    },
+    {
+      "en": "Let's swap social media to stay in touch!",
+      "vi": "Tụi mình trao đổi mạng xã hội để giữ liên lạc nha!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_hagiang_friends",
+    "name": "Con Dấu Cà Phê Cổng Trời",
+    "subtitle": "Chặng 12 · Hà Giang (Bài 12.3)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Quán Cà Phê Trên Mây",
+      "location_badge": "Quán Cà Phê Cổng Trời Quản Bạ · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+      "text_vi": "Chạy thêm 15 phút đúng như Chú Tùng chỉ, {{call}}, Kenji và Bé Dofyn đặt chân tới Quán Cà Phê Cổng Trời Quản Bạ nằm chênh vênh nhìn thẳng xuống Núi Đôi Cô Tiên và biển mây bồng bềnh! Ngoài ban công gỗ chỉ còn một bàn trống hai ghế, nơi có một cô bạn du khách nước ngoài đang nhâm nhi trà nóng.",
+      "next": "b02_kenji_table"
+    },
+    {
+      "id": "b02_kenji_table",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Quán Cà Phê Cổng Trời Quản Bạ · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+      "text_en": "Whoa, that balcony table has the best cloud view in Ha Giang, and there are two empty chairs! Go ask her nicely if we can share!",
+      "text_vi": "Ôi trời, cái bàn ngoài ban công kia ngắm biển mây đẹp nhất Hà Giang luôn, lại còn trống hai ghế kìa! {{call}} ra hỏi lịch sự xem tụi mình ngồi ghép bàn được không nhé!",
+      "voice_en": "assets/audio/ep12_3/b06_kenji_table.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "☕ Cà Phê Săn Mây!",
+      "next": "b03_choice_join"
+    },
+    {
+      "id": "b03_choice_join",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quán Cà Phê Cổng Trời Quản Bạ · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+      "prompt": "{{call}} mỉm cười hỏi cô bạn du khách xem tụi mình có thể ngồi chung bàn không nhé:",
+      "options": [
+        {
+          "label": "Mind if we join your table?",
+          "sub": "Bạn có phiền nếu tụi mình ngồi chung bàn không?",
+          "speak_en": "Mind if we join your table?",
+          "correct": true,
+          "next": "b04_emma_yes"
+        },
+        {
+          "label": "Let's swap social media to stay in touch!",
+          "sub": "Tụi mình trao đổi mạng xã hội để giữ liên lạc nha!",
+          "speak_en": "Let's swap social media to stay in touch!",
+          "correct": false,
+          "wrong_msg": "Mình còn chưa ngồi xuống làm quen mà {{call}}! Hỏi xin ngồi chung bàn ('Mind if we join your table?') trước đã nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_emma_yes",
+      "type": "dialogue",
+      "speaker": "hagiang_traveler_emma",
+      "speaker_label": "Emma · Bạn Du Khách Quốc Tế",
+      "location_badge": "Quán Cà Phê Cổng Trời Quản Bạ · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+      "text_en": "Not at all, please sit down! I'm Emma! Oh my goodness, is this little traveler doing the Ha Giang Loop too? So cute!",
+      "text_vi": "Không phiền chút nào, mời hai bạn ngồi! Mình là Emma! Trời ơi, phượt thủ nhí này cũng đi Hà Giang Loop luôn hả? Cưng xỉu luôn!",
+      "voice_en": "assets/audio/ep12_3/b01_emma_yes.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_dofyn_wave"
+    },
+    {
+      "id": "b05_dofyn_wave",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Sứ Giả Kết Bạn",
+      "location_badge": "Quán Cà Phê Cổng Trời Quản Bạ · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+      "text_vi": "Nghe Emma khen dễ thương, Bé Dofyn cười toe toét vẫy cả hai tay mũm mĩm rồi vỗ nhẹ lên mặt bàn gỗ như muốn cụng ly với tách trà gừng bốc khói của Emma! Cả bàn phá lên cười rộn rã!",
+      "comic_badge": "👶 Dofyn Kết Bạn Mới!",
+      "next": "b06_kenji_ask"
+    },
+    {
+      "id": "b06_kenji_ask",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Quán Cà Phê Cổng Trời Quản Bạ · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+      "text_en": "Haha, Dofyn already made a new best friend! Ask Emma where she's traveling from!",
+      "text_vi": "Haha, Bé Dofyn vừa có thêm bạn thân mới rồi kìa! {{call}} hỏi thử xem Emma đi du lịch từ nước nào tới nhé!",
+      "voice_en": "assets/audio/ep12_3/b07_kenji_ask.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b07_choice_from"
+    },
+    {
+      "id": "b07_choice_from",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quán Cà Phê Cổng Trời Quản Bạ · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_heavensgate_cafe.webp?v=12.0.2",
+      "prompt": "{{call}} hỏi thăm xem Emma đi du lịch từ đâu tới nhé:",
+      "options": [
+        {
+          "label": "Where are you traveling from?",
+          "sub": "Bạn đi du lịch từ đâu tới vậy?",
+          "speak_en": "Where are you traveling from?",
+          "correct": true,
+          "next": "b08_emma_aus"
+        },
+        {
+          "label": "Mind if we join your table?",
+          "sub": "Bạn có phiền nếu tụi mình ngồi chung bàn không?",
+          "speak_en": "Mind if we join your table?",
+          "correct": false,
+          "wrong_msg": "Mình ngồi xuống nói chuyện rồi mà {{call}}! Hỏi xem Emma đi du lịch từ đâu tới ('Where are you traveling from?') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b08_emma_aus",
+      "type": "dialogue",
+      "speaker": "hagiang_traveler_emma",
+      "speaker_label": "Emma · Bạn Du Khách Quốc Tế",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "text_en": "I'm from Melbourne, Australia! It's my first time in northern Vietnam, and I'm still figuring out what to try next. Got any local tips for me?",
+      "text_vi": "Mình đến từ Melbourne, Úc! Đây là lần đầu mình ra miền Bắc Việt Nam nên vẫn đang tìm hiểu xem tiếp theo nên thử gì. Bạn có mẹo bản địa nào gợi ý cho mình không?",
+      "voice_en": "assets/audio/ep12_3/b02_emma_aus.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b09_branch_tip"
+    },
+    {
+      "id": "b09_branch_tip",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "prompt": "Emma muốn nghe gợi ý từ người bản địa! {{call}} chọn một mẹo hay cho Emma nhé (cả 2 đều đúng!):",
+      "options": [
+        {
+          "label": "You should try the hot ginger tea!",
+          "sub": "Bạn nên thử trà gừng nóng ở đây đi!",
+          "speak_en": "You should try the hot ginger tea!",
+          "next": "b10a_emma_tea"
+        },
+        {
+          "label": "Don't miss Ma Pi Leng Pass!",
+          "sub": "Đừng bỏ lỡ đèo Mã Pí Lèng nhé!",
+          "speak_en": "Don't miss Ma Pi Leng Pass!",
+          "next": "b10b_emma_pass"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b10a_emma_tea",
+      "type": "dialogue",
+      "speaker": "hagiang_traveler_emma",
+      "speaker_label": "Emma · Bạn Du Khách Quốc Tế",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "text_en": "Mmm, I'm sipping the honey ginger tea right now. It warms you right up in this mountain mist! I'll order a second cup!",
+      "text_vi": "Ưm, mình đang nhâm nhi trà gừng mật ong đây nè. Uống giữa trời sương núi ấm bụng liền luôn! Chắc mình gọi thêm ly thứ hai quá!",
+      "voice_en": "assets/audio/ep12_3/b03a_emma_tea.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_emma_camp"
+    },
+    {
+      "id": "b10b_emma_pass",
+      "type": "dialogue",
+      "speaker": "hagiang_traveler_emma",
+      "speaker_label": "Emma · Bạn Du Khách Quốc Tế",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "text_en": "Ma Pi Leng Pass is right at the top of my list! Everyone says the turquoise river deep in the canyon looks unreal!",
+      "text_vi": "Đèo Mã Pí Lèng đứng đầu danh sách của mình luôn đó! Ai cũng khen dòng sông xanh ngọc dưới hẻm vực đẹp như tranh vẽ!",
+      "voice_en": "assets/audio/ep12_3/b03b_emma_pass.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_emma_camp"
+    },
+    {
+      "id": "b11_emma_camp",
+      "type": "dialogue",
+      "speaker": "hagiang_traveler_emma",
+      "speaker_label": "Emma · Bạn Du Khách Quốc Tế",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "text_en": "Wait, are you guys heading to Dong Van Old Quarter tonight? Maybe we can meet up around the campfire later!",
+      "text_vi": "Khoan đã, tối nay hai bạn cũng chạy lên Phố Cổ Đồng Văn đúng không? Biết đâu lát tối tụi mình gặp nhau bên đống lửa trại được đó!",
+      "voice_en": "assets/audio/ep12_3/b04_emma_camp.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b12_choice_touch"
+    },
+    {
+      "id": "b12_choice_touch",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "prompt": "Nói chuyện hợp gu quá trời! {{call}} rủ Emma trao đổi mạng xã hội để giữ liên lạc tối gặp ở Đồng Văn nhé:",
+      "options": [
+        {
+          "label": "Let's swap social media to stay in touch!",
+          "sub": "Tụi mình trao đổi mạng xã hội để giữ liên lạc nha!",
+          "speak_en": "Let's swap social media to stay in touch!",
+          "correct": true,
+          "next": "b13_emma_swap"
+        },
+        {
+          "label": "Where are you traveling from?",
+          "sub": "Bạn đi du lịch từ đâu tới vậy?",
+          "speak_en": "Where are you traveling from?",
+          "correct": false,
+          "wrong_msg": "Emma vừa kể bạn ấy đến từ Melbourne rồi mà {{call}}! Rủ bạn ấy trao đổi mạng xã hội ('Let's swap social media to stay in touch!') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b13_emma_swap",
+      "type": "dialogue",
+      "speaker": "hagiang_traveler_emma",
+      "speaker_label": "Emma · Bạn Du Khách Quốc Tế",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "text_en": "Yes! Let's scan codes right now so we can share our Ha Giang photos! See you tonight in Dong Van!",
+      "text_vi": "Quá hay luôn! Quét mã ngay bây giờ để còn chia sẻ ảnh Hà Giang cho nhau nhé! Hẹn gặp lại tối nay ở Đồng Văn!",
+      "voice_en": "assets/audio/ep12_3/b05_emma_swap.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "📱 Hẹn Gặp Đồng Văn!",
+      "next": "b14_dofyn_clouds"
+    },
+    {
+      "id": "b14_dofyn_clouds",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Biển Mây Chiều Tà",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "text_vi": "Đứng bên lan can gỗ ngập tràn nắng chiều vàng óng và biển mây trắng bồng bềnh dưới chân, Bé Dofyn vẫy tay tạm biệt Emma hẹn tối nay quây quần bên lửa trại Đồng Văn!",
+      "next": "b15_outro"
+    },
+    {
+      "id": "b15_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Bài 12.3",
+      "location_badge": "Ban Công Săn Mây Cổng Trời · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_hagiang_cloud_terrace.webp?v=12.0.2",
+      "text_vi": "Quá tuyệt {{call}} ơi! {{call}} vừa nhận Con Dấu Cà Phê Cổng Trời! Luyện nhanh 5 câu kết bạn quốc tế rồi mình thẳng tiến tới Đêm Lửa Trại Đồng Văn — bài kết hoành tráng của Season 3 nha!"
+    }
+  ]
+}

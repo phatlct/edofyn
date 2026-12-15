@@ -1,0 +1,300 @@
+{
+  "id": "ep02_4_titop_sunset",
+  "city": "Đảo Ti Tốp",
+  "title": "Hoàng Hôn Trên Đỉnh Núi",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_titop_beach.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_titop_beach.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+    "assets/images/npcs/photographer_nam.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "reward_stamp": {
+    "id": "stamp_titop",
+    "name": "Con Dấu Đảo Ti Tốp",
+    "subtitle": "Hoàn thành Bài 2.4 · Chốt trọn Chặng 2 Vịnh Hạ Long!"
+  },
+  "reward_items": [
+    "frame_ocean_pearl"
+  ],
+  "learn_cards": [
+    {
+      "en": "Look at that sunset!",
+      "phonetic": "Lúc ẹt đát xăn-xét!",
+      "vi": "Nhìn hoàng hôn kia đẹp chưa kìa!",
+      "tip": "'Sunset' = hoàng hôn (sun + set = mặt trời lặn); ngược lại 'sunrise' = bình minh."
+    },
+    {
+      "en": "I had a wonderful day!",
+      "phonetic": "Ai hát ơ quân-đờ-phồ đây!",
+      "vi": "Hôm nay mình có một ngày thật tuyệt vời!",
+      "tip": "'Had' là quá khứ của 'have' — câu tổng kết chuyến đi cực kỳ ấm áp!"
+    },
+    {
+      "en": "Are you tired yet?",
+      "phonetic": "A diu tai-ớt giét?",
+      "vi": "Bạn đã thấy mệt chưa?",
+      "tip": "'Tired' = mệt mỏi; thêm 'yet' ở cuối câu hỏi nghĩa là '...chưa?'."
+    },
+    {
+      "en": "Let's rest a little bit.",
+      "phonetic": "Lét-xờ rét-x ơ lít-tồ bít.",
+      "vi": "Chúng mình nghỉ chân một chút nhé.",
+      "tip": "'Rest' = nghỉ ngơi; 'a little bit' = một chút xíu."
+    },
+    {
+      "en": "Next stop, Hoi An!",
+      "phonetic": "Nếch-x xtóp, Hội An!",
+      "vi": "Điểm đến tiếp theo, Hội An thôi!",
+      "tip": "'Next stop' = điểm dừng chân tiếp theo — rất hay dùng khi đi du lịch xuyên Việt!"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi thăm bạn đã mệt chưa:",
+      "target_en": "Are you tired yet?",
+      "options": [
+        {
+          "en": "Are you tired yet?",
+          "vi": "Bạn đã thấy mệt chưa?",
+          "correct": true
+        },
+        {
+          "en": "Look at that sunset!",
+          "vi": "Nhìn hoàng hôn kia đẹp chưa kìa!",
+          "correct": false
+        },
+        {
+          "en": "I had a wonderful day!",
+          "vi": "Hôm nay mình có một ngày thật tuyệt vời!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Hôm nay mình có một ngày thật tuyệt vời!'",
+      "target_tokens": [
+        "I",
+        "had",
+        "a",
+        "wonderful",
+        "day!"
+      ],
+      "distractors": [
+        "tired"
+      ],
+      "translation_vi": "Hôm nay mình có một ngày thật tuyệt vời!"
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Look at that sunset!",
+      "vi": "Nhìn hoàng hôn kia đẹp chưa kìa!"
+    },
+    {
+      "en": "I had a wonderful day!",
+      "vi": "Hôm nay mình có một ngày thật tuyệt vời!"
+    },
+    {
+      "en": "Are you tired yet?",
+      "vi": "Bạn đã thấy mệt chưa?"
+    },
+    {
+      "en": "Let's rest a little bit.",
+      "vi": "Chúng mình nghỉ chân một chút nhé."
+    },
+    {
+      "en": "Next stop, Hoi An!",
+      "vi": "Điểm đến tiếp theo, Hội An thôi!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_titop_beach",
+      "type": "narration",
+      "bg": "assets/images/backgrounds/bg_titop_beach.webp?v=12.0.2",
+      "location_badge": "Bãi Biển Đảo Ti Tốp · Chiều Vàng",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn (Đeo kính râm)",
+      "puppet_fx": "talk-bounce",
+      "text_vi": "Cập bến Đảo Ti Tốp rồi {{call}} ơi! Bãi cát hình vầng trăng đẹp xỉu luôn, leo hơn 400 bậc đá lên chòi gỗ trên đỉnh ngắm hoàng hôn nào!",
+      "next": "b02_nam_tired"
+    },
+    {
+      "id": "b02_nam_tired",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Đài Vọng Cảnh Đỉnh Đảo Ti Tốp",
+      "speaker": "photographer_nam",
+      "speaker_label": "Anh Nam (Thợ ảnh săn hoàng hôn)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "ĐẾN ĐỈNH!",
+      "text_en": "Hey friends! Are you tired yet from climbing those stairs?",
+      "text_vi": "Chào {{call}} và Leo! Leo hết bậc đá lên đỉnh Ti Tốp hai bạn có mệt chưa nào?",
+      "voice_en": "assets/audio/ep02_4/b01_nam_tired.mp3?v=12.0.2",
+      "grammar_tip": {
+        "title": "Hỏi thăm bằng '...yet?'",
+        "explain": "Thêm 'yet' cuối câu hỏi để hỏi 'đã... chưa?': 'Are you tired yet?' (Mệt chưa?), 'Are you hungry yet?' (Đói chưa?)."
+      },
+      "next": "b02b_choice_sunset_view"
+    },
+    {
+      "id": "b02b_choice_sunset_view",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} trò chuyện trên đỉnh Đảo Ti Tốp",
+      "location_badge": "Đỉnh Đảo Ti Tốp · Hoàng Hôn Hạ Long",
+      "prompt": "Leo 400 bậc đá lên tới đỉnh vừa mệt vừa choáng ngợp trước hoàng hôn! {{call}} nói gì với Leo và Anh Nam nào (cả 2 đều hay):",
+      "options": [
+        {
+          "label": "Look at that sunset!",
+          "sub": "Nhìn cảnh hoàng hôn kia kìa!",
+          "speak_en": "Look at that sunset!",
+          "correct": true,
+          "next": "b03_leo_sunset"
+        },
+        {
+          "label": "Are you tired yet?",
+          "sub": "Leo ơi, cậu thấy mệt chưa?",
+          "speak_en": "Are you tired yet?",
+          "correct": true,
+          "next": "b03_leo_sunset"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2"
+    },
+    {
+      "id": "b03_leo_sunset",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Đài Vọng Cảnh Đỉnh Đảo Ti Tốp",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Đang thở hổn hển)",
+      "puppet_fx": "comedy-shake",
+      "comic_badge": "HOÀNG HÔN!",
+      "text_en": "A little! Let's rest a little bit. Whoa, look at that sunset!",
+      "text_vi": "Mệt xíu xiu thôi! Nghỉ chân một tẹo nhé... Ủa ôi trời ơi {{call}} nhìn hoàng hôn trên vịnh kia kìa!",
+      "voice_en": "assets/audio/ep02_4/b02_leo_sunset.mp3?v=12.0.2",
+      "next": "b04_choice_rest"
+    },
+    {
+      "id": "b04_choice_rest",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Đài Vọng Cảnh Đỉnh Đảo Ti Tốp",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Gió chiều trên đỉnh núi mát rượi, ánh nắng vàng cam phủ khắp vịnh. {{call}} rủ mọi người nghỉ chân nhé!",
+      "options": [
+        {
+          "label": "Let's rest a little bit.",
+          "sub": "Chúng mình nghỉ chân một chút nhé.",
+          "speak_en": "Let's rest a little bit.",
+          "correct": true,
+          "next": "b05_nam_fun"
+        },
+        {
+          "label": "Put on your life jacket!",
+          "sub": "Mặc áo phao vào nhé!",
+          "correct": false,
+          "wrong_msg": "Haha, đang đứng trên đỉnh núi ngắm hoàng hôn chứ không phải chèo kayak đâu {{call}}! Rủ mọi người nghỉ chân nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b05_nam_fun",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Đài Vọng Cảnh Đỉnh Đảo Ti Tốp",
+      "speaker": "photographer_nam",
+      "speaker_label": "Anh Nam (Giơ máy ảnh phim)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "Best view in Ha Long Bay! Did you have fun today?",
+      "text_vi": "Góc view đỉnh nhất Vịnh Hạ Long luôn! Hôm nay {{call}} đi chơi có vui không nào?",
+      "voice_en": "assets/audio/ep02_4/b03_nam_fun.mp3?v=12.0.2",
+      "next": "b06_choice_day"
+    },
+    {
+      "id": "b06_choice_day",
+      "type": "choice",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Đài Vọng Cảnh Đỉnh Đảo Ti Tốp",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Kể lại với Anh Nam rằng hôm nay mình đã có một ngày thật tuyệt vời!",
+      "options": [
+        {
+          "label": "I had a wonderful day!",
+          "sub": "Hôm nay mình có một ngày thật tuyệt vời!",
+          "speak_en": "I had a wonderful day!",
+          "correct": true,
+          "set_flag": {
+            "completed_halong_bay": true
+          },
+          "next": "b07_leo_day"
+        },
+        {
+          "label": "Is the seafood fresh?",
+          "sub": "Hải sản có tươi không ạ?",
+          "correct": false,
+          "wrong_msg": "Ăn mực nướng no căng từ bài trước rồi {{call}} ơi! Chọn câu kể về ngày tuyệt vời hôm nay nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_leo_day",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Đài Vọng Cảnh Đỉnh Đảo Ti Tốp",
+      "speaker": "tourist",
+      "speaker_label": "Leo (Nâng trái dừa tươi)",
+      "puppet_fx": "talk-bounce",
+      "text_en": "Yes! I had a wonderful day! The squid and kayak were awesome!",
+      "text_vi": "Quá tuyệt luôn! Chèo kayak xoay mòng mòng rồi ăn mực nướng tươi roi rói, nhớ đời luôn ấy!",
+      "voice_en": "assets/audio/ep02_4/b04_leo_day.mp3?v=12.0.2",
+      "next": "b08_nam_hoian"
+    },
+    {
+      "id": "b08_nam_hoian",
+      "type": "dialogue",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Hoàn Thành Chặng 2 · Vịnh Hạ Long",
+      "speaker": "photographer_nam",
+      "speaker_label": "Anh Nam (Bấm máy tách tách)",
+      "puppet_fx": "talk-bounce",
+      "comic_badge": "HỘI AN THÔI!",
+      "text_en": "Smile for the golden hour! Next stop, Hoi An!",
+      "text_vi": "Cười thật tươi giữa nắng vàng nhé {{call}} và Leo! Điểm đến tiếp theo: Hội An thẳng tiến!",
+      "voice_en": "assets/audio/ep02_4/b05_nam_hoian.mp3?v=12.0.2",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "bg": "assets/images/backgrounds/bg_titop_sunset.webp?v=12.0.2",
+      "location_badge": "Hoàn Thành 100% Chặng 2 Vịnh Hạ Long",
+      "speaker": "dofyn",
+      "text_vi": "Quá đỉnh {{call}} ơi! Nhận ngay Con Dấu Đảo Ti Tốp — bạn đã hoàn thành trọn vẹn cả 4 bài Chặng 2 Vịnh Hạ Long! Ghé Góc Ôn Bài Giữa Vịnh Xanh nhận thêm Con Dấu Rồng Hạ Long nhé!"
+    }
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "photographer_nam",
+      "label": "Anh Nam"
+    }
+  ]
+}

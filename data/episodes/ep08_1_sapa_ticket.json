@@ -1,0 +1,308 @@
+{
+  "id": "ep08_1_sapa_ticket",
+  "city": "Sa Pa",
+  "title": "Mua Vé Cáp Treo & Hỏi Hàng Chờ",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_sapa_cablecar_station.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_sapa_cablecar_station.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_sapa_cablecar_view.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/sapa_ticket_may.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_sapa.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Two round-trip tickets, please.",
+      "phonetic": "Tu rao-đ-t-ríp tí-kịt-x, p-li-z.",
+      "vi": "Cho mình hai vé khứ hồi nhé ạ.",
+      "tip": "'Round-trip ticket' = vé khứ hồi (cả đi lẫn về); vé một chiều là 'one-way ticket'."
+    },
+    {
+      "en": "How long is the wait?",
+      "phonetic": "Hao loong i-z đơ quây-t?",
+      "vi": "Thời gian xếp hàng chờ khoảng bao lâu ạ?",
+      "tip": "Câu siêu gọn dùng ở mọi quầy vé, nhà hàng hay sân bay để hỏi phải chờ lâu không!"
+    },
+    {
+      "en": "Where does the line start?",
+      "phonetic": "Que đơ-z đơ lai-n x-ta-t?",
+      "vi": "Hàng xếp vé bắt đầu từ chỗ nào ạ?",
+      "tip": "'The line' (Mỹ) hoặc 'the queue' (Anh) là hàng xếp. Hỏi câu này để đứng đúng hàng thật văn minh."
+    },
+    {
+      "en": "What time is the last cable car?",
+      "phonetic": "Quót tai-m i-z đơ lá-xt cây-bồ ca?",
+      "vi": "Chuyến cáp treo cuối cùng lúc mấy giờ ạ?",
+      "tip": "'What time is the last + phương tiện?' (bus, train, ferry, cable car) — câu sinh tồn để không bị lỡ chuyến về!"
+    },
+    {
+      "en": "Is it very cold at the top?",
+      "phonetic": "I-z ít ve-ri câu-đ ét đơ tóp?",
+      "vi": "Trên đỉnh núi có lạnh lắm không ạ?",
+      "tip": "'At the top' = ở trên đỉnh. Hỏi trước để chuẩn bị áo ấm cho cả nhà khi lên núi cao."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi thời gian xếp hàng chờ:",
+      "target_en": "How long is the wait?",
+      "options": [
+        {
+          "en": "How long is the wait?",
+          "vi": "Thời gian xếp hàng chờ khoảng bao lâu ạ?",
+          "correct": true
+        },
+        {
+          "en": "Where does the line start?",
+          "vi": "Hàng xếp vé bắt đầu từ chỗ nào ạ?",
+          "correct": false
+        },
+        {
+          "en": "Is it very cold at the top?",
+          "vi": "Trên đỉnh núi có lạnh lắm không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để mua hai vé khứ hồi: 'Cho mình hai vé khứ hồi nhé ạ.'",
+      "target_tokens": [
+        "Two",
+        "round-trip",
+        "tickets,",
+        "please."
+      ],
+      "distractors": [
+        "cold"
+      ],
+      "translation_vi": "Cho mình hai vé khứ hồi nhé ạ."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_sapa_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 8 Sa Pa",
+      "location_badge": "Season 2 · Ga Cáp Treo Fansipan",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_station.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} đến Chặng 8 · Sa Pa — chặng cuối hùng vĩ của Season 2! Mây trắng đang trôi bồng bềnh ngang sườn núi Hoàng Liên Sơn, không khí se lạnh trong veo thích mê! Tụi mình ghé quầy vé gặp Chị Mây để mua vé cáp treo khứ hồi và hỏi hàng chờ nhé — hoàn thành bài này còn được tặng ngay Bộ Đồ Thổ Cẩm Sa Pa cho cả {{call}} và Bé Dofyn nữa đó!",
+      "next": "b02_may_welcome"
+    },
+    {
+      "id": "b02_may_welcome",
+      "type": "dialogue",
+      "speaker": "sapa_ticket_may",
+      "speaker_label": "Chị Mây · Ga Cáp Treo Fansipan",
+      "location_badge": "Ga Cáp Treo Fansipan · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_station.webp?v=12.0.2",
+      "text_en": "Good morning! Welcome to Fansipan Station. How many tickets would you like?",
+      "text_vi": "Chào buổi sáng {{call}} và Mia tới Ga Fansipan! Hai bạn muốn mua mấy vé cáp treo ạ?",
+      "voice_en": "assets/audio/ep08_1/b01_may_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🚡 Lên Đỉnh Fansipan!",
+      "next": "b03_choice_tickets"
+    },
+    {
+      "id": "b03_choice_tickets",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} mua hai vé khứ hồi (Bé Dofyn được miễn phí)",
+      "location_badge": "Ga Cáp Treo Fansipan · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_station.webp?v=12.0.2",
+      "prompt": "Bé Dofyn dưới 1 mét được miễn phí vé! {{call}} mua hai vé khứ hồi cho mình và Mia nhé:",
+      "options": [
+        {
+          "label": "Two round-trip tickets, please.",
+          "sub": "Cho mình hai vé khứ hồi nhé ạ.",
+          "speak_en": "Two round-trip tickets, please.",
+          "correct": true,
+          "explain": "Chuẩn quá! 'Round-trip tickets' là vé khứ hồi — đi lên đỉnh rồi quay xuống ga gọn gàng luôn.",
+          "next": "b04_mia_tickets"
+        },
+        {
+          "label": "Is it very cold at the top?",
+          "sub": "Trên đỉnh núi có lạnh lắm không ạ?",
+          "speak_en": "Is it very cold at the top?",
+          "correct": false,
+          "wrong_msg": "Chị Mây đang hỏi mình muốn mua mấy vé nè — mua hai vé khứ hồi trước nhé!"
+        },
+        {
+          "label": "Where does the line start?",
+          "sub": "Hàng xếp vé bắt đầu từ chỗ nào ạ?",
+          "speak_en": "Where does the line start?",
+          "correct": false,
+          "wrong_msg": "Mua vé trước rồi hẵng xếp hàng lên cáp treo nha!"
+        }
+      ]
+    },
+    {
+      "id": "b04_mia_tickets",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Ga Cáp Treo Fansipan · Sa Pa",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_station.webp?v=12.0.2",
+      "text_en": "Good morning! Two round-trip tickets, please. How long is the wait?",
+      "text_vi": "Chào chị! Cho tụi mình hai vé khứ hồi nhé ạ. Thời gian xếp hàng chờ khoảng bao lâu ạ?",
+      "voice_en": "assets/audio/ep08_1/b02_mia_tickets.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04b_choice_queue_cold"
+    },
+    {
+      "id": "b04b_choice_queue_cold",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi thêm Chị Mây trước khi lên cáp",
+      "location_badge": "Ga Cáp Treo Fansipan · Sa Pa",
+      "prompt": "Đang lúc Chị Mây xuất vé cáp treo! {{call}} muốn hỏi thêm thông tin gì cho cả nhóm (cả 2 đều hữu ích):",
+      "options": [
+        {
+          "label": "Where does the line start?",
+          "sub": "Chỗ xếp hàng lên cáp treo bắt đầu từ đâu ạ?",
+          "speak_en": "Where does the line start?",
+          "correct": true,
+          "next": "b05_may_wait"
+        },
+        {
+          "label": "Is it very cold at the top?",
+          "sub": "Ở trên đỉnh Fansipan có lạnh lắm không ạ?",
+          "speak_en": "Is it very cold at the top?",
+          "correct": true,
+          "next": "b05_may_wait"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_station.webp?v=12.0.2"
+    },
+    {
+      "id": "b05_may_wait",
+      "type": "dialogue",
+      "speaker": "sapa_ticket_may",
+      "speaker_label": "Chị Mây · Ga Cáp Treo Fansipan",
+      "location_badge": "Sân Ga Lên Cáp Treo · Fansipan",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_view.webp?v=12.0.2",
+      "text_en": "About ten minutes today. The line starts right over there by the green sign.",
+      "text_vi": "Hôm nay chờ khoảng mười phút thôi ạ. Hàng xếp bắt đầu ngay đằng kia, chỗ biển báo màu xanh nhé.",
+      "voice_en": "assets/audio/ep08_1/b03_may_wait.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "☁️ Biển Mây Trắng Xóa!",
+      "next": "b06_choice_last"
+    },
+    {
+      "id": "b06_choice_last",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi giờ chuyến cáp treo cuối cùng",
+      "location_badge": "Sân Ga Lên Cáp Treo · Fansipan",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_view.webp?v=12.0.2",
+      "prompt": "Để khỏi mải ngắm mây mà lỡ chuyến xuống núi, {{call}} hỏi Chị Mây chuyến cáp treo cuối cùng lúc mấy giờ nhé:",
+      "options": [
+        {
+          "label": "What time is the last cable car?",
+          "sub": "Chuyến cáp treo cuối cùng lúc mấy giờ ạ?",
+          "speak_en": "What time is the last cable car?",
+          "correct": true,
+          "explain": "Tuyệt vời! 'What time is the last...?' là câu cực kỳ hữu ích mỗi khi đi cáp treo, phà hay xe buýt du lịch.",
+          "next": "b07_mia_last"
+        },
+        {
+          "label": "How long is the wait?",
+          "sub": "Thời gian xếp hàng chờ khoảng bao lâu ạ?",
+          "speak_en": "How long is the wait?",
+          "correct": false,
+          "wrong_msg": "Chị Mây vừa báo chờ 10 phút rồi — giờ hỏi giờ chuyến cáp treo cuối cùng nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_mia_last",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Sân Ga Lên Cáp Treo · Fansipan",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_view.webp?v=12.0.2",
+      "text_en": "Thank you! What time is the last cable car? And is it very cold at the top?",
+      "text_vi": "Cảm ơn chị! Chuyến cáp treo cuối cùng lúc mấy giờ ạ? Và trên đỉnh núi có lạnh lắm không ạ?",
+      "voice_en": "assets/audio/ep08_1/b04_mia_last.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_may_advice"
+    },
+    {
+      "id": "b08_may_advice",
+      "type": "dialogue",
+      "speaker": "sapa_ticket_may",
+      "speaker_label": "Chị Mây · Ga Cáp Treo Fansipan",
+      "location_badge": "Sân Ga Lên Cáp Treo · Fansipan",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_view.webp?v=12.0.2",
+      "text_en": "The last cable car is at five o'clock. Yes, it is quite chilly up there, so wear a warm jacket!",
+      "text_vi": "Chuyến cáp cuối lúc 5 giờ chiều nhé {{call}}! Trên đỉnh khá lạnh nên hai bạn nhớ khoác thêm áo ấm nha.",
+      "voice_en": "assets/audio/ep08_1/b05_may_advice.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🧥 Nhớ Mặc Áo Ấm Nhé!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Sa Pa",
+      "location_badge": "Hoàn Thành Bài 8.1 · Ga Cáp Treo Fansipan",
+      "bg": "assets/images/backgrounds/bg_sapa_cablecar_view.webp?v=12.0.2",
+      "text_vi": "Xuất sắc {{call}} ơi! Nhận ngay Con Dấu Fansipan và mở Hộp Quà để nhận Bộ Đồ Thổ Cẩm Sa Pa ấm áp vẽ tay đồng bộ cho cả {{call}} lẫn Bé Dofyn mặc đi săn mây nhé!",
+      "grammar_tip": "Combo đi cáp treo & tham quan: 'Two round-trip tickets, please.' · 'How long is the wait?' · 'What time is the last cable car?'",
+      "set_flag": {
+        "completed_ep08_1_sapa_ticket": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Two round-trip tickets, please.",
+      "vi": "Cho mình hai vé khứ hồi nhé ạ."
+    },
+    {
+      "en": "How long is the wait?",
+      "vi": "Thời gian xếp hàng chờ khoảng bao lâu ạ?"
+    },
+    {
+      "en": "Where does the line start?",
+      "vi": "Hàng xếp vé bắt đầu từ chỗ nào ạ?"
+    },
+    {
+      "en": "What time is the last cable car?",
+      "vi": "Chuyến cáp treo cuối cùng lúc mấy giờ ạ?"
+    },
+    {
+      "en": "Is it very cold at the top?",
+      "vi": "Trên đỉnh núi có lạnh lắm không ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_sapa_fansipan",
+    "name": "Con Dấu Fansipan",
+    "subtitle": "Season 2 · Bài 8.1 Ga Cáp Treo Fansipan"
+  },
+  "reward_items": [
+    "outfit_sapa_brocade"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "sapa_ticket_may",
+      "label": "Chị Mây"
+    }
+  ]
+}

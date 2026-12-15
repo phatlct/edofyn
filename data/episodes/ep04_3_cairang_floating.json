@@ -1,0 +1,304 @@
+{
+  "id": "ep04_3_cairang_floating",
+  "city": "Chợ Nổi Cái Răng",
+  "title": "Bình Minh Trên Sông Mê Kông",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_mekong_noodle_boat.webp?v=12.0.2",
+    "assets/images/npcs/boatman_sau_mekong.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What are those bamboo poles for?",
+      "phonetic": "Quót a dâu-z bem-bu pâu-z pho?",
+      "vi": "Những cây sào tre kia dùng để làm gì vậy ạ?",
+      "tip": "'What is/are ... for?' = ... dùng để làm gì? Cực kỳ hữu ích khi gặp đồ vật văn hóa lạ mắt!"
+    },
+    {
+      "en": "They show what each boat sells.",
+      "phonetic": "Đây sâu quót ít-ch bâu-t xeo-z.",
+      "vi": "Chúng treo mẫu thứ mỗi ghe đang bán đó.",
+      "tip": "Cách giải thích 'cây bẹo' Chợ Nổi siêu dễ hiểu cho khách Tây: 'They show what each boat sells.'"
+    },
+    {
+      "en": "Are these mangoes fresh and sweet?",
+      "phonetic": "A điz meng-gâu-z phre-s en x-uýt?",
+      "vi": "Xoài này có tươi và ngọt không ạ?",
+      "tip": "'Fresh and sweet' = tươi và ngọt — combo tính từ chuẩn nhất khi đi mua trái cây nhiệt đới!"
+    },
+    {
+      "en": "I'll take two kilos, please!",
+      "phonetic": "Ai-ồ tây-k tu kí-lâu-z, pli-z!",
+      "vi": "Cho mình lấy hai ký nhé!",
+      "tip": "'I'll take + số lượng + kilos, please!' là mẫu câu chốt mua trái cây, hải sản cực gọn."
+    },
+    {
+      "en": "What a unique morning experience!",
+      "phonetic": "Quót ơ diu-ník mo-ning íc-x-pía-ri-ần-x!",
+      "vi": "Thật là một trải nghiệm buổi sáng độc đáo!",
+      "tip": "'What a + tính từ + danh từ!' dùng để cảm thán mạnh mẽ; 'unique' = độc nhất vô nhị, độc đáo."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi công dụng của cây bẹo trên ghe:",
+      "target_en": "What are those bamboo poles for?",
+      "options": [
+        {
+          "en": "What are those bamboo poles for?",
+          "vi": "Những cây sào tre kia dùng để làm gì vậy ạ?",
+          "correct": true
+        },
+        {
+          "en": "They show what each boat sells.",
+          "vi": "Chúng treo mẫu thứ mỗi ghe đang bán đó.",
+          "correct": false
+        },
+        {
+          "en": "Are these mangoes fresh and sweet?",
+          "vi": "Xoài này có tươi và ngọt không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để mua hai ký trái cây: 'Cho mình lấy hai ký nhé!'",
+      "target_tokens": [
+        "I'll",
+        "take",
+        "two",
+        "kilos,",
+        "please!"
+      ],
+      "distractors": [
+        "poles"
+      ],
+      "translation_vi": "Cho mình lấy hai ký nhé!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_cairang_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Chợ Nổi Cái Răng · Bình Minh Sông Mê Kông",
+      "bg": "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+      "text_vi": "Năm rưỡi sáng trên sông Cần Thơ, mặt trời hồng đào vừa ló rạng! Hàng chục chiếc ghe chở đầy dưa hấu, khóm và xoài cát dập dềnh theo sóng nước. Chú Sáu quàng khăn rằn đang ngoắc ghe tụi mình tấp vào mua trái cây kìa!",
+      "next": "b02_sau_morning"
+    },
+    {
+      "id": "b02_sau_morning",
+      "type": "dialogue",
+      "speaker": "boatman_sau_mekong",
+      "speaker_label": "Chú Sáu · Chủ Ghe Trái Cây",
+      "location_badge": "Chợ Nổi Cái Răng · Cần Thơ",
+      "bg": "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+      "text_en": "Good morning from Cai Rang Floating Market! Pull your boat right up here!",
+      "text_vi": "Chào buổi sáng từ Chợ Nổi Cái Răng! Tấp ghe sát vô đây nè {{call}} và Leo ơi!",
+      "voice_en": "assets/audio/ep04_3/b01_sau_morning.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌅 Bình Minh Chợ Nổi!",
+      "next": "b02b_choice_poles"
+    },
+    {
+      "id": "b02b_choice_poles",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Ghe nào trên sông cũng dựng một cây sào tre treo đủ thứ trái cây phía trước! {{call}} cùng Leo hỏi Chú Sáu công dụng của chúng nhé:",
+      "options": [
+        {
+          "label": "What are those bamboo poles for?",
+          "sub": "Những cây sào tre kia dùng để làm gì vậy chú?",
+          "speak_en": "What are those bamboo poles for?",
+          "correct": true,
+          "next": "b03_leo_poles"
+        },
+        {
+          "label": "I'll take two kilos, please!",
+          "sub": "Cho cháu lấy hai ký nhé!",
+          "speak_en": "I'll take two kilos, please!",
+          "correct": false,
+          "wrong_msg": "Chưa hỏi mua gì mà {{call}} ơi! Mình hỏi về mấy cây sào tre ('What are those bamboo poles for?') trước nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+      "location_badge": "Chợ Nổi Cái Răng · Cần Thơ"
+    },
+    {
+      "id": "b03_leo_poles",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Chợ Nổi Cái Răng · Cần Thơ",
+      "bg": "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+      "text_en": "Amazing! Uncle Sau, what are those bamboo poles for?",
+      "text_vi": "Đỉnh quá! Chú Sáu ơi, mấy cây sào tre kia dùng để làm gì vậy chú?",
+      "voice_en": "assets/audio/ep04_3/b02_leo_poles.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_sau_show"
+    },
+    {
+      "id": "b04_sau_show",
+      "type": "dialogue",
+      "speaker": "boatman_sau_mekong",
+      "speaker_label": "Chú Sáu · Chủ Ghe Trái Cây",
+      "location_badge": "Ghe Trái Cây & Hủ Tiếu Sáng · Cái Răng",
+      "bg": "assets/images/backgrounds/bg_mekong_noodle_boat.webp?v=12.0.2",
+      "text_en": "They show what each boat sells! Hang a mango up high, everyone sees it.",
+      "text_vi": "Chúng treo mẫu thứ mỗi ghe đang bán đó {{call}}! Treo trái xoài lên cao là cả sông ai cũng thấy liền.",
+      "voice_en": "assets/audio/ep04_3/b03_sau_show.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥭 Cây Bẹo Miền Tây!",
+      "next": "b05_choice_mangoes"
+    },
+    {
+      "id": "b05_choice_mangoes",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi mua xoài cát Chú Sáu",
+      "location_badge": "Ghe Trái Cây & Hủ Tiếu Sáng · Cái Răng",
+      "bg": "assets/images/backgrounds/bg_mekong_noodle_boat.webp?v=12.0.2",
+      "prompt": "Nhìn sọt xoài cát vàng ươm trên ghe thèm quá! {{call}} hỏi Chú Sáu xem xoài có tươi và ngọt không nhé:",
+      "options": [
+        {
+          "label": "Are these mangoes fresh and sweet?",
+          "sub": "Xoài này có tươi và ngọt không ạ?",
+          "speak_en": "Are these mangoes fresh and sweet?",
+          "correct": true,
+          "explain": "Chuẩn luôn! 'Are these ... fresh and sweet?' dùng mua xoài, chôm chôm, dưa hấu đều siêu tự nhiên.",
+          "next": "b06_leo_mangoes"
+        },
+        {
+          "label": "What are those bamboo poles for?",
+          "sub": "Những cây sào tre kia dùng để làm gì vậy ạ?",
+          "speak_en": "What are those bamboo poles for?",
+          "correct": false,
+          "wrong_msg": "Chú Sáu vừa giải thích cây bẹo xong rồi — giờ hỏi thử xoài có tươi ngọt không ('Are these mangoes fresh and sweet?') nhé!"
+        },
+        {
+          "label": "They show what each boat sells.",
+          "sub": "Chúng treo mẫu thứ mỗi ghe đang bán đó.",
+          "speak_en": "They show what each boat sells.",
+          "correct": false,
+          "wrong_msg": "Đây là câu giải thích cây bẹo — mình đang muốn hỏi về sọt xoài tươi ngọt nè!"
+        }
+      ]
+    },
+    {
+      "id": "b06_leo_mangoes",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Ghe Trái Cây & Hủ Tiếu Sáng · Cái Răng",
+      "bg": "assets/images/backgrounds/bg_mekong_noodle_boat.webp?v=12.0.2",
+      "text_en": "So clever! Are these mangoes fresh and sweet? I'll take two kilos, please!",
+      "text_vi": "Thông minh quá! Xoài này tươi và ngọt không chú? Cho cháu lấy hai ký nhé!",
+      "voice_en": "assets/audio/ep04_3/b04_leo_mangoes.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_sau_unique"
+    },
+    {
+      "id": "b07_sau_unique",
+      "type": "dialogue",
+      "speaker": "boatman_sau_mekong",
+      "speaker_label": "Chú Sáu · Chủ Ghe Trái Cây",
+      "location_badge": "Ghe Trái Cây & Hủ Tiếu Sáng · Cái Răng",
+      "bg": "assets/images/backgrounds/bg_mekong_noodle_boat.webp?v=12.0.2",
+      "text_en": "Picked at dawn! Enjoy your sunrise breakfast on the Mekong River!",
+      "text_vi": "Mới hái từ rạng sáng luôn đó! Chúc {{call}} và Leo ăn sáng đón bình minh thật ngon trên sông Mê Kông nha!",
+      "voice_en": "assets/audio/ep04_3/b05_sau_unique.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_choice_unique"
+    },
+    {
+      "id": "b08_choice_unique",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} cảm thán buổi sáng Chợ Nổi",
+      "location_badge": "Chợ Nổi Cái Răng · Bình Minh Sông Mê Kông",
+      "bg": "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+      "prompt": "Vừa húp hủ tiếu nóng vừa ăn xoài cát ngay trên ghe giữa bình minh — {{call}} khen trải nghiệm này thật độc đáo nào:",
+      "options": [
+        {
+          "label": "What a unique morning experience!",
+          "sub": "Thật là một trải nghiệm buổi sáng độc đáo!",
+          "speak_en": "What a unique morning experience!",
+          "correct": true,
+          "explain": "Rất hay! Cấu trúc 'What a + tính từ + danh từ!' giúp câu cảm thán tiếng Anh nghe giàu cảm xúc hẳn lên.",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "I'll take two kilos, please!",
+          "sub": "Cho mình lấy hai ký nhé!",
+          "speak_en": "I'll take two kilos, please!",
+          "correct": false,
+          "wrong_msg": "Mình mua xong xoài rồi — chọn câu cảm thán về trải nghiệm buổi sáng độc đáo nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Bài 4.3 · Chợ Nổi Cái Răng",
+      "bg": "assets/images/backgrounds/bg_mekong_cairang_sunrise.webp?v=12.0.2",
+      "text_vi": "Quá tuyệt vời {{call}} ơi! {{call}} vừa biết cách giải thích văn hóa cây bẹo Chợ Nổi bằng tiếng Anh và mua trái cây cực mượt rồi. Nhận Con Dấu Chợ Nổi rồi mình vào Miệt Vườn Cần Thơ cho bài cuối cùng của Hành Trình Xuyên Việt nhé!",
+      "grammar_tip": "Mẹo nhớ nhanh: Hỏi công dụng dùng 'What are ... for?' · Mua theo ký dùng 'I'll take two kilos, please!' · Cảm thán dùng 'What a unique ... experience!'",
+      "set_flag": {
+        "completed_ep04_3_cairang_floating": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What are those bamboo poles for?",
+      "vi": "Những cây sào tre kia dùng để làm gì vậy ạ?"
+    },
+    {
+      "en": "They show what each boat sells.",
+      "vi": "Chúng treo mẫu thứ mỗi ghe đang bán đó."
+    },
+    {
+      "en": "Are these mangoes fresh and sweet?",
+      "vi": "Xoài này có tươi và ngọt không ạ?"
+    },
+    {
+      "en": "I'll take two kilos, please!",
+      "vi": "Cho mình lấy hai ký nhé!"
+    },
+    {
+      "en": "What a unique morning experience!",
+      "vi": "Thật là một trải nghiệm buổi sáng độc đáo!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_cairang",
+    "name": "Con Dấu Chợ Nổi",
+    "subtitle": "Hoàn thành Bài 4.3 · Bình Minh Chợ Nổi Cái Răng"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "boatman_sau_mekong",
+      "label": "Chú Sáu"
+    }
+  ]
+}

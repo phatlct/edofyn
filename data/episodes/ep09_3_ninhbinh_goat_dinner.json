@@ -1,0 +1,351 @@
+{
+  "id": "ep09_3_ninhbinh_goat_dinner",
+  "city": "Ninh Bình",
+  "title": "Bài 9.3 · Bữa Tối Cơm Cháy Ninh Bình",
+  "level": 4,
+  "ambient": "evening_lantern",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "ninhbinh_chef_hoa",
+      "label": "Chị Hoa"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/ninhbinh_chef_hoa.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What is your specialty here?",
+      "phonetic": "Quót iz dio x-pe-sồ-ti hia?",
+      "vi": "Quán mình có món đặc sản nào ngon nhất ạ?",
+      "tip": "'Specialty' = món đặc sản / món tủ của quán — câu hỏi cực hay mỗi khi tới vùng đất mới!"
+    },
+    {
+      "en": "Can we share this dish?",
+      "phonetic": "Ken qui se đít-x đít-sh?",
+      "vi": "Tụi mình ăn chung món này nhé?",
+      "tip": "'Share this dish' = gọi một đĩa lớn ăn chung — đúng văn hóa ăn nhóm của người Việt!"
+    },
+    {
+      "en": "Not too spicy, please!",
+      "phonetic": "Nót tuu x-pai-xi, p-lii-z!",
+      "vi": "Đừng cay quá nhé!",
+      "tip": "Câu dặn độ cay ngắn gọn và hữu ích nhất khi gọi món ở nhà hàng."
+    },
+    {
+      "en": "I love spicy food!",
+      "phonetic": "Ai lấp-v x-pai-xi fuu-đ!",
+      "vi": "Mình rất thích đồ ăn cay!",
+      "tip": "Dùng để chia sẻ khẩu vị cá nhân cực tự nhiên khi ăn cùng bạn bè."
+    },
+    {
+      "en": "Could we have the bill, please?",
+      "phonetic": "Cu-đ qui he-v đơ biu, p-lii-z?",
+      "vi": "Cho tụi mình xin hóa đơn tính tiền ạ!",
+      "tip": "Câu gọi tính tiền lịch sự chuẩn quốc tế ('the bill' hoặc 'the check' đều dùng được)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi món đặc sản của quán:",
+      "target_en": "What is your specialty here?",
+      "options": [
+        {
+          "en": "What is your specialty here?",
+          "vi": "Quán mình có món đặc sản nào ngon nhất ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can we share this dish?",
+          "vi": "Tụi mình ăn chung món này nhé?",
+          "correct": false
+        },
+        {
+          "en": "Could we have the bill, please?",
+          "vi": "Cho tụi mình xin hóa đơn tính tiền ạ!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để gọi tính tiền lịch sự: 'Cho tụi mình xin hóa đơn tính tiền ạ!'",
+      "target_tokens": [
+        "Could",
+        "we",
+        "have",
+        "the",
+        "bill,",
+        "please?"
+      ],
+      "distractors": [
+        "spicy"
+      ],
+      "translation_vi": "Cho tụi mình xin hóa đơn tính tiền ạ!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Quán Cơm Cháy Ven Núi",
+      "location_badge": "Chặng 9 · Quán Đặc Sản Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+      "text_vi": "Chèo đò Tràng An cả buổi nên bụng ai cũng réo rồi! Tối nay {{call}} dẫn Kenji ghé quán ăn ven núi của Chị Hoa dưới ánh đèn lồng ấm áp. Cùng gọi món đặc sản cơm cháy Ninh Bình nhé!",
+      "next": "b02_hoa_welcome"
+    },
+    {
+      "id": "b02_hoa_welcome",
+      "type": "dialogue",
+      "speaker": "ninhbinh_chef_hoa",
+      "speaker_label": "Chị Hoa · Chủ Quán Đặc Sản",
+      "location_badge": "Quán Ăn Ven Núi · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+      "text_en": "Good evening! Welcome to our Ninh Binh restaurant. Are you ready to order?",
+      "text_vi": "Chào buổi tối! Mừng hai em tới quán đặc sản Ninh Bình. Mình sẵn sàng gọi món chưa nhỉ?",
+      "voice_en": "assets/audio/ep09_3/b01_hoa_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏮 Đèn Lồng Lên Rồi!",
+      "next": "b03_choice_specialty"
+    },
+    {
+      "id": "b03_choice_specialty",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi món đặc sản của quán",
+      "location_badge": "Quán Ăn Ven Núi · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+      "prompt": "Kenji đang tò mò không biết quán này nổi tiếng món gì nhất! {{call}} hỏi Chị Hoa món đặc sản nhé:",
+      "options": [
+        {
+          "label": "What is your specialty here?",
+          "sub": "Quán mình có món đặc sản nào ngon nhất ạ?",
+          "speak_en": "What is your specialty here?",
+          "correct": true,
+          "next": "b04_hoa_specialty"
+        },
+        {
+          "label": "Could we have the bill, please?",
+          "sub": "Cho tụi mình xin hóa đơn tính tiền ạ!",
+          "speak_en": "Could we have the bill, please?",
+          "correct": false,
+          "wrong_msg": "Mình mới ngồi xuống chưa ăn mà đã tính tiền rồi sao — hỏi món đặc sản ('What is your specialty here?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_hoa_specialty",
+      "type": "dialogue",
+      "speaker": "ninhbinh_chef_hoa",
+      "speaker_label": "Chị Hoa · Giới Thiệu Cơm Cháy",
+      "location_badge": "Quán Ăn Ven Núi · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+      "text_en": "Our specialty is crispy rice with savory sauce! Would you like it spicy or mild?",
+      "text_vi": "Đặc sản nhà chị là cơm cháy giòn chấm nước sốt đậm đà! Hai em thích ăn cay hay dịu nhẹ nhỉ?",
+      "voice_en": "assets/audio/ep09_3/b02_hoa_specialty.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍚 Cơm Cháy Giòn Rụm!",
+      "next": "b05_kenji_ask_spicy"
+    },
+    {
+      "id": "b05_kenji_ask_spicy",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Hỏi Khẩu Vị {{call}}",
+      "location_badge": "Bàn Tiệc Cơm Cháy · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+      "text_en": "Ooh, crispy rice sounds delicious! How spicy should we ask for?",
+      "text_vi": "Ồ, cơm cháy nghe hấp dẫn quá! {{call}} muốn gọi độ cay thế nào để mình theo luôn?",
+      "voice_en": "assets/audio/ep09_3/b03_kenji_ask_spicy.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌶️ Hỏi Gu {{call}}!",
+      "next": "b06_choice_spicy"
+    },
+    {
+      "id": "b06_choice_spicy",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} chọn độ cay theo gu của mình",
+      "location_badge": "Hội Thoại 3 Người · Chọn Khẩu Vị",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+      "prompt": "Kenji và Chị Hoa đang chờ {{call}} chốt độ cay! Cả 2 câu đều đúng — chọn đúng gu ăn của bạn nhé:",
+      "options": [
+        {
+          "label": "Not too spicy, please!",
+          "sub": "Đừng cay quá nhé! (Ăn dịu nhẹ, để ớt riêng)",
+          "speak_en": "Not too spicy, please!",
+          "correct": true,
+          "next": "b07a_hoa_mild"
+        },
+        {
+          "label": "I love spicy food!",
+          "sub": "Mình rất thích đồ ăn cay! (Cho sốt ớt đậm đà)",
+          "speak_en": "I love spicy food!",
+          "correct": true,
+          "next": "b07b_hoa_spicy"
+        }
+      ]
+    },
+    {
+      "id": "b07a_hoa_mild",
+      "type": "dialogue",
+      "speaker": "ninhbinh_chef_hoa",
+      "speaker_label": "Chị Hoa · Đáp Lời {{call}}",
+      "location_badge": "Bàn Tiệc Cơm Cháy · Sốt Dịu Nhẹ",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+      "text_en": "No problem! I will serve the mild sauce and put chili on the side.",
+      "text_vi": "Không thành vấn đề em {{call}} ơi! Chị làm nước sốt dịu nhẹ rồi để chén ớt tươi riêng bên cạnh nhé.",
+      "voice_en": "assets/audio/ep09_3/b04a_hoa_mild.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥣 Sốt Dịu & Ớt Riêng!",
+      "next": "b08_kenji_share"
+    },
+    {
+      "id": "b07b_hoa_spicy",
+      "type": "dialogue",
+      "speaker": "ninhbinh_chef_hoa",
+      "speaker_label": "Chị Hoa · Đáp Lời {{call}}",
+      "location_badge": "Bàn Tiệc Cơm Cháy · Sốt Ớt Cay Nồng",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+      "text_en": "You got it! I will bring our famous spicy chili dipping sauce right away!",
+      "text_vi": "Chuẩn gu luôn em {{call}}! Chị mang ngay chén nước chấm ớt cay trứ danh nhà chị ra liền!",
+      "voice_en": "assets/audio/ep09_3/b04b_hoa_spicy.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🔥 Sốt Ớt Trứ Danh!",
+      "next": "b08_kenji_share"
+    },
+    {
+      "id": "b08_kenji_share",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Nhìn Đĩa Cơm Cháy Khổng Lồ",
+      "location_badge": "Bàn Tiệc Cơm Cháy · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+      "text_en": "This dish is huge and smells amazing! I cannot finish it all by myself.",
+      "text_vi": "Đĩa này to quá trời mà thơm phức luôn {{call}} ơi! Một mình mình ăn không hết nổi đâu.",
+      "voice_en": "assets/audio/ep09_3/b05_kenji_share.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b09_choice_share"
+    },
+    {
+      "id": "b09_choice_share",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} rủ Kenji ăn chung đĩa cơm cháy",
+      "location_badge": "Bàn Tiệc Cơm Cháy · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_crispy_rice_table.webp?v=12.0.2",
+      "prompt": "Đĩa cơm cháy nóng hổi quá hợp để chia nhau! {{call}} rủ Kenji ăn chung món này nhé:",
+      "options": [
+        {
+          "label": "Can we share this dish?",
+          "sub": "Tụi mình ăn chung món này nhé?",
+          "speak_en": "Can we share this dish?",
+          "correct": true,
+          "next": "b10_choice_bill"
+        },
+        {
+          "label": "What is your specialty here?",
+          "sub": "Quán mình có món đặc sản nào ngon nhất ạ?",
+          "speak_en": "What is your specialty here?",
+          "correct": false,
+          "wrong_msg": "Đồ ăn dọn lên bàn rồi — rủ Kenji ăn chung ('Can we share this dish?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b10_choice_bill",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} gọi tính tiền sau bữa tối no nê",
+      "location_badge": "Quán Ăn Ven Núi · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+      "prompt": "Cả nhóm ăn sạch bách đĩa cơm cháy giòn rụm rồi! {{call}} gọi Chị Hoa tính tiền nhé:",
+      "options": [
+        {
+          "label": "Could we have the bill, please?",
+          "sub": "Cho tụi mình xin hóa đơn tính tiền ạ!",
+          "speak_en": "Could we have the bill, please?",
+          "correct": true,
+          "next": "b11_hoa_bill"
+        },
+        {
+          "label": "Can we share this dish?",
+          "sub": "Tụi mình ăn chung món này nhé?",
+          "speak_en": "Can we share this dish?",
+          "correct": false,
+          "wrong_msg": "Ăn xong hết rồi — chọn câu gọi tính tiền ('Could we have the bill, please?') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b11_hoa_bill",
+      "type": "dialogue",
+      "speaker": "ninhbinh_chef_hoa",
+      "speaker_label": "Chị Hoa · Mang Hóa Đơn Ra",
+      "location_badge": "Quán Ăn Ven Núi · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+      "text_en": "Here is your bill! Thank you for dining with us, and enjoy your night in Ninh Binh.",
+      "text_vi": "Hóa đơn của hai em đây! Cảm ơn đã ghé quán chị nhé, chúc hai em có buổi tối thật vui ở Ninh Bình!",
+      "voice_en": "assets/audio/ep09_3/b06_hoa_bill.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💛 Bữa Tối No Nê!",
+      "next": "b12_stamp"
+    },
+    {
+      "id": "b12_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · No Căng Bụng!",
+      "location_badge": "Hoàn Thành Bài 9.3 · Bữa Tối Cơm Cháy",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_restaurant_evening.webp?v=12.0.2",
+      "text_vi": "Cơm cháy Ninh Bình ngon xỉu luôn! {{call}} vừa biết hỏi đặc sản, chọn gu cay/không cay, rủ bạn ăn chung và gọi tính tiền cực lịch sự. Mai mình leo đỉnh Hang Múa ngắm hoàng hôn ở Bài 9.4 nhé!",
+      "grammar_tip": "Bộ câu đi ăn nhà hàng: 'What is your specialty here?' (Hỏi món tủ) · 'Not too spicy, please!' / 'I love spicy food!' (Chọn độ cay) · 'Can we share this dish?' (Ăn chung món) · 'Could we have the bill, please?' (Tính tiền).",
+      "set_flag": {
+        "completed_ep09_3_ninhbinh_goat_dinner": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What is your specialty here?",
+      "vi": "Quán mình có món đặc sản nào ngon nhất ạ?"
+    },
+    {
+      "en": "Can we share this dish?",
+      "vi": "Tụi mình ăn chung món này nhé?"
+    },
+    {
+      "en": "Not too spicy, please!",
+      "vi": "Đừng cay quá nhé!"
+    },
+    {
+      "en": "I love spicy food!",
+      "vi": "Mình rất thích đồ ăn cay!"
+    },
+    {
+      "en": "Could we have the bill, please?",
+      "vi": "Cho tụi mình xin hóa đơn tính tiền ạ!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_ninhbinh_dinner",
+    "name": "Con Dấu Cơm Cháy Ninh Bình",
+    "subtitle": "Chặng 9 · Ninh Bình (Bài 9.3)"
+  }
+}

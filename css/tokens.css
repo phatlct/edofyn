@@ -1,0 +1,28 @@
+:root {
+  --bg-page: #fdf6e7;
+  --bg-card: rgba(255, 252, 245, 0.94);
+  --bg-card-solid: #fffcf5;
+  --border-gold: #e6be75;
+  --border-soft: #efe0c1;
+  --text-main: #3b2618;
+  --text-muted: #7b604c;
+  --accent-warm: #e06d24;
+  --accent-warm-dark: #b54d0f;
+  --accent-green: #2c8a56;
+  --accent-pink: #df4b7d;
+  --shadow-soft: 0 10px 28px rgba(68, 40, 14, 0.16);
+  --shadow-btn: 0 4px 0 rgba(145, 62, 16, 0.30);
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+  --font-base: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --fs-body: 15px;
+  --fs-dialogue: 18px;
+  --fs-title: 22px;
+}
+
+body.large-text {
+  --fs-body: 18px;
+  --fs-dialogue: 22px;
+  --fs-title: 25px;
+}

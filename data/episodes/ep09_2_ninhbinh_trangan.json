@@ -1,0 +1,355 @@
+{
+  "id": "ep09_2_ninhbinh_trangan",
+  "city": "Ninh Bình",
+  "title": "Bài 9.2 · Đò Tràng An & Hang Động",
+  "level": 4,
+  "ambient": "hanoi_morning",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "ninhbinh_boatman_binh",
+      "label": "Chú Bình"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_ninhbinh_trangan_cave.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/ninhbinh_boatman_binh.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "The water is so clear!",
+      "phonetic": "Đơ quo-tơ iz xâu clia!",
+      "vi": "Nước ở đây trong vắt luôn!",
+      "tip": "'So clear' = trong veo, nhìn thấu tận đáy — câu khen thiên nhiên cực tự nhiên khi đi sông, biển."
+    },
+    {
+      "en": "Please duck your head in the cave!",
+      "phonetic": "P-lii-z đắc dio he-đ in đơ cây-v!",
+      "vi": "Nhớ cúi đầu xuống khi đi qua hang nhé!",
+      "tip": "'Duck your head' = cúi thấp đầu xuống (để tránh đụng trần đá thấp trong hang)."
+    },
+    {
+      "en": "Could you take a photo of us?",
+      "phonetic": "Cu-đ diu tây-k ơ phâu-tâu ợp ớt-x?",
+      "vi": "Chú chụp giúp tụi cháu một tấm ảnh được không ạ?",
+      "tip": "Câu nhờ chụp ảnh nhóm lịch sự và thông dụng nhất khi đi du lịch khắp thế giới!"
+    },
+    {
+      "en": "Let us take the cave route!",
+      "phonetic": "Lét ớt-x tây-k đơ cây-v ruut!",
+      "vi": "Tụi mình đi tuyến xuyên hang động đi!",
+      "tip": "'Take the ... route' = chọn đi theo tuyến đường / lộ trình nào đó."
+    },
+    {
+      "en": "Let us take the temple route!",
+      "phonetic": "Lét ớt-x tây-k đơ tem-pồ ruut!",
+      "vi": "Tụi mình đi tuyến thăm đền cổ đi!",
+      "tip": "'Temple' = ngôi đền / chùa cổ; câu đề xuất cực gọn cho nhóm bạn đi chơi."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu nhờ người khác chụp ảnh cho cả nhóm:",
+      "target_en": "Could you take a photo of us?",
+      "options": [
+        {
+          "en": "Could you take a photo of us?",
+          "vi": "Chú chụp giúp tụi cháu một tấm ảnh được không ạ?",
+          "correct": true
+        },
+        {
+          "en": "The water is so clear!",
+          "vi": "Nước ở đây trong vắt luôn!",
+          "correct": false
+        },
+        {
+          "en": "Please duck your head in the cave!",
+          "vi": "Nhớ cúi đầu xuống khi đi qua hang nhé!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nhắc Kenji cúi đầu qua hang: 'Nhớ cúi đầu xuống khi đi qua hang nhé!'",
+      "target_tokens": [
+        "Please",
+        "duck",
+        "your",
+        "head",
+        "in",
+        "the",
+        "cave!"
+      ],
+      "distractors": [
+        "clear"
+      ],
+      "translation_vi": "Nhớ cúi đầu xuống khi đi qua hang nhé!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Bến Đò Tràng An",
+      "location_badge": "Chặng 9 · Bến Đò Tràng An, Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+      "text_vi": "Sáng sớm nắng đẹp, {{call}} cùng Kenji và Bé Dofyn ra bến đò Tràng An gặp Chú Bình chèo đò. Hôm nay cả nhóm vừa ngồi thuyền ngắm núi non trùng điệp, vừa nhận Bộ Đồ Chèo Đò Tràng An vẽ riêng cho cả bạn và Bé Dofyn đó!",
+      "next": "b02_binh_board"
+    },
+    {
+      "id": "b02_binh_board",
+      "type": "dialogue",
+      "speaker": "ninhbinh_boatman_binh",
+      "speaker_label": "Chú Bình · Người Chèo Đò Tràng An",
+      "location_badge": "Bến Đò Tràng An · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+      "text_en": "Hop on the boat, everyone! Put on your life jackets and enjoy Trang An.",
+      "text_vi": "Lên đò nào mọi người ơi! Mặc áo phao vào rồi tận hưởng cảnh đẹp Tràng An nhé.",
+      "voice_en": "assets/audio/ep09_2/b01_binh_board.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🚣 Lên Đò Thôi!",
+      "next": "b03_kenji_route"
+    },
+    {
+      "id": "b03_kenji_route",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Hỏi Ý Kiến {{call}}",
+      "location_badge": "Sông Tràng An · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+      "text_en": "Wow, the river looks magical! Should we take the cave route or the temple route?",
+      "text_vi": "Chà, dòng sông đẹp như cổ tích luôn {{call}} ơi! Tụi mình chọn tuyến xuyên hang động hay tuyến thăm đền cổ nhỉ?",
+      "voice_en": "assets/audio/ep09_2/b02_kenji_route.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💬 Hỏi Ý {{call}}!",
+      "next": "b04_choice_route"
+    },
+    {
+      "id": "b04_choice_route",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} chốt tuyến chèo đò",
+      "location_badge": "Hội Thoại 3 Người · Chọn Tuyến Đò",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+      "prompt": "Kenji và Chú Bình đang chờ {{call}} chọn lộ trình cho cả nhóm! Cả 2 câu đều đúng — chọn tuyến bạn thích nhé:",
+      "options": [
+        {
+          "label": "Let us take the cave route!",
+          "sub": "Tụi mình đi tuyến xuyên hang động đi! (Phiêu lưu mát lạnh)",
+          "speak_en": "Let us take the cave route!",
+          "correct": true,
+          "next": "b05a_binh_cave"
+        },
+        {
+          "label": "Let us take the temple route!",
+          "sub": "Tụi mình đi tuyến thăm đền cổ đi! (Yên bình cổ kính)",
+          "speak_en": "Let us take the temple route!",
+          "correct": true,
+          "next": "b05b_binh_temple"
+        }
+      ]
+    },
+    {
+      "id": "b05a_binh_cave",
+      "type": "dialogue",
+      "speaker": "ninhbinh_boatman_binh",
+      "speaker_label": "Chú Bình · Đáp Lời {{call}}",
+      "location_badge": "Tuyến Xuyên Hang Động · Tràng An",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_cave.webp?v=12.0.2",
+      "text_en": "Exciting choice! We will row through three cool limestone caves today.",
+      "text_vi": "Cháu {{call}} chọn tuyến quá đã! Hôm nay chú chèo đưa cả nhóm xuyên qua ba hang đá vôi mát rượi luôn.",
+      "voice_en": "assets/audio/ep09_2/b03a_binh_cave.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "⛰️ Xuyên 3 Hang Đá!",
+      "next": "b06_kenji_water"
+    },
+    {
+      "id": "b05b_binh_temple",
+      "type": "dialogue",
+      "speaker": "ninhbinh_boatman_binh",
+      "speaker_label": "Chú Bình · Đáp Lời {{call}}",
+      "location_badge": "Tuyến Đền Cổ · Tràng An",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_cave.webp?v=12.0.2",
+      "text_en": "Peaceful choice! We will stop by the ancient riverside temple first.",
+      "text_vi": "Lựa chọn thật thanh bình cháu {{call}} ạ! Chú sẽ ghé ngôi đền cổ ven sông trước cho hai cháu tham quan nhé.",
+      "voice_en": "assets/audio/ep09_2/b03b_binh_temple.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏯 Ghé Đền Cổ Ven Sông!",
+      "next": "b06_kenji_water"
+    },
+    {
+      "id": "b06_kenji_water",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Trầm Trồ Ngắm Nước Sông",
+      "location_badge": "Cửa Hang Tràng An · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_cave.webp?v=12.0.2",
+      "text_en": "Look down at the river! I can see green water plants right under our boat.",
+      "text_vi": "{{call}} nhìn xuống mặt sông kìa! Mình thấy rõ cả rong rêu xanh mướt ngay dưới đáy thuyền luôn!",
+      "voice_en": "assets/audio/ep09_2/b04_kenji_water.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_clear"
+    },
+    {
+      "id": "b07_choice_clear",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hưởng ứng cùng Kenji",
+      "location_badge": "Cửa Hang Tràng An · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_cave.webp?v=12.0.2",
+      "prompt": "Nước sông Tràng An xanh như ngọc bích! {{call}} khen mặt nước trong vắt với Kenji nhé:",
+      "options": [
+        {
+          "label": "The water is so clear!",
+          "sub": "Nước ở đây trong vắt luôn!",
+          "speak_en": "The water is so clear!",
+          "correct": true,
+          "next": "b08_binh_duck"
+        },
+        {
+          "label": "Could you take a photo of us?",
+          "sub": "Chú chụp giúp tụi cháu một tấm ảnh được không ạ?",
+          "speak_en": "Could you take a photo of us?",
+          "correct": false,
+          "wrong_msg": "Kenji đang trầm trồ nhìn xuống nước sông — khen nước trong ('The water is so clear!') trước nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_binh_duck",
+      "type": "dialogue",
+      "speaker": "ninhbinh_boatman_binh",
+      "speaker_label": "Chú Bình · Nhắc Nhở Qua Hang",
+      "location_badge": "Cửa Hang Đá Vôi · Tràng An",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_cave.webp?v=12.0.2",
+      "text_en": "Careful ahead! The rock ceiling is low, so please duck your head in the cave.",
+      "text_vi": "Cẩn thận phía trước nhé! Trần đá khá thấp nên các cháu nhớ cúi đầu xuống khi qua hang nha.",
+      "voice_en": "assets/audio/ep09_2/b05_binh_duck.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "⬇️ Cúi Đầu Qua Hang!",
+      "next": "b09_choice_duck"
+    },
+    {
+      "id": "b09_choice_duck",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} nhắc Kenji đang mải chụp ảnh",
+      "location_badge": "Cửa Hang Đá Vôi · Tràng An",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_cave.webp?v=12.0.2",
+      "prompt": "Kenji vẫn đang giơ máy ảnh lên chụp trần hang! {{call}} nhắc ngay kẻo Kenji cụng đầu nhé:",
+      "options": [
+        {
+          "label": "Please duck your head in the cave!",
+          "sub": "Nhớ cúi đầu xuống khi đi qua hang nhé!",
+          "speak_en": "Please duck your head in the cave!",
+          "correct": true,
+          "next": "b10_choice_photo"
+        },
+        {
+          "label": "The water is so clear!",
+          "sub": "Nước ở đây trong vắt luôn!",
+          "speak_en": "The water is so clear!",
+          "correct": false,
+          "wrong_msg": "Sắp cụng trần đá rồi — nhắc Kenji cúi đầu ('Please duck your head in the cave!') ngay nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b10_choice_photo",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} nhờ Chú Bình chụp ảnh kỷ niệm",
+      "location_badge": "Hồ Sen Ngoài Cửa Hang · Tràng An",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+      "prompt": "Ra khỏi hang là khung cảnh hồ sen và núi đá vôi tuyệt đẹp! {{call}} nhờ Chú Bình chụp giúp cả nhóm một tấm ảnh kỷ niệm nhé:",
+      "options": [
+        {
+          "label": "Could you take a photo of us?",
+          "sub": "Chú chụp giúp tụi cháu một tấm ảnh được không ạ?",
+          "speak_en": "Could you take a photo of us?",
+          "correct": true,
+          "next": "b11_binh_photo"
+        },
+        {
+          "label": "Please duck your head in the cave!",
+          "sub": "Nhớ cúi đầu xuống khi đi qua hang nhé!",
+          "speak_en": "Please duck your head in the cave!",
+          "correct": false,
+          "wrong_msg": "Qua khỏi hang rồi — chọn câu nhờ Chú Bình chụp ảnh nhóm ('Could you take a photo of us?') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b11_binh_photo",
+      "type": "dialogue",
+      "speaker": "ninhbinh_boatman_binh",
+      "speaker_label": "Chú Bình · Nhiếp Ảnh Gia Bất Đắc Dĩ",
+      "location_badge": "Hồ Sen Tràng An · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+      "text_en": "Of course! Smile big by the lotus pond! One, two, three, say cheese!",
+      "text_vi": "Chắc chắn rồi! Cười thật tươi bên hồ sen nào! Một, hai, ba, cười lên nào!",
+      "voice_en": "assets/audio/ep09_2/b06_binh_photo.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "📸 Tách! Ảnh Cực Đẹp!",
+      "next": "b12_stamp"
+    },
+    {
+      "id": "b12_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Quà Chặng 9 Ninh Bình!",
+      "location_badge": "Hoàn Thành Bài 9.2 · Đò Tràng An",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_trangan_river.webp?v=12.0.2",
+      "text_vi": "Chuyến đò Tràng An thật tuyệt vời! Chú Bình còn tặng {{call}} và Bé Dofyn Bộ Đồ Chèo Đò Tràng An kèm mũ cói & hoa sen siêu xinh nữa kìa — mở Rương Đồ mặc thử ngay nhé!",
+      "grammar_tip": "Bộ câu đi thuyền & chụp ảnh: 'Let us take the cave/temple route!' (Chọn tuyến) · 'The water is so clear!' (Khen nước trong) · 'Please duck your head in the cave!' (Nhắc cúi đầu) · 'Could you take a photo of us?' (Nhờ chụp ảnh nhóm).",
+      "set_flag": {
+        "completed_ep09_2_ninhbinh_trangan": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "The water is so clear!",
+      "vi": "Nước ở đây trong vắt luôn!"
+    },
+    {
+      "en": "Please duck your head in the cave!",
+      "vi": "Nhớ cúi đầu xuống khi đi qua hang nhé!"
+    },
+    {
+      "en": "Could you take a photo of us?",
+      "vi": "Chú chụp giúp tụi cháu một tấm ảnh được không ạ?"
+    },
+    {
+      "en": "Let us take the cave route!",
+      "vi": "Tụi mình đi tuyến xuyên hang động đi!"
+    },
+    {
+      "en": "Let us take the temple route!",
+      "vi": "Tụi mình đi tuyến thăm đền cổ đi!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_trangan_boat",
+    "name": "Con Dấu Đò Tràng An",
+    "subtitle": "Chặng 9 · Ninh Bình (Bài 9.2)"
+  },
+  "reward_items": [
+    "outfit_ninhbinh_trangan"
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "ep03_4_hue_river",
+  "city": "Sông Hương & Chùa Thiên Mụ",
+  "title": "Chiều Tím Sông Hương",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_hue_thienmu_sunset.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hue_thienmu_sunset.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hue_tea_pavilion.webp?v=12.0.2",
+    "assets/images/npcs/tea_host_thao.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Would you like a cup of tea?",
+      "phonetic": "Quút diu lai-k ơ cắp ợp ti?",
+      "vi": "Bạn có muốn uống một tách trà không?",
+      "tip": "'A cup of tea' = một tách trà; 'Would you like...' luôn là cách mời nhẹ nhàng, thanh lịch nhất."
+    },
+    {
+      "en": "Thank you for your warm hospitality.",
+      "phonetic": "Thenh kiu pho do quom hó-x-pi-té-lơ-ti.",
+      "vi": "Cảm ơn sự hiếu khách ấm áp của bạn.",
+      "tip": "'Hospitality' = lòng hiếu khách — câu cảm ơn cực kỳ ghi điểm khi tạm biệt chủ nhà hay hướng dẫn viên!"
+    },
+    {
+      "en": "I'll never forget this trip.",
+      "phonetic": "Ai-ồ né-vơ pho-ghét đít-x tríp.",
+      "vi": "Mình sẽ không bao giờ quên chuyến đi này.",
+      "tip": "'I'll' = I will (tôi sẽ); 'never forget' = không bao giờ quên."
+    },
+    {
+      "en": "Have a safe flight!",
+      "phonetic": "Hév ơ xây-ph phlai-t!",
+      "vi": "Chúc bạn có chuyến bay an toàn nhé!",
+      "tip": "Câu tiễn bạn ra sân bay quốc dân: 'Have a safe flight!' (hoặc 'Have a safe trip!' cho mọi phương tiện)."
+    },
+    {
+      "en": "Let's keep in touch!",
+      "phonetic": "Lét-x kíp in tắt-ch!",
+      "vi": "Nhớ giữ liên lạc nhé!",
+      "tip": "'Keep in touch' = giữ liên lạc — dùng khi chia tay bạn mới quen sau chuyến du lịch."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu chúc bạn có chuyến bay an toàn:",
+      "target_en": "Have a safe flight!",
+      "options": [
+        {
+          "en": "Have a safe flight!",
+          "vi": "Chúc bạn có chuyến bay an toàn nhé!",
+          "correct": true
+        },
+        {
+          "en": "Let's keep in touch!",
+          "vi": "Nhớ giữ liên lạc nhé!",
+          "correct": false
+        },
+        {
+          "en": "Would you like a cup of tea?",
+          "vi": "Bạn có muốn uống một tách trà không?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Mình sẽ không bao giờ quên chuyến đi này.'",
+      "target_tokens": [
+        "I'll",
+        "never",
+        "forget",
+        "this",
+        "trip."
+      ],
+      "distractors": [
+        "flight"
+      ],
+      "translation_vi": "Mình sẽ không bao giờ quên chuyến đi này."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hue_sunset_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Chùa Thiên Mụ · Chiều Tím Sông Hương",
+      "bg": "assets/images/backgrounds/bg_hue_thienmu_sunset.webp?v=12.0.2",
+      "text_vi": "Hoàng hôn tím dịu buông xuống tháp Phước Duyên bảy tầng và dòng Sông Hương êm ả. Trước khi rời Miền Trung bay vào Sài Gòn, {{call}} và Leo ghé trà thất ven sông của Chị Thảo để thưởng trà sen cung đình!",
+      "next": "b02_thao_tea"
+    },
+    {
+      "id": "b02_thao_tea",
+      "type": "dialogue",
+      "speaker": "tea_host_thao",
+      "speaker_label": "Chị Thảo · Chủ Trà Thất Sông Hương",
+      "location_badge": "Trà Thất Bên Sông Hương",
+      "bg": "assets/images/backgrounds/bg_hue_tea_pavilion.webp?v=12.0.2",
+      "text_en": "Good afternoon! Would you like a cup of tea by the Perfume River?",
+      "text_vi": "Chào buổi chiều {{call}} và Leo! Hai em có muốn dùng một tách trà bên Sông Hương không?",
+      "voice_en": "assets/audio/ep03_4/b01_thao_tea.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍵 Trà Sen Sông Hương!",
+      "next": "b02b_choice_tea"
+    },
+    {
+      "id": "b02b_choice_tea",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Chị Thảo rót trà sen cung đình mời tụi mình rất nồng hậu. {{call}} cảm ơn sự hiếu khách ấm áp của chị nhé:",
+      "options": [
+        {
+          "label": "Thank you for your warm hospitality.",
+          "sub": "Cảm ơn sự hiếu khách ấm áp của chị ạ.",
+          "speak_en": "Thank you for your warm hospitality.",
+          "correct": true,
+          "next": "b03_leo_hosp"
+        },
+        {
+          "label": "Have a safe flight!",
+          "sub": "Chúc chị có chuyến bay an toàn!",
+          "speak_en": "Have a safe flight!",
+          "correct": false,
+          "wrong_msg": "Chị Thảo ở lại Huế chứ đâu có bay đâu {{call}} ơi! Chọn câu cảm ơn sự hiếu khách ('Thank you for your warm hospitality.') nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_hue_tea_pavilion.webp?v=12.0.2",
+      "location_badge": "Trà Thất Bên Sông Hương"
+    },
+    {
+      "id": "b03_leo_hosp",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Trà Thất Bên Sông Hương",
+      "bg": "assets/images/backgrounds/bg_hue_tea_pavilion.webp?v=12.0.2",
+      "text_en": "Yes, please! Thank you for your warm hospitality, Sister Thao.",
+      "text_vi": "Vâng, cho em xin ạ! Cảm ơn sự hiếu khách ấm áp của chị Thảo nhiều lắm.",
+      "voice_en": "assets/audio/ep03_4/b02_leo_hosp.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_thao_enjoy"
+    },
+    {
+      "id": "b04_thao_enjoy",
+      "type": "dialogue",
+      "speaker": "tea_host_thao",
+      "speaker_label": "Chị Thảo · Chủ Trà Thất Sông Hương",
+      "location_badge": "Chùa Thiên Mụ · Hoàng Hôn Tím",
+      "bg": "assets/images/backgrounds/bg_hue_thienmu_sunset.webp?v=12.0.2",
+      "text_en": "Look at the purple sky behind Thien Mu Pagoda. Leaving for Saigon tomorrow?",
+      "text_vi": "Nhìn bầu trời tím phía sau Chùa Thiên Mụ kìa. Mai {{call}} và Leo bay vào Sài Gòn rồi sao?",
+      "voice_en": "assets/audio/ep03_4/b03_thao_enjoy.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💜 Chiều Tím Thiên Mụ!",
+      "next": "b05_choice_forget"
+    },
+    {
+      "id": "b05_choice_forget",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} chia sẻ cảm xúc với Chị Thảo",
+      "location_badge": "Trà Thất Bên Sông Hương",
+      "bg": "assets/images/backgrounds/bg_hue_tea_pavilion.webp?v=12.0.2",
+      "prompt": "Ngày mai đã phải chia tay Cố Đô Huế rồi. {{call}} nói mình sẽ không bao giờ quên chuyến đi này nhé:",
+      "options": [
+        {
+          "label": "I'll never forget this trip.",
+          "sub": "Mình sẽ không bao giờ quên chuyến đi này.",
+          "speak_en": "I'll never forget this trip.",
+          "correct": true,
+          "explain": "Thật ấm lòng! 'I'll never forget this trip.' là câu tạm biệt giàu cảm xúc nhất sau một chuyến đi đẹp.",
+          "next": "b06_leo_forget"
+        },
+        {
+          "label": "Would you like a cup of tea?",
+          "sub": "Chị có muốn uống một tách trà không?",
+          "speak_en": "Would you like a cup of tea?",
+          "correct": false,
+          "wrong_msg": "Chị Thảo vừa mời trà tụi mình rồi — giờ mình nói lời cảm xúc về chuyến đi ('I'll never forget this trip.') nhé!"
+        },
+        {
+          "label": "Have a safe flight!",
+          "sub": "Chúc chị có chuyến bay an toàn nhé!",
+          "speak_en": "Have a safe flight!",
+          "correct": false,
+          "wrong_msg": "Tụi mình mới là người chuẩn bị bay vào Sài Gòn nè!"
+        }
+      ]
+    },
+    {
+      "id": "b06_leo_forget",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Trà Thất Bên Sông Hương",
+      "bg": "assets/images/backgrounds/bg_hue_tea_pavilion.webp?v=12.0.2",
+      "text_en": "Yes! I'll never forget this trip. Hue and Hoi An stole my heart!",
+      "text_vi": "Dạ đúng ạ! Em sẽ không bao giờ quên chuyến đi này. Huế và Hội An đã chiếm trọn trái tim em rồi!",
+      "voice_en": "assets/audio/ep03_4/b04_leo_forget.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_thao_touch"
+    },
+    {
+      "id": "b07_thao_touch",
+      "type": "dialogue",
+      "speaker": "tea_host_thao",
+      "speaker_label": "Chị Thảo · Chủ Trà Thất Sông Hương",
+      "location_badge": "Chùa Thiên Mụ · Hoàng Hôn Tím",
+      "bg": "assets/images/backgrounds/bg_hue_thienmu_sunset.webp?v=12.0.2",
+      "text_en": "Have a safe flight! Let's keep in touch, okay?",
+      "text_vi": "Chúc {{call}} và Leo có chuyến bay an toàn nhé! Nhớ giữ liên lạc với chị nha, được không?",
+      "voice_en": "assets/audio/ep03_4/b05_thao_touch.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_choice_touch"
+    },
+    {
+      "id": "b08_choice_touch",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hẹn giữ liên lạc với Chị Thảo",
+      "location_badge": "Chùa Thiên Mụ · Hoàng Hôn Tím",
+      "bg": "assets/images/backgrounds/bg_hue_thienmu_sunset.webp?v=12.0.2",
+      "prompt": "Chị Thảo vẫy tay tiễn tụi mình. {{call}} hứa giữ liên lạc thật thân tình nhé:",
+      "options": [
+        {
+          "label": "Let's keep in touch!",
+          "sub": "Nhớ giữ liên lạc nhé!",
+          "speak_en": "Let's keep in touch!",
+          "correct": true,
+          "explain": "Chuẩn luôn! 'Let's keep in touch!' ngắn gọn, ấm áp và cực kỳ tự nhiên khi chia tay bạn bè.",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "Thank you for your warm hospitality.",
+          "sub": "Cảm ơn sự hiếu khách ấm áp của chị.",
+          "speak_en": "Thank you for your warm hospitality.",
+          "correct": false,
+          "wrong_msg": "Câu này rất hay, nhưng ở đây mình đang đáp lại lời hẹn giữ liên lạc ('Let's keep in touch!') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Chặng 3 · Huế & Hội An",
+      "bg": "assets/images/backgrounds/bg_hue_thienmu_sunset.webp?v=12.0.2",
+      "text_vi": "Hoan hô {{call}}! Vậy là {{call}} đã hoàn thành trọn vẹn 4/4 bài của Chặng 3 · Huế & Hội An rồi! Hãy ghé ★ Góc Ôn Bài Miền Trung để nhận Con Dấu Đèn Lồng Vàng trước khi bay vào Sài Gòn ở Chặng 4 nhé!",
+      "grammar_tip": "Mẹo nhớ nhanh: Mời trà dùng 'Would you like a cup of tea?' · Cảm ơn đón tiếp dùng 'Thank you for your warm hospitality.' · Tạm biệt dùng 'Have a safe flight!' & 'Let's keep in touch!'",
+      "set_flag": {
+        "completed_ep03_4_hue_river": true,
+        "completed_central_vietnam": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Would you like a cup of tea?",
+      "vi": "Bạn có muốn uống một tách trà không?"
+    },
+    {
+      "en": "Thank you for your warm hospitality.",
+      "vi": "Cảm ơn sự hiếu khách ấm áp của bạn."
+    },
+    {
+      "en": "I'll never forget this trip.",
+      "vi": "Mình sẽ không bao giờ quên chuyến đi này."
+    },
+    {
+      "en": "Have a safe flight!",
+      "vi": "Chúc bạn có chuyến bay an toàn nhé!"
+    },
+    {
+      "en": "Let's keep in touch!",
+      "vi": "Nhớ giữ liên lạc nhé!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_thienmu",
+    "name": "Con Dấu Thiên Mụ",
+    "subtitle": "Hoàn thành Bài 3.4 · Chốt trọn Chặng 3 Huế & Hội An!"
+  },
+  "reward_items": [
+    "title_lantern_keeper"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "tea_host_thao",
+      "label": "Chị Thảo"
+    }
+  ]
+}

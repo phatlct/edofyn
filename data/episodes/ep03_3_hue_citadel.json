@@ -1,0 +1,305 @@
+{
+  "id": "ep03_3_hue_citadel",
+  "city": "Đại Nội Huế",
+  "title": "Kinh Thành Cổ Kính",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_hue_ngomon_gate.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_hue_ngomon_gate.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_hue_palace_courtyard.webp?v=12.0.2",
+    "assets/images/npcs/historian_minh.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "When was this palace built?",
+      "phonetic": "Quen quơz đít-x pé-lợt biu-t?",
+      "vi": "Cung điện này được xây từ khi nào ạ?",
+      "tip": "'When was ... built?' = Được xây từ bao giờ? ('built' là dạng quá khứ/bị động của 'build' — chữ 'u' câm!)."
+    },
+    {
+      "en": "It was built over two hundred years ago.",
+      "phonetic": "Ít quơz biu-t âu-vơ tu hăn-đrợt diaz ơ-gâu.",
+      "vi": "Nó được xây cách đây hơn hai trăm năm.",
+      "tip": "'Over + con số + years ago' = cách đây hơn ... năm. Dùng siêu chuẩn khi giới thiệu di tích!"
+    },
+    {
+      "en": "Who lived here in the past?",
+      "phonetic": "Hu lív-đ hia in đơ pát-xt?",
+      "vi": "Ngày xưa ai đã sống ở đây ạ?",
+      "tip": "'In the past' = ngày xưa / trong quá khứ; 'lived' thêm '-ed' đọc thành âm 'đ' nhẹ cuối từ."
+    },
+    {
+      "en": "The royal family lived here.",
+      "phonetic": "Đơ roi-ồ phé-mơ-li lív-đ hia.",
+      "vi": "Hoàng gia đã sống ở đây.",
+      "tip": "'Royal' = thuộc hoàng gia / cung đình; 'royal family' = gia đình hoàng tộc."
+    },
+    {
+      "en": "This place is full of history!",
+      "phonetic": "Đít-x plây-x iz phun ợp hít-x-tơ-ri!",
+      "vi": "Nơi này tràn đầy dấu ấn lịch sử!",
+      "tip": "'Full of + danh từ' = tràn ngập... ('full of history' = giàu lịch sử; 'full of life' = tràn đầy sức sống)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi cung điện được xây từ khi nào:",
+      "target_en": "When was this palace built?",
+      "options": [
+        {
+          "en": "When was this palace built?",
+          "vi": "Cung điện này được xây từ khi nào ạ?",
+          "correct": true
+        },
+        {
+          "en": "Who lived here in the past?",
+          "vi": "Ngày xưa ai đã sống ở đây ạ?",
+          "correct": false
+        },
+        {
+          "en": "This place is full of history!",
+          "vi": "Nơi này tràn đầy dấu ấn lịch sử!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nói: 'Nơi này tràn đầy dấu ấn lịch sử!'",
+      "target_tokens": [
+        "This",
+        "place",
+        "is",
+        "full",
+        "of",
+        "history!"
+      ],
+      "distractors": [
+        "royal"
+      ],
+      "translation_vi": "Nơi này tràn đầy dấu ấn lịch sử!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hue_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Cổng Ngọ Môn · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_ngomon_gate.webp?v=12.0.2",
+      "text_vi": "Sáng nay nắng vàng nhẹ nhàng phủ lên cổng Ngọ Môn và hồ sen nở rộ. Chú Minh — hướng dẫn viên di sản mặc áo dài chàm cổ điển — đang chờ {{call}} và Leo ngay đầu cầu đá để kể chuyện cố đô Huế!",
+      "next": "b02_minh_welcome"
+    },
+    {
+      "id": "b02_minh_welcome",
+      "type": "dialogue",
+      "speaker": "historian_minh",
+      "speaker_label": "Chú Minh · Hướng Dẫn Viên Di Sản",
+      "location_badge": "Cổng Ngọ Môn · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_ngomon_gate.webp?v=12.0.2",
+      "text_en": "Welcome to the Imperial City of Hue! Look at that grand red gate.",
+      "text_vi": "Chào mừng {{call}} và Leo đến với Hoàng thành Huế! Hãy nhìn cánh cổng đỏ uy nghi kia kìa.",
+      "voice_en": "assets/audio/ep03_3/b01_minh_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏯 Cổng Ngọ Môn Uy Nghi!",
+      "next": "b02b_choice_built"
+    },
+    {
+      "id": "b02b_choice_built",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "prompt": "Đứng trước cổng Ngọ Môn uy nghi, {{call}} cùng Leo hỏi Chú Minh xem cung điện này được xây từ bao giờ nhé:",
+      "options": [
+        {
+          "label": "When was this palace built?",
+          "sub": "Cung điện này được xây từ khi nào ạ?",
+          "speak_en": "When was this palace built?",
+          "correct": true,
+          "next": "b03_leo_built"
+        },
+        {
+          "label": "The royal family lived here.",
+          "sub": "Hoàng gia đã sống ở đây.",
+          "speak_en": "The royal family lived here.",
+          "correct": false,
+          "wrong_msg": "Đó là câu trả lời về người ở rồi — {{call}} chọn câu hỏi thời điểm xây dựng ('When was this palace built?') nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_hue_ngomon_gate.webp?v=12.0.2",
+      "location_badge": "Cổng Ngọ Môn · Đại Nội Huế"
+    },
+    {
+      "id": "b03_leo_built",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Cổng Ngọ Môn · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_ngomon_gate.webp?v=12.0.2",
+      "text_en": "Incredible! When was this palace built, Uncle Minh?",
+      "text_vi": "Tuyệt vời quá! Cung điện này được xây từ khi nào vậy chú Minh?",
+      "voice_en": "assets/audio/ep03_3/b02_leo_built.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_minh_years"
+    },
+    {
+      "id": "b04_minh_years",
+      "type": "dialogue",
+      "speaker": "historian_minh",
+      "speaker_label": "Chú Minh · Hướng Dẫn Viên Di Sản",
+      "location_badge": "Cổng Ngọ Môn · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_ngomon_gate.webp?v=12.0.2",
+      "text_en": "It was built over two hundred years ago, in the Nguyen Dynasty.",
+      "text_vi": "Nó được xây cách đây hơn hai trăm năm, dưới thời Triều Nguyễn đó {{call}} và Leo ạ.",
+      "voice_en": "assets/audio/ep03_3/b03_minh_years.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_who"
+    },
+    {
+      "id": "b05_choice_who",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi thăm lịch sử với Chú Minh",
+      "location_badge": "Sân Điện · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_palace_courtyard.webp?v=12.0.2",
+      "prompt": "Bước qua cổng Ngọ Môn vào sân điện rợp hoa sứ, {{call}} tò mò muốn hỏi ngày xưa ai đã sống ở đây:",
+      "options": [
+        {
+          "label": "Who lived here in the past?",
+          "sub": "Ngày xưa ai đã sống ở đây ạ?",
+          "speak_en": "Who lived here in the past?",
+          "correct": true,
+          "explain": "Chuẩn luôn! 'Who lived here in the past?' là cách hỏi quá khứ rõ ràng, tự nhiên khi tham quan di tích.",
+          "next": "b06_leo_lived"
+        },
+        {
+          "label": "When was this palace built?",
+          "sub": "Cung điện này được xây từ khi nào ạ?",
+          "speak_en": "When was this palace built?",
+          "correct": false,
+          "wrong_msg": "Leo vừa hỏi năm xây xong rồi — giờ mình hỏi 'ai đã sống ở đây' ('Who lived here in the past?') nhé!"
+        },
+        {
+          "label": "The royal family lived here.",
+          "sub": "Hoàng gia đã sống ở đây.",
+          "speak_en": "The royal family lived here.",
+          "correct": false,
+          "wrong_msg": "Đây là câu trả lời — mình đang muốn đặt câu hỏi cho chú Minh mà!"
+        }
+      ]
+    },
+    {
+      "id": "b06_leo_lived",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Sân Điện & Cửu Đỉnh · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_palace_courtyard.webp?v=12.0.2",
+      "text_en": "Who lived here in the past? This place is full of history!",
+      "text_vi": "Ngày xưa ai đã sống ở đây ạ? Nơi này tràn đầy dấu ấn lịch sử!",
+      "voice_en": "assets/audio/ep03_3/b04_leo_lived.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌿 Sân Điện Hoa Sứ!",
+      "next": "b07_minh_royal"
+    },
+    {
+      "id": "b07_minh_royal",
+      "type": "dialogue",
+      "speaker": "historian_minh",
+      "speaker_label": "Chú Minh · Hướng Dẫn Viên Di Sản",
+      "location_badge": "Sân Điện & Cửu Đỉnh · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_palace_courtyard.webp?v=12.0.2",
+      "text_en": "The royal family lived here. Let's walk through the quiet courtyard!",
+      "text_vi": "Hoàng gia đã sống ở đây. Nào, {{call}} và Leo cùng chú đi dạo qua khoảng sân yên tĩnh này nhé!",
+      "voice_en": "assets/audio/ep03_3/b05_minh_royal.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_choice_praise"
+    },
+    {
+      "id": "b08_choice_praise",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} cảm thán về Đại Nội Huế",
+      "location_badge": "Sân Điện & Cửu Đỉnh · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_palace_courtyard.webp?v=12.0.2",
+      "prompt": "Nghe Chú Minh kể chuyện Triều Nguyễn thật cuốn hút! {{call}} khen nơi này tràn đầy lịch sử nhé:",
+      "options": [
+        {
+          "label": "This place is full of history!",
+          "sub": "Nơi này tràn đầy dấu ấn lịch sử!",
+          "speak_en": "This place is full of history!",
+          "correct": true,
+          "explain": "Rất hay! 'This place is full of history!' là câu khen cực kỳ tinh tế khi thăm bảo tàng hay cố đô.",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "It was built over two hundred years ago.",
+          "sub": "Nó được xây cách đây hơn hai trăm năm.",
+          "speak_en": "It was built over two hundred years ago.",
+          "correct": false,
+          "wrong_msg": "Câu này kể năm xây — để khen nơi này tràn đầy lịch sử thì chọn 'This place is full of history!' nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Bài 3.3 · Đại Nội Huế",
+      "bg": "assets/images/backgrounds/bg_hue_palace_courtyard.webp?v=12.0.2",
+      "text_vi": "Quá đỉnh {{call}} ơi! {{call}} vừa chinh phục thì quá khứ và mẫu câu hỏi lịch sử ngay giữa Đại Nội Huế cổ kính. Nhận Con Dấu Ngọ Môn rồi chiều nay tụi mình ra Sông Hương ngắm hoàng hôn tím nhé!",
+      "grammar_tip": "Mẹo nhớ nhanh: Hỏi năm xây dùng 'When was ... built?' · Trả lời dùng 'It was built over ... years ago.' · Khen di tích dùng 'This place is full of history!'",
+      "set_flag": {
+        "completed_ep03_3_hue_citadel": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "When was this palace built?",
+      "vi": "Cung điện này được xây từ khi nào ạ?"
+    },
+    {
+      "en": "It was built over two hundred years ago.",
+      "vi": "Nó được xây cách đây hơn hai trăm năm."
+    },
+    {
+      "en": "Who lived here in the past?",
+      "vi": "Ngày xưa ai đã sống ở đây ạ?"
+    },
+    {
+      "en": "The royal family lived here.",
+      "vi": "Hoàng gia đã sống ở đây."
+    },
+    {
+      "en": "This place is full of history!",
+      "vi": "Nơi này tràn đầy dấu ấn lịch sử!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_ngomon",
+    "name": "Con Dấu Ngọ Môn",
+    "subtitle": "Hoàn thành Bài 3.3 · Kinh Thành Cổ Kính Đại Nội Huế"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "historian_minh",
+      "label": "Chú Minh"
+    }
+  ]
+}

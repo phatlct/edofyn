@@ -1,0 +1,311 @@
+{
+  "id": "ep07_1_phuquoc_resort",
+  "city": "Phú Quốc",
+  "title": "Hỏi Đường Ra Biển & Đặt Xe",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_phuquoc_baisao_beach.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/phuquoc_driver_binh.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "How far is it to Sao Beach?",
+      "phonetic": "Hao fa iz ít tu Sao Bi-ch?",
+      "vi": "Từ đây ra Bãi Sao bao xa ạ?",
+      "tip": "'How far is it to + địa điểm?' là câu hỏi khoảng cách cực chuẩn khi đi du lịch ở bất cứ đâu."
+    },
+    {
+      "en": "Can you call a taxi for us?",
+      "phonetic": "Ken iu ko-l ơ ték-xi fo ớt-x?",
+      "vi": "Chú gọi giúp tụi con một chiếc taxi được không ạ?",
+      "tip": "'Call a taxi' = gọi taxi; dùng ở sảnh khách sạn, resort hay quán ăn đều cực kỳ tự nhiên."
+    },
+    {
+      "en": "It takes about fifteen minutes by car.",
+      "phonetic": "Ít tâyk-x ơ-bao phíp-tin mí-nịt-x bai ka.",
+      "vi": "Đi ô tô mất khoảng mười lăm phút nhé.",
+      "tip": "'It takes about + thời gian + by car / on foot' = mất khoảng bao lâu nếu đi bằng ô tô / đi bộ."
+    },
+    {
+      "en": "Please drop us off at the beach gate.",
+      "phonetic": "P-li-z đ-róp ớt-x óp ét đơ bi-ch gây-t.",
+      "vi": "Chú cho tụi con xuống ở cổng bãi biển nhé ạ.",
+      "tip": "'Drop someone off at...' = thả khách xuống tại điểm nào đó — câu phải biết khi đi taxi, xe công nghệ!"
+    },
+    {
+      "en": "Wait for us here at five, please.",
+      "phonetic": "Quây-t fo ớt-x hia ét phai-v, p-li-z.",
+      "vi": "Năm giờ chú đợi tụi con ở đây nhé ạ.",
+      "tip": "'Wait for us here' = đợi tụi mình ở đây; thêm giờ 'at five' để hẹn bác tài quay lại đón cực gọn."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi khoảng cách ra Bãi Sao:",
+      "target_en": "How far is it to Sao Beach?",
+      "options": [
+        {
+          "en": "How far is it to Sao Beach?",
+          "vi": "Từ đây ra Bãi Sao bao xa ạ?",
+          "correct": true
+        },
+        {
+          "en": "Can you call a taxi for us?",
+          "vi": "Chú gọi giúp tụi con một chiếc taxi được không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Wait for us here at five, please.",
+          "vi": "Năm giờ chú đợi tụi con ở đây nhé ạ.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để nhờ bác tài cho xuống ở cổng bãi biển: 'Chú cho tụi con xuống ở cổng bãi biển nhé ạ.'",
+      "target_tokens": [
+        "Please",
+        "drop",
+        "us",
+        "off",
+        "at",
+        "the",
+        "beach",
+        "gate."
+      ],
+      "distractors": [
+        "taxi"
+      ],
+      "translation_vi": "Chú cho tụi con xuống ở cổng bãi biển nhé ạ."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_pq_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 7 Phú Quốc",
+      "location_badge": "Season 2 · Đảo Ngọc Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} và Mia đặt chân tới Đảo Ngọc Phú Quốc nắng vàng rực rỡ! Vừa ra khỏi sảnh resort hoa giấy, tụi mình muốn đi ngay tới Bãi Sao cát trắng mịn nổi tiếng. Trước cổng có Chú Bình tài xế siêu thân thiện đang đậu xe — cùng học cách hỏi đường và đặt xe cực mượt nhé!",
+      "next": "b02_mia_far"
+    },
+    {
+      "id": "b02_mia_far",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Cổng Resort · Đảo Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2",
+      "text_en": "Good afternoon! Excuse me, how far is it to Sao Beach?",
+      "text_vi": "Chào buổi chiều chú ạ! Xin lỗi cho con hỏi, từ đây ra Bãi Sao bao xa ạ?",
+      "voice_en": "assets/audio/ep07_1/b01_mia_far.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏝️ Chào Đảo Ngọc Phú Quốc!",
+      "next": "b03_binh_welcome"
+    },
+    {
+      "id": "b03_binh_welcome",
+      "type": "dialogue",
+      "speaker": "phuquoc_driver_binh",
+      "speaker_label": "Chú Bình · Tài Xế Đảo Ngọc",
+      "location_badge": "Cổng Resort · Đảo Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2",
+      "text_en": "Welcome to Phu Quoc Island! It takes about fifteen minutes by car.",
+      "text_vi": "Chào mừng {{call}} và Mia tới đảo ngọc Phú Quốc! Từ đây ra Bãi Sao mất khoảng 15 phút đi ô tô thôi ạ.",
+      "voice_en": "assets/audio/ep07_1/b02_binh_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🚕 Chỉ 15 Phút Tới Biển!",
+      "next": "b03b_choice_call_taxi"
+    },
+    {
+      "id": "b03b_choice_call_taxi",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi đặt xe ra Bãi Sao",
+      "location_badge": "Sảnh Resort · Đảo Ngọc Phú Quốc",
+      "prompt": "Bãi Sao chỉ cách có 15 phút đi xe! Mia quay sang nhờ {{call}} hỏi gọi xe taxi cho cả nhóm nhé:",
+      "options": [
+        {
+          "label": "Can you call a taxi for us?",
+          "sub": "Chú gọi giúp tụi cháu một chiếc taxi được không ạ?",
+          "speak_en": "Can you call a taxi for us?",
+          "correct": true,
+          "next": "b04_mia_taxi"
+        },
+        {
+          "label": "Wait for us here at five, please.",
+          "sub": "Chú đợi tụi cháu ở đây lúc 5 giờ nhé ạ.",
+          "speak_en": "Wait for us here at five, please.",
+          "correct": false,
+          "wrong_msg": "Mình còn chưa lên xe ra bãi biển — gọi xe trước ('Can you call a taxi for us?') nhé!"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2"
+    },
+    {
+      "id": "b04_mia_taxi",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Cổng Resort · Đảo Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2",
+      "text_en": "That is so close! Can you drive us there, please?",
+      "text_vi": "Gần quá ạ! Chú chở tụi con ra đó được không ạ?",
+      "voice_en": "assets/audio/ep07_1/b03_mia_taxi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_drop"
+    },
+    {
+      "id": "b05_choice_drop",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} dặn điểm xuống xe ở cổng bãi biển",
+      "location_badge": "Trên Đường Ra Bãi Sao · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_resort_gate.webp?v=12.0.2",
+      "prompt": "Xe vừa lăn bánh gần tới Bãi Sao — {{call}} nói giúp Mia câu nhờ Chú Bình cho xuống ngay cổng bãi biển nhé:",
+      "options": [
+        {
+          "label": "Please drop us off at the beach gate.",
+          "sub": "Chú cho tụi con xuống ở cổng bãi biển nhé ạ.",
+          "speak_en": "Please drop us off at the beach gate.",
+          "correct": true,
+          "explain": "Chuẩn tài xế quốc tế! Cụm 'drop us off at + địa điểm' cực hữu ích mỗi khi đi taxi hoặc xe công nghệ.",
+          "next": "b06_binh_drop"
+        },
+        {
+          "label": "How far is it to Sao Beach?",
+          "sub": "Từ đây ra Bãi Sao bao xa ạ?",
+          "speak_en": "How far is it to Sao Beach?",
+          "correct": false,
+          "wrong_msg": "Mình đã hỏi khoảng cách rồi — giờ chọn câu dặn điểm xuống xe ('drop us off') nhé!"
+        },
+        {
+          "label": "Can you call a taxi for us?",
+          "sub": "Chú gọi giúp tụi con một chiếc taxi được không ạ?",
+          "speak_en": "Can you call a taxi for us?",
+          "correct": false,
+          "wrong_msg": "Mình đang ngồi trên xe Chú Bình rồi — dặn chú cho xuống ở cổng bãi biển nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_binh_drop",
+      "type": "dialogue",
+      "speaker": "phuquoc_driver_binh",
+      "speaker_label": "Chú Bình · Tài Xế Đảo Ngọc",
+      "location_badge": "Bãi Sao · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_baisao_beach.webp?v=12.0.2",
+      "text_en": "Hop in! I will drop you off right at the beach gate.",
+      "text_vi": "Lên xe nào! Chú sẽ thả hai con xuống ngay cổng Bãi Sao luôn.",
+      "voice_en": "assets/audio/ep07_1/b04_binh_drop.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌊 Tới Bãi Sao Rồi!",
+      "next": "b07_choice_wait"
+    },
+    {
+      "id": "b07_choice_wait",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hẹn Chú Bình 5 giờ quay lại đón",
+      "location_badge": "Bãi Sao · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_baisao_beach.webp?v=12.0.2",
+      "prompt": "Trước khi chạy xuống biển chụp ảnh xích đu cây dừa, {{call}} hẹn Chú Bình năm giờ đợi tụi mình ở đây nhé:",
+      "options": [
+        {
+          "label": "Wait for us here at five, please.",
+          "sub": "Năm giờ chú đợi tụi con ở đây nhé ạ.",
+          "speak_en": "Wait for us here at five, please.",
+          "correct": true,
+          "explain": "Rất rõ ràng và lịch sự! 'Wait for us here at + giờ' giúp hẹn giờ đón cực chuẩn xác.",
+          "next": "b08_mia_wait"
+        },
+        {
+          "label": "It takes about fifteen minutes by car.",
+          "sub": "Đi ô tô mất khoảng mười lăm phút nhé.",
+          "speak_en": "It takes about fifteen minutes by car.",
+          "correct": false,
+          "wrong_msg": "Câu này nói thời gian đi xe — chọn câu hẹn chú đợi lúc năm giờ ('Wait for us here at five') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_wait",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Bãi Sao · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_baisao_beach.webp?v=12.0.2",
+      "text_en": "Thank you so much! Look at that white sand and turquoise water!",
+      "text_vi": "Cảm ơn chú nhiều lắm! {{call}} nhìn bãi cát trắng mịn với nước biển xanh ngọc kìa!",
+      "voice_en": "assets/audio/ep07_1/b05_mia_wait.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "✨ Cát Trắng Biển Xanh Ngọc!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Phú Quốc",
+      "location_badge": "Hoàn Thành Bài 7.1 · Bãi Sao Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_baisao_beach.webp?v=12.0.2",
+      "text_vi": "Quá mượt {{call}} ơi! Hỏi bao xa, gọi taxi, dặn điểm xuống xe và hẹn giờ đón — đi đảo hay đi nước ngoài đều dùng ngay được! Nhận Con Dấu Bãi Sao và mở ngay Bộ Đồ Đảo Ngọc Phú Quốc vẽ riêng cho cả {{call}} lẫn Bé Dofyn trong Tủ Đồ nhé!",
+      "grammar_tip": "Combo đặt xe thực chiến: 'How far is it to...?' · 'Can you call a taxi for us?' · 'Please drop us off at...' · 'Wait for us here at five, please.'",
+      "set_flag": {
+        "completed_ep07_1_phuquoc_resort": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "How far is it to Sao Beach?",
+      "vi": "Từ đây ra Bãi Sao bao xa ạ?"
+    },
+    {
+      "en": "Can you call a taxi for us?",
+      "vi": "Chú gọi giúp tụi con một chiếc taxi được không ạ?"
+    },
+    {
+      "en": "It takes about fifteen minutes by car.",
+      "vi": "Đi ô tô mất khoảng mười lăm phút nhé."
+    },
+    {
+      "en": "Please drop us off at the beach gate.",
+      "vi": "Chú cho tụi con xuống ở cổng bãi biển nhé ạ."
+    },
+    {
+      "en": "Wait for us here at five, please.",
+      "vi": "Năm giờ chú đợi tụi con ở đây nhé ạ."
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_phuquoc_baisao",
+    "name": "Con Dấu Bãi Sao",
+    "subtitle": "Season 2 · Bài 7.1 Bãi Sao Phú Quốc"
+  },
+  "reward_items": [
+    "outfit_phuquoc_island"
+  ],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "phuquoc_driver_binh",
+      "label": "Chú Bình"
+    }
+  ]
+}

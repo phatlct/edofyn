@@ -1,0 +1,306 @@
+{
+  "id": "ep07_3_phuquoc_lost",
+  "city": "Phú Quốc",
+  "title": "Mia Quên Kính Râm & Tìm Đồ",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_phuquoc_night_market.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_phuquoc_night_market.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_phuquoc_info_booth.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/phuquoc_guard_tuan.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "I think I lost my sunglasses.",
+      "phonetic": "Ai thinh-k ai ló-xt mai xăn-g-lá-xịz.",
+      "vi": "Mình nghĩ là mình làm rơi mất kính râm rồi.",
+      "tip": "'I lost my + đồ vật' (phone, bag, wallet, sunglasses) là câu sinh tồn cực quan trọng khi đi du lịch!"
+    },
+    {
+      "en": "Did anyone find a pair of sunglasses?",
+      "phonetic": "Đít é-ni-quăn phai-đ ơ pe ợp xăn-g-lá-xịz?",
+      "vi": "Có ai nhặt được một chiếc kính râm không ạ?",
+      "tip": "'Did anyone find...?' = Có ai tìm thấy / nhặt được... không? Cực lịch sự khi hỏi ở quầy lễ tân hoặc quầy thông tin."
+    },
+    {
+      "en": "They are round and brown.",
+      "phonetic": "Đây a rao-đ en b-rao-n.",
+      "vi": "Kính gọng tròn và màu nâu ạ.",
+      "tip": "Mô tả đồ thất lạc siêu dễ: hình dáng ('round' = tròn, 'square' = vuông) + màu sắc ('brown' = nâu, 'black' = đen)."
+    },
+    {
+      "en": "I left them near the ice cream stall.",
+      "phonetic": "Ai lép-t đem nia đơ ai-x k-ri-m x-to-l.",
+      "vi": "Mình để quên ở gần quầy kem ạ.",
+      "tip": "'I left it / them near...' = Mình để quên nó ở gần... ('left' là quá khứ của 'leave')."
+    },
+    {
+      "en": "Yes, those are mine! Thank you!",
+      "phonetic": "Iét-x, đâu-z a mai-n! Theng-k iu!",
+      "vi": "Đúng rồi, cái đó của mình! Cảm ơn anh nhiều!",
+      "tip": "'Mine' = của mình ('Those are mine!' dùng cho số nhiều như kính, giày; số ít dùng 'That is mine!')."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi xem có ai nhặt được kính râm không:",
+      "target_en": "Did anyone find a pair of sunglasses?",
+      "options": [
+        {
+          "en": "Did anyone find a pair of sunglasses?",
+          "vi": "Có ai nhặt được một chiếc kính râm không ạ?",
+          "correct": true
+        },
+        {
+          "en": "They are round and brown.",
+          "vi": "Kính gọng tròn và màu nâu ạ.",
+          "correct": false
+        },
+        {
+          "en": "I left them near the ice cream stall.",
+          "vi": "Mình để quên ở gần quầy kem ạ.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để mô tả chiếc kính: 'Kính gọng tròn và màu nâu ạ.'",
+      "target_tokens": [
+        "They",
+        "are",
+        "round",
+        "and",
+        "brown."
+      ],
+      "distractors": [
+        "mine"
+      ],
+      "translation_vi": "Kính gọng tròn và màu nâu ạ."
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_market_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 7 Phú Quốc",
+      "location_badge": "Season 2 · Chợ Đêm Dương Đông",
+      "bg": "assets/images/backgrounds/bg_phuquoc_night_market.webp?v=12.0.2",
+      "text_vi": "Tối nay Chợ Đêm Dương Đông lên đèn vàng rực rỡ và thơm nức mùi kem dừa với hải sản nướng! Đang đi dạo vui vẻ thì Mia bỗng giật mình sờ túi — chiếc kính râm yêu thích biến đâu mất tiêu rồi! Tụi mình chạy ngay tới quầy Hỗ Trợ Du Khách gặp Anh Tuấn để báo mất đồ và mô tả chiếc kính nhé {{call}}!",
+      "next": "b02_mia_lost"
+    },
+    {
+      "id": "b02_mia_lost",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Chợ Đêm Dương Đông · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_night_market.webp?v=12.0.2",
+      "text_en": "Oh no! Excuse me, I think I lost my sunglasses at the market.",
+      "text_vi": "Ôi không! Xin lỗi anh, mình nghĩ là mình làm rơi mất kính râm ở chợ rồi.",
+      "voice_en": "assets/audio/ep07_3/b01_mia_lost.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🕶️ Quên Kính Râm Rồi!",
+      "next": "b03_tuan_ask"
+    },
+    {
+      "id": "b03_tuan_ask",
+      "type": "dialogue",
+      "speaker": "phuquoc_guard_tuan",
+      "speaker_label": "Anh Tuấn · Quầy Hỗ Trợ Chợ Đêm",
+      "location_badge": "Quầy Hỗ Trợ Du Khách · Dương Đông",
+      "bg": "assets/images/backgrounds/bg_phuquoc_info_booth.webp?v=12.0.2",
+      "text_en": "Do not worry! What do they look like, and where did you leave them?",
+      "text_vi": "Đừng lo lắng {{call}} và Mia ơi! Kính trông như thế nào và hai cháu để quên ở khu nào nhỉ?",
+      "voice_en": "assets/audio/ep07_3/b02_tuan_ask.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌟 Đừng Lo, Để Anh Tìm!",
+      "next": "b03b_choice_describe_lost"
+    },
+    {
+      "id": "b03b_choice_describe_lost",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} giúp Mia mô tả chiếc kính râm",
+      "location_badge": "Quầy Hỗ Trợ · Chợ Đêm Phú Quốc",
+      "prompt": "Mia đang hơi cuống! {{call}} giúp Mia cung cấp 1 thông tin cho Chú Tuấn dễ tìm nhé (cả 2 đều đúng):",
+      "options": [
+        {
+          "label": "They are round and brown.",
+          "sub": "Kính gọng tròn và màu nâu ạ.",
+          "speak_en": "They are round and brown.",
+          "correct": true,
+          "next": "b04_mia_describe"
+        },
+        {
+          "label": "I left them near the ice cream stall.",
+          "sub": "Tụi cháu để quên gần quầy kem ạ.",
+          "speak_en": "I left them near the ice cream stall.",
+          "correct": true,
+          "next": "b04_mia_describe"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_phuquoc_info_booth.webp?v=12.0.2"
+    },
+    {
+      "id": "b04_mia_describe",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Hỗ Trợ Du Khách · Dương Đông",
+      "bg": "assets/images/backgrounds/bg_phuquoc_info_booth.webp?v=12.0.2",
+      "text_en": "They are round and brown. I left them near the ice cream stall.",
+      "text_vi": "Kính gọng tròn và màu nâu ạ. Mình để quên ở gần quầy kem dừa.",
+      "voice_en": "assets/audio/ep07_3/b03_mia_describe.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_find"
+    },
+    {
+      "id": "b05_choice_find",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi xem có ai nhặt được kính không",
+      "location_badge": "Quầy Hỗ Trợ Du Khách · Dương Đông",
+      "bg": "assets/images/backgrounds/bg_phuquoc_info_booth.webp?v=12.0.2",
+      "prompt": "{{call}} hỏi Anh Tuấn thật lịch sự xem có ai vừa nhặt được một chiếc kính râm mang tới quầy không nhé:",
+      "options": [
+        {
+          "label": "Did anyone find a pair of sunglasses?",
+          "sub": "Có ai nhặt được một chiếc kính râm không ạ?",
+          "speak_en": "Did anyone find a pair of sunglasses?",
+          "correct": true,
+          "explain": "Cực kỳ chuẩn xác! Cứ dùng 'Did anyone find + đồ vật?' là hỏi tìm đồ thất lạc ở sân bay, khách sạn hay chợ đêm đều gọn gàng.",
+          "next": "b06_tuan_found"
+        },
+        {
+          "label": "I think I lost my sunglasses.",
+          "sub": "Mình nghĩ là mình làm rơi mất kính râm rồi.",
+          "speak_en": "I think I lost my sunglasses.",
+          "correct": false,
+          "wrong_msg": "Mia vừa báo mất rồi — giờ mình hỏi xem có ai nhặt được ('Did anyone find...') không nhé!"
+        },
+        {
+          "label": "Yes, those are mine! Thank you!",
+          "sub": "Đúng rồi, cái đó của mình! Cảm ơn anh nhiều!",
+          "speak_en": "Yes, those are mine! Thank you!",
+          "correct": false,
+          "wrong_msg": "Anh Tuấn chưa đưa kính ra đâu — hỏi xem có ai nhặt được trước nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_tuan_found",
+      "type": "dialogue",
+      "speaker": "phuquoc_guard_tuan",
+      "speaker_label": "Anh Tuấn · Quầy Hỗ Trợ Chợ Đêm",
+      "location_badge": "Quầy Hỗ Trợ Du Khách · Dương Đông",
+      "bg": "assets/images/backgrounds/bg_phuquoc_info_booth.webp?v=12.0.2",
+      "text_en": "Lucky you! A kind vendor just brought these here. Are these yours?",
+      "text_vi": "May quá! Một cô bán hàng tốt bụng vừa mang chiếc kính này tới đây. Có phải kính của bạn đây không?",
+      "voice_en": "assets/audio/ep07_3/b04_tuan_found.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎉 Tìm Thấy Rồi Nè!",
+      "next": "b07_choice_mine"
+    },
+    {
+      "id": "b07_choice_mine",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} xác nhận đúng kính của Mia và cảm ơn",
+      "location_badge": "Quầy Hỗ Trợ Du Khách · Dương Đông",
+      "bg": "assets/images/backgrounds/bg_phuquoc_info_booth.webp?v=12.0.2",
+      "prompt": "Đúng y chang chiếc kính râm gọng tròn màu nâu của Mia rồi! {{call}} xác nhận và cảm ơn Anh Tuấn nào:",
+      "options": [
+        {
+          "label": "Yes, those are mine! Thank you!",
+          "sub": "Đúng rồi, cái đó của mình! Cảm ơn anh nhiều!",
+          "speak_en": "Yes, those are mine! Thank you!",
+          "correct": true,
+          "explain": "Tuyệt vời! 'Yes, those are mine!' là câu nhận lại đồ thất lạc ngắn gọn và tự nhiên nhất.",
+          "next": "b08_mia_mine"
+        },
+        {
+          "label": "I left them near the ice cream stall.",
+          "sub": "Mình để quên ở gần quầy kem ạ.",
+          "speak_en": "I left them near the ice cream stall.",
+          "correct": false,
+          "wrong_msg": "Tìm thấy kính rồi nè — chọn câu xác nhận đúng đồ của mình và cảm ơn anh ấy nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_mia_mine",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Chợ Đêm Dương Đông · Phú Quốc",
+      "bg": "assets/images/backgrounds/bg_phuquoc_night_market.webp?v=12.0.2",
+      "text_en": "Yes, those are mine! Thank you so much! What a relief!",
+      "text_vi": "Đúng kính của mình rồi {{call}} ơi! Cảm ơn chú Tuấn nhiều lắm! Nhẹ cả người!",
+      "voice_en": "assets/audio/ep07_3/b05_mia_mine.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💛 Nhẹ Cả Người!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Phú Quốc",
+      "location_badge": "Hoàn Thành Bài 7.3 · Chợ Đêm Dương Đông",
+      "bg": "assets/images/backgrounds/bg_phuquoc_night_market.webp?v=12.0.2",
+      "text_vi": "Thở phào nhẹ nhõm {{call}} ơi! Biết báo mất đồ, mô tả hình dáng màu sắc và xác nhận nhận lại đồ là kỹ năng cứu nguy cực kỳ thiết thực mỗi khi đi chơi xa! Nhận ngay Con Dấu Chợ Đêm nhé!",
+      "grammar_tip": "Combo tìm đồ thất lạc: 'I think I lost my...' · 'Did anyone find...?' · 'I left them near...' · 'Yes, those are mine!'",
+      "set_flag": {
+        "completed_ep07_3_phuquoc_lost": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "I think I lost my sunglasses.",
+      "vi": "Mình nghĩ là mình làm rơi mất kính râm rồi."
+    },
+    {
+      "en": "Did anyone find a pair of sunglasses?",
+      "vi": "Có ai nhặt được một chiếc kính râm không ạ?"
+    },
+    {
+      "en": "They are round and brown.",
+      "vi": "Kính gọng tròn và màu nâu ạ."
+    },
+    {
+      "en": "I left them near the ice cream stall.",
+      "vi": "Mình để quên ở gần quầy kem ạ."
+    },
+    {
+      "en": "Yes, those are mine! Thank you!",
+      "vi": "Đúng rồi, cái đó của mình! Cảm ơn anh nhiều!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_phuquoc_nightmarket",
+    "name": "Con Dấu Chợ Đêm",
+    "subtitle": "Season 2 · Bài 7.3 Chợ Đêm Dương Đông"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "phuquoc_guard_tuan",
+      "label": "Chú Tuấn"
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "id": "ep11_1_muine_surf",
+  "city": "Mũi Né",
+  "title": "Bài 11.1 · Đăng Ký Lớp Lướt Ván",
+  "level": 4,
+  "ambient": "beach_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "muine_coach_bao",
+      "label": "Anh Bảo"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/muine_coach_bao.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Can we sign up for a beginner surf class?",
+      "phonetic": "Ken quy xai-n ắp pho ơ bi-ghín-nơ xơ-f c-lát-x?",
+      "vi": "Tụi mình đăng ký lớp lướt ván cho người mới được không?",
+      "tip": "'Sign up for + tên lớp/hoạt động' = đăng ký tham gia một khóa học hay câu lạc bộ."
+    },
+    {
+      "en": "Is the surfboard rental included?",
+      "phonetic": "I-z đơ xơ-f-bo-đ ren-tồ in-c-luu-địt?",
+      "vi": "Giá lớp đã bao gồm thuê ván lướt sóng chưa ạ?",
+      "tip": "Mẫu câu hỏi chi phí cực hữu ích khi đi du lịch: 'Is [dịch vụ/đồ thuê] included?'."
+    },
+    {
+      "en": "Let's practice standing on the sand first!",
+      "phonetic": "Lét-x p-rác-tịt-x x-tan-đing on đơ xan-đ phơ-x-t!",
+      "vi": "Tụi mình tập đứng trên cát trước đi!",
+      "tip": "Sau 'practice' luôn dùng động từ đuôi '-ing': 'practice standing' (tập đứng)."
+    },
+    {
+      "en": "Let's try paddling in the shallow water!",
+      "phonetic": "Lét-x t-rai pát-đơ-ling in đơ sá-lâu quó-tơ!",
+      "vi": "Tụi mình thử quạt tay trên ván ở vùng nước cạn đi!",
+      "tip": "'Shallow water' = vùng nước cạn an toàn cho người mới tập."
+    },
+    {
+      "en": "How do I keep my balance on the board?",
+      "phonetic": "Hao đu ai kíp mai bá-lần-x on đơ bo-đ?",
+      "vi": "Làm sao để em giữ thăng bằng trên tấm ván ạ?",
+      "tip": "'Keep my balance' = giữ thăng bằng. Dùng 'How do I + động từ?' khi nhờ hướng dẫn cách làm."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi đăng ký lớp lướt ván cho người mới:",
+      "target_en": "Can we sign up for a beginner surf class?",
+      "options": [
+        {
+          "en": "Can we sign up for a beginner surf class?",
+          "vi": "Tụi mình đăng ký lớp lướt ván cho người mới được không?",
+          "correct": true
+        },
+        {
+          "en": "Is the surfboard rental included?",
+          "vi": "Giá lớp đã bao gồm thuê ván lướt sóng chưa ạ?",
+          "correct": false
+        },
+        {
+          "en": "How do I keep my balance on the board?",
+          "vi": "Làm sao để em giữ thăng bằng trên tấm ván ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi: 'Giá lớp đã bao gồm thuê ván lướt sóng chưa ạ?'",
+      "target_tokens": [
+        "Is",
+        "the",
+        "surfboard",
+        "rental",
+        "included?"
+      ],
+      "distractors": [
+        "sand"
+      ],
+      "translation_vi": "Giá lớp đã bao gồm thuê ván lướt sóng chưa ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe câu hỏi bí quyết giữ thăng bằng trên ván rồi chọn đáp án đúng:",
+      "target_en": "How do I keep my balance on the board?",
+      "options": [
+        {
+          "en": "How do I keep my balance on the board?",
+          "vi": "Làm sao để em giữ thăng bằng trên tấm ván ạ?",
+          "correct": true
+        },
+        {
+          "en": "Let's practice standing on the sand first!",
+          "vi": "Tụi mình tập đứng trên cát trước đi!",
+          "correct": false
+        },
+        {
+          "en": "Let's try paddling in the shallow water!",
+          "vi": "Tụi mình thử quạt tay trên ván ở vùng nước cạn đi!",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Can we sign up for a beginner surf class?",
+      "vi": "Tụi mình đăng ký lớp lướt ván cho người mới được không?"
+    },
+    {
+      "en": "Is the surfboard rental included?",
+      "vi": "Giá lớp đã bao gồm thuê ván lướt sóng chưa ạ?"
+    },
+    {
+      "en": "Let's practice standing on the sand first!",
+      "vi": "Tụi mình tập đứng trên cát trước đi!"
+    },
+    {
+      "en": "Let's try paddling in the shallow water!",
+      "vi": "Tụi mình thử quạt tay trên ván ở vùng nước cạn đi!"
+    },
+    {
+      "en": "How do I keep my balance on the board?",
+      "vi": "Làm sao để em giữ thăng bằng trên tấm ván ạ?"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_muine_surf",
+    "name": "Con Dấu Lướt Sóng Mũi Né",
+    "subtitle": "Chặng 11 · Mũi Né (Bài 11.1)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chào Mũi Né Nắng Gió",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "text_vi": "Chào mừng đến Chặng 11 · Mũi Né! Trời xanh trong vắt, gió biển mát rượi và những cánh diều lướt ván đủ màu bay rợp trời. {{call}}, Kenji và Bé Dofyn ghé chòi lướt ván tre nứa bên bờ biển để gặp Anh Bảo — huấn luyện viên lướt sóng siêu thân thiện!",
+      "next": "b02_bao_hi"
+    },
+    {
+      "id": "b02_bao_hi",
+      "type": "dialogue",
+      "speaker": "muine_coach_bao",
+      "speaker_label": "Anh Bảo · Huấn Luyện Viên Lướt Ván",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "text_en": "Welcome to Mui Ne Surf Club! The waves are super gentle today. Are you guys ready to catch your first wave?",
+      "text_vi": "Chào mừng tới Câu lạc bộ Lướt Ván Mũi Né! Hôm nay sóng rất êm luôn. Hai bạn sẵn sàng đón con sóng đầu tiên chưa nào?",
+      "voice_en": "assets/audio/ep11_1/b01_bao_hi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🏄 Sóng Êm Mũi Né!",
+      "next": "b03_choice_signup"
+    },
+    {
+      "id": "b03_choice_signup",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "prompt": "Đúng lúc sóng êm cực hợp cho người mới! {{call}} hỏi Anh Bảo để đăng ký lớp lướt ván cơ bản nhé:",
+      "options": [
+        {
+          "label": "Can we sign up for a beginner surf class?",
+          "sub": "Tụi mình đăng ký lớp lướt ván cho người mới được không?",
+          "speak_en": "Can we sign up for a beginner surf class?",
+          "correct": true,
+          "next": "b04_bao_yes"
+        },
+        {
+          "label": "How do I keep my balance on the board?",
+          "sub": "Làm sao để em giữ thăng bằng trên tấm ván ạ?",
+          "speak_en": "How do I keep my balance on the board?",
+          "correct": false,
+          "wrong_msg": "Khoan hỏi cách giữ thăng bằng đã {{call}} ơi — mình đăng ký lớp học ('Can we sign up for a beginner surf class?') trước đã nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_bao_yes",
+      "type": "dialogue",
+      "speaker": "muine_coach_bao",
+      "speaker_label": "Anh Bảo · Huấn Luyện Viên Lướt Ván",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "text_en": "Of course! We have a one-hour beginner lesson starting right now. I'll stay right beside you in the water.",
+      "text_vi": "Được quá đi chứ! Tụi anh có lớp người mới 1 tiếng bắt đầu ngay bây giờ luôn. Anh sẽ theo sát ngay bên cạnh hai bạn dưới nước.",
+      "voice_en": "assets/audio/ep11_1/b02_bao_yes.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_kenji_gear"
+    },
+    {
+      "id": "b05_kenji_gear",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "text_en": "Awesome! Wait, we didn't bring any gear from Da Nang. Ask Bao if we need to pay extra for the boards!",
+      "text_vi": "Quá đã! Khoan đã {{call}}, tụi mình đâu có mang theo đồ lướt sóng từ Đà Nẵng. {{call}} hỏi Anh Bảo xem có phải trả thêm tiền thuê ván không nhé!",
+      "voice_en": "assets/audio/ep11_1/b06_kenji_gear.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b06_choice_rental"
+    },
+    {
+      "id": "b06_choice_rental",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "prompt": "Kenji nhắc đúng lúc ghê! {{call}} hỏi Anh Bảo xem giá lớp đã bao gồm thuê ván chưa:",
+      "options": [
+        {
+          "label": "Is the surfboard rental included?",
+          "sub": "Giá lớp đã bao gồm thuê ván lướt sóng chưa ạ?",
+          "speak_en": "Is the surfboard rental included?",
+          "correct": true,
+          "next": "b07_bao_included"
+        },
+        {
+          "label": "Let's practice standing on the sand first!",
+          "sub": "Tụi mình tập đứng trên cát trước đi!",
+          "speak_en": "Let's practice standing on the sand first!",
+          "correct": false,
+          "wrong_msg": "Kenji đang lo vụ tiền thuê ván kìa {{call}}! Hỏi Anh Bảo xem 'Is the surfboard rental included?' trước đã nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_bao_included",
+      "type": "dialogue",
+      "speaker": "muine_coach_bao",
+      "speaker_label": "Anh Bảo · Huấn Luyện Viên Lướt Ván",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "text_en": "Yes, totally included! You get a soft beginner board, a rash guard, and plenty of cold water. Now, how do you want to warm up?",
+      "text_vi": "Bao gồm trọn gói luôn rồi nha! Hai bạn được phát ván xốp cho người mới, áo chống nắng đi biển và nước mát uống thoải mái. Nào, giờ hai bạn muốn khởi động kiểu gì trước?",
+      "voice_en": "assets/audio/ep11_1/b03_bao_included.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_dofyn_board"
+    },
+    {
+      "id": "b08_dofyn_board",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Vận Động Viên Nhí",
+      "location_badge": "Chòi Lướt Ván Bãi Biển · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_surf_shack.webp?v=12.0.2",
+      "text_vi": "Trong lúc người lớn chọn ván, Bé Dofyn bò tót lên một tấm ván xốp màu xanh ngọc nằm trên cát, hai bàn tay mũm mĩm vỗ bộp bộp xuống ván rồi lắc lư người giả vờ lướt sóng tại chỗ! Anh Bảo với Kenji nhìn mà cười tít mắt!",
+      "comic_badge": "👶 Dofyn Lướt Ván Trên Cát!",
+      "next": "b09_branch_warmup"
+    },
+    {
+      "id": "b09_branch_warmup",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "prompt": "Ra tới bãi biển sóng vỗ rì rào rồi! {{call}} chọn cách khởi động mà mình thích cùng Kenji và Anh Bảo nhé (cả 2 đều đúng!):",
+      "options": [
+        {
+          "label": "Let's practice standing on the sand first!",
+          "sub": "Tụi mình tập đứng trên cát trước đi!",
+          "speak_en": "Let's practice standing on the sand first!",
+          "next": "b10a_bao_sand"
+        },
+        {
+          "label": "Let's try paddling in the shallow water!",
+          "sub": "Tụi mình thử quạt tay trên ván ở vùng nước cạn đi!",
+          "speak_en": "Let's try paddling in the shallow water!",
+          "next": "b10b_bao_water"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b10a_bao_sand",
+      "type": "dialogue",
+      "speaker": "muine_coach_bao",
+      "speaker_label": "Anh Bảo · Huấn Luyện Viên Lướt Ván",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "text_en": "Smart move! Lying flat and popping up on the sand builds great muscle memory. Watch my feet and copy me!",
+      "text_vi": "Chọn khéo lắm! Nằm sấp rồi bật dậy trên cát giúp cơ thể quen nhịp trước khi xuống nước. Nhìn chân anh làm mẫu rồi làm theo nha!",
+      "voice_en": "assets/audio/ep11_1/b04a_bao_sand.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_wobble"
+    },
+    {
+      "id": "b10b_bao_water",
+      "type": "dialogue",
+      "speaker": "muine_coach_bao",
+      "speaker_label": "Anh Bảo · Huấn Luyện Viên Lướt Ván",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "text_en": "Love the energy! The shallow water is super calm today, so let's wade in knee-deep and feel how the board floats!",
+      "text_vi": "Thích tinh thần này rồi đó! Vùng nước cạn hôm nay cực êm, mình lội ra ngang đầu gối để cảm nhận độ nổi của ván luôn nha!",
+      "voice_en": "assets/audio/ep11_1/b04b_bao_water.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_wobble"
+    },
+    {
+      "id": "b11_kenji_wobble",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "text_en": "Whoa! I tried standing up and wobbled like a penguin! How do surfers not fall right off?",
+      "text_vi": "Ối trời ơi! Mình vừa thử đứng dậy mà lắc lư y như chim cánh cụt luôn! Sao mấy người lướt ván không bị ngã tủm xuống nước hay vậy?!",
+      "voice_en": "assets/audio/ep11_1/b07_kenji_wobble.mp3?v=12.0.2",
+      "puppet_fx": "shock_shake",
+      "comic_badge": "🐧 Kenji Lắc Lư!",
+      "next": "b12_choice_balance"
+    },
+    {
+      "id": "b12_choice_balance",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "prompt": "Kenji hỏi đúng chỗ khó nhất rồi! {{call}} hỏi Anh Bảo bí quyết giữ thăng bằng trên ván nhé:",
+      "options": [
+        {
+          "label": "How do I keep my balance on the board?",
+          "sub": "Làm sao để em giữ thăng bằng trên tấm ván ạ?",
+          "speak_en": "How do I keep my balance on the board?",
+          "correct": true,
+          "next": "b13_bao_balance"
+        },
+        {
+          "label": "Is the surfboard rental included?",
+          "sub": "Giá lớp đã bao gồm thuê ván lướt sóng chưa ạ?",
+          "speak_en": "Is the surfboard rental included?",
+          "correct": false,
+          "wrong_msg": "Mình đang cầm ván tập rồi mà {{call}}! Hỏi Anh Bảo cách giữ thăng bằng ('How do I keep my balance on the board?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b13_bao_balance",
+      "type": "dialogue",
+      "speaker": "muine_coach_bao",
+      "speaker_label": "Anh Bảo · Huấn Luyện Viên Lướt Ván",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "text_en": "Bend your knees low, open your arms wide, and look straight ahead. Never look down at your feet!",
+      "text_vi": "Khuỵu gối thấp xuống, dang rộng hai tay ra và mắt nhìn thẳng về phía trước. Tuyệt đối đừng cúi xuống nhìn chân nha!",
+      "voice_en": "assets/audio/ep11_1/b05_bao_balance.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b14_dofyn_cheer"
+    },
+    {
+      "id": "b14_dofyn_cheer",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Cổ Động Viên Số 1",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "text_vi": "Nghe lời Anh Bảo, {{call}} khuỵu gối, dang tay và lướt vèo một mạch theo con sóng trắng xóa vào bờ! Ngồi dưới tán ô lá dừa mát rượi trên bãi cát, Bé Dofyn vỗ tay bôm bốp, nhảy tưng tưng cổ vũ siêu phấn khích!",
+      "comic_badge": "🌊 Lướt Sóng Thành Công!",
+      "next": "b15_kenji_cheer"
+    },
+    {
+      "id": "b15_kenji_cheer",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "text_en": "You actually rode that wave all the way in! High five! Mui Ne is already my favorite beach stop!",
+      "text_vi": "Đỉnh thật sự, {{call}} lướt trọn con sóng vào tận bờ luôn! Đập tay cái nào! Mũi Né chính thức thành điểm dừng biển yêu thích nhất của mình rồi!",
+      "voice_en": "assets/audio/ep11_1/b08_kenji_cheer.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b16_outro"
+    },
+    {
+      "id": "b16_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 11 Mũi Né",
+      "location_badge": "Bãi Biển Tập Lướt Ván · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_waves_lesson.webp?v=12.0.2",
+      "text_vi": "Tuyệt vời quá {{call}} ơi! {{call}} vừa chinh phục buổi lướt sóng đầu tiên và mở khóa Con Dấu Lướt Sóng Mũi Né! Nghỉ tay chút rồi sang phần luyện tập 5 câu thực chiến nha!"
+    }
+  ]
+}

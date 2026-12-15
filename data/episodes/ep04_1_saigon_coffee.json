@@ -1,0 +1,311 @@
+{
+  "id": "ep04_1_saigon_coffee",
+  "city": "Cà Phê Bệt & Nhà Thờ Đức Bà",
+  "title": "Sài Gòn Sáng Rực Nắng",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_saigon_notredame_park.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_saigon_notredame_park.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_saigon_vintage_cafe.webp?v=12.0.2",
+    "assets/images/npcs/barista_khoa.webp?v=12.0.2",
+    "assets/images/npcs/tourist.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Can you drop me off near the park?",
+      "phonetic": "Ken diu đróp mi óp nia đơ pạc?",
+      "vi": "Bạn cho mình xuống gần công viên được không?",
+      "tip": "'Drop someone off' = thả ai xuống xe. Câu cực kỳ thực chiến khi đi xe công nghệ hay taxi!"
+    },
+    {
+      "en": "I'd like an iced milk coffee, less sweet.",
+      "phonetic": "Ai-đ lai-k en ai-xt miu-k có-phi, lét-x x-uýt.",
+      "vi": "Cho mình một ly cà phê sữa đá, ít ngọt nhé.",
+      "tip": "'Less sweet' = ít ngọt; 'less ice' = ít đá; 'no sugar' = không đường — công thức gọi nước chuẩn bản xứ!"
+    },
+    {
+      "en": "This city is so lively!",
+      "phonetic": "Đít-x xí-ti iz xâu lai-v-li!",
+      "vi": "Thành phố này sôi động quá đi!",
+      "tip": "'Lively' = sôi động, tràn đầy năng lượng — từ chuẩn nhất để mô tả nhịp sống Sài Gòn."
+    },
+    {
+      "en": "Where is a good spot to relax?",
+      "phonetic": "Que iz ơ gút x-pót tu ri-léc-x?",
+      "vi": "Có chỗ nào hay để thư giãn không?",
+      "tip": "'A good spot' = một địa điểm hay ho / góc chill — nghe tự nhiên hơn hẳn 'a good place'."
+    },
+    {
+      "en": "Let's grab a coffee and chat!",
+      "phonetic": "Lét-x grép ơ có-phi en chét!",
+      "vi": "Làm ly cà phê rồi tán gẫu chút nhé!",
+      "tip": "'Grab a coffee' = ghé làm nhanh một ly cà phê; 'chat' = trò chuyện rôm rả."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu nhờ tài xế cho xuống gần công viên:",
+      "target_en": "Can you drop me off near the park?",
+      "options": [
+        {
+          "en": "Can you drop me off near the park?",
+          "vi": "Bạn cho mình xuống gần công viên được không?",
+          "correct": true
+        },
+        {
+          "en": "Where is a good spot to relax?",
+          "vi": "Có chỗ nào hay để thư giãn không?",
+          "correct": false
+        },
+        {
+          "en": "Let's grab a coffee and chat!",
+          "vi": "Làm ly cà phê rồi tán gẫu chút nhé!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để rủ bạn đi cà phê: 'Làm ly cà phê rồi tán gẫu chút nhé!'",
+      "target_tokens": [
+        "Let's",
+        "grab",
+        "a",
+        "coffee",
+        "and",
+        "chat!"
+      ],
+      "distractors": [
+        "drop"
+      ],
+      "translation_vi": "Làm ly cà phê rồi tán gẫu chút nhé!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_saigon_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hướng dẫn viên nhí",
+      "location_badge": "Nhà Thờ Đức Bà · Chặng 4 Sài Gòn & Miền Tây",
+      "bg": "assets/images/backgrounds/bg_saigon_notredame_park.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} đáp chuyến bay xuống Chặng 4 — Sài Gòn & Miền Tây! Nắng sáng phương Nam rực rỡ quá, bồ câu sà xuống công viên Nhà Thờ Đức Bà và hương cà phê sữa đá thơm lừng khắp góc phố. Anh Khoa barista đang vẫy tay đón chúng ta kìa!",
+      "next": "b02_khoa_welcome"
+    },
+    {
+      "id": "b02_khoa_welcome",
+      "type": "dialogue",
+      "speaker": "barista_khoa",
+      "speaker_label": "Anh Khoa · Barista Sài Gòn",
+      "location_badge": "Công Viên Nhà Thờ Đức Bà · Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_notredame_park.webp?v=12.0.2",
+      "text_en": "Morning! Welcome to Saigon! Ready for some real Vietnamese iced coffee?",
+      "text_vi": "Chào buổi sáng {{call}} và Leo! Chào mừng tới Sài Gòn! Sẵn sàng thử cà phê đá Việt Nam chính hiệu chưa?",
+      "voice_en": "assets/audio/ep04_1/b01_khoa_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "☀️ Chào Sài Gòn!",
+      "next": "b03_choice_coffee"
+    },
+    {
+      "id": "b03_choice_coffee",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} gọi cà phê sữa đá ít ngọt",
+      "location_badge": "Công Viên Nhà Thờ Đức Bà · Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_notredame_park.webp?v=12.0.2",
+      "prompt": "Anh Khoa hỏi {{call}} muốn uống gì. Hãy gọi một ly cà phê sữa đá, ít ngọt nhé:",
+      "options": [
+        {
+          "label": "I'd like an iced milk coffee, less sweet.",
+          "sub": "Cho mình một ly cà phê sữa đá, ít ngọt nhé.",
+          "speak_en": "I'd like an iced milk coffee, less sweet.",
+          "correct": true,
+          "explain": "Chuẩn gu Sài Gòn! 'Iced milk coffee, less sweet' = cà phê sữa đá ít ngọt — rõ ràng, dễ hiểu 100%.",
+          "next": "b04_leo_lively"
+        },
+        {
+          "label": "Can you drop me off near the park?",
+          "sub": "Bạn cho mình xuống gần công viên được không?",
+          "speak_en": "Can you drop me off near the park?",
+          "correct": false,
+          "wrong_msg": "Câu này dùng để dặn tài xế dừng xe — mình đã tới quán rồi, gọi cà phê thôi nào!"
+        },
+        {
+          "label": "This city is so lively!",
+          "sub": "Thành phố này sôi động quá đi!",
+          "speak_en": "This city is so lively!",
+          "correct": false,
+          "wrong_msg": "Khen Sài Gòn sôi động rất hay, nhưng nhớ gọi món nước trước với anh Khoa nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_leo_lively",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Công Viên Nhà Thờ Đức Bà · Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_notredame_park.webp?v=12.0.2",
+      "text_en": "Totally! This city is so lively! I'd like an iced milk coffee, less sweet.",
+      "text_vi": "Quá sẵn sàng luôn! Thành phố này sôi động thật đấy! Cho mình một ly cà phê sữa đá ít ngọt nhé.",
+      "voice_en": "assets/audio/ep04_1/b02_leo_lively.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_khoa_park"
+    },
+    {
+      "id": "b05_khoa_park",
+      "type": "dialogue",
+      "speaker": "barista_khoa",
+      "speaker_label": "Anh Khoa · Barista Sài Gòn",
+      "location_badge": "Ban Công Chung Cư Cà Phê · Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_vintage_cafe.webp?v=12.0.2",
+      "text_en": "Coming up! We love sitting in the shade near the cathedral park.",
+      "text_vi": "Có liền đây {{call}} ơi! Dân tụi anh thích ngồi hóng mát dưới bóng cây gần công viên Nhà Thờ lắm.",
+      "voice_en": "assets/audio/ep04_1/b03_khoa_park.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🧋 Cà Phê Phin Sữa Đá!",
+      "next": "b05b_choice_spot"
+    },
+    {
+      "id": "b05b_choice_spot",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "branch_choice": true,
+      "is_story_branch": true,
+      "prompt": "Cầm ly cà phê sữa đá mát lạnh trên tay rồi! {{call}} chọn cách gợi chuyện cùng Anh Khoa và Leo nhé:",
+      "options": [
+        {
+          "label": "Where is a good spot to relax?",
+          "sub": "Hỏi góc chill: Quanh đây có chỗ nào hay để thư giãn không anh?",
+          "speak_en": "Where is a good spot to relax?",
+          "set_flag": {
+            "saigon_vibe": "relax"
+          },
+          "next": "b06_leo_spot"
+        },
+        {
+          "label": "Let's grab a coffee and chat!",
+          "sub": "Rủ tán gẫu ngay: Tụi mình ngồi uống cà phê nói chuyện thôi!",
+          "speak_en": "Let's grab a coffee and chat!",
+          "set_flag": {
+            "saigon_vibe": "chat"
+          },
+          "next": "b06_leo_spot"
+        }
+      ],
+      "bg": "assets/images/backgrounds/bg_saigon_vintage_cafe.webp?v=12.0.2",
+      "location_badge": "Ban Công Chung Cư Cà Phê · Sài Gòn"
+    },
+    {
+      "id": "b06_leo_spot",
+      "type": "dialogue",
+      "speaker": "tourist",
+      "speaker_label": "Leo · Bạn Đồng Hành",
+      "location_badge": "Ban Công Chung Cư Cà Phê · Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_vintage_cafe.webp?v=12.0.2",
+      "text_en": "Nice! Where is a good spot to relax after this?",
+      "text_vi": "Thích quá! Sau đây có chỗ nào hay để thư giãn không?",
+      "voice_en": "assets/audio/ep04_1/b04_leo_spot.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_khoa_chat"
+    },
+    {
+      "id": "b07_khoa_chat",
+      "type": "dialogue",
+      "speaker": "barista_khoa",
+      "speaker_label": "Anh Khoa · Barista Sài Gòn",
+      "location_badge": "Ban Công Chung Cư Cà Phê · Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_vintage_cafe.webp?v=12.0.2",
+      "text_en": "Sit right on our balcony! Let's grab a coffee and chat!",
+      "text_vi": "Ngồi ngay ban công quán anh nè {{call}} và Leo! Làm ly cà phê rồi tán gẫu chút nhé!",
+      "voice_en": "assets/audio/ep04_1/b05_khoa_chat.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_choice_chat"
+    },
+    {
+      "id": "b08_choice_chat",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} khen Sài Gòn sôi động",
+      "location_badge": "Ban Công Chung Cư Cà Phê · Sài Gòn",
+      "bg": "assets/images/backgrounds/bg_saigon_vintage_cafe.webp?v=12.0.2",
+      "prompt": "Ngắm dòng xe tấp nập từ ban công chung cư cà phê, {{call}} khen Sài Gòn thật sôi động nào:",
+      "options": [
+        {
+          "label": "This city is so lively!",
+          "sub": "Thành phố này sôi động quá đi!",
+          "speak_en": "This city is so lively!",
+          "correct": true,
+          "explain": "Tuyệt vời! 'This city is so lively!' diễn tả chuẩn không khí trẻ trung năng động của Sài Gòn.",
+          "next": "b09_stamp"
+        },
+        {
+          "label": "Where is a good spot to relax?",
+          "sub": "Có chỗ nào hay để thư giãn không?",
+          "speak_en": "Where is a good spot to relax?",
+          "correct": false,
+          "wrong_msg": "Mình đang ngồi ban công cực chill rồi — chọn câu khen thành phố sôi động ('This city is so lively!') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Hộ Chiếu",
+      "location_badge": "Hoàn Thành Bài 4.1 · Sài Gòn Sáng Rực Nắng",
+      "bg": "assets/images/backgrounds/bg_saigon_vintage_cafe.webp?v=12.0.2",
+      "text_vi": "Khởi động Chặng 4 quá mượt luôn {{call}} ơi! Từ gọi xe công nghệ ('drop me off'), gọi cà phê sữa đá ít ngọt ('less sweet') tới rủ bạn tán gẫu ('grab a coffee and chat') đều chuẩn bản xứ. Nhận Con Dấu Cà Phê Sữa Đá nào!",
+      "grammar_tip": "Mẹo nhớ nhanh: Xin xuống xe dùng 'drop me off near...' · Dặn ít ngọt dùng 'less sweet' · Rủ đi cà phê tán gẫu dùng 'Let's grab a coffee and chat!'",
+      "set_flag": {
+        "completed_ep04_1_saigon_coffee": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Can you drop me off near the park?",
+      "vi": "Bạn cho mình xuống gần công viên được không?"
+    },
+    {
+      "en": "I'd like an iced milk coffee, less sweet.",
+      "vi": "Cho mình một ly cà phê sữa đá, ít ngọt nhé."
+    },
+    {
+      "en": "This city is so lively!",
+      "vi": "Thành phố này sôi động quá đi!"
+    },
+    {
+      "en": "Where is a good spot to relax?",
+      "vi": "Có chỗ nào hay để thư giãn không?"
+    },
+    {
+      "en": "Let's grab a coffee and chat!",
+      "vi": "Làm ly cà phê rồi tán gẫu chút nhé!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_saigon_coffee",
+    "name": "Con Dấu Cà Phê Sữa Đá",
+    "subtitle": "Hoàn thành Bài 4.1 · Sài Gòn Sáng Rực Nắng"
+  },
+  "reward_items": [],
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "tourist",
+      "label": "Leo"
+    },
+    {
+      "id": "barista_khoa",
+      "label": "Anh Khoa"
+    }
+  ]
+}

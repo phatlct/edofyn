@@ -1,0 +1,309 @@
+{
+  "id": "ep06_2_dalat_pharmacy",
+  "city": "Đà Lạt",
+  "title": "Mia Bị Cảm Nhẹ & Mua Thuốc",
+  "level": 2,
+  "ambient": "hanoi_morning",
+  "background_image": "assets/images/backgrounds/bg_dalat_pharmacy_street.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_dalat_pharmacy_street.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+    "assets/images/npcs/mia_vlogger.webp?v=12.0.2",
+    "assets/images/npcs/dalat_pharmacist_minh.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "I have a sore throat.",
+      "phonetic": "Ai he-v ơ xo th-râu-t.",
+      "vi": "Mình bị đau rát cổ họng.",
+      "tip": "'Sore throat' = đau họng; công thức 'I have a + triệu chứng' dùng cực gọn khi đi nhà thuốc hoặc gặp bác sĩ."
+    },
+    {
+      "en": "Do you have medicine for a cold?",
+      "phonetic": "Đu iu he-v mé-đơ-xần fo ơ kâu-đ?",
+      "vi": "Anh có thuốc trị cảm lạnh không ạ?",
+      "tip": "'Medicine for + bệnh' = thuốc trị bệnh gì đó (a cold = cảm lạnh, a fever = sốt, a cough = ho)."
+    },
+    {
+      "en": "How many times a day should I take it?",
+      "phonetic": "Hao mé-ni tai-mz ơ đây sút ai tây-k ít?",
+      "vi": "Mình nên uống thuốc này mấy lần một ngày ạ?",
+      "tip": "Với thuốc, người bản xứ dùng động từ 'take' (take medicine / take a pill) chứ không dùng 'drink' hay 'eat' nhé!"
+    },
+    {
+      "en": "Take one pill after meals.",
+      "phonetic": "Tây-k quăn piu áp-tờ miu-z.",
+      "vi": "Uống một viên sau bữa ăn nhé.",
+      "tip": "'After meals' = sau bữa ăn; 'before meals' = trước bữa ăn — hai cụm cực quan trọng trên vỏ thuốc."
+    },
+    {
+      "en": "Drink warm ginger tea and rest.",
+      "phonetic": "Đ-ring-k quo-m chín-chờ ti en rét-xt.",
+      "vi": "Uống trà gừng ấm và nghỉ ngơi nhé.",
+      "tip": "'Ginger tea' = trà gừng; 'rest' vừa là động từ (nghỉ ngơi) vừa là danh từ (get some rest)."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi mua thuốc cảm lạnh:",
+      "target_en": "Do you have medicine for a cold?",
+      "options": [
+        {
+          "en": "Do you have medicine for a cold?",
+          "vi": "Anh có thuốc trị cảm lạnh không ạ?",
+          "correct": true
+        },
+        {
+          "en": "I have a sore throat.",
+          "vi": "Mình bị đau rát cổ họng.",
+          "correct": false
+        },
+        {
+          "en": "Take one pill after meals.",
+          "vi": "Uống một viên sau bữa ăn nhé.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi cách dùng thuốc: 'Mình nên uống mấy lần một ngày ạ?'",
+      "target_tokens": [
+        "How",
+        "many",
+        "times",
+        "a",
+        "day",
+        "should",
+        "I",
+        "take",
+        "it?"
+      ],
+      "distractors": [
+        "ginger"
+      ],
+      "translation_vi": "Mình nên uống thuốc này mấy lần một ngày ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_pharmacy_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Chặng 6 Đà Lạt",
+      "location_badge": "Season 2 · Nhà Thuốc Phố Núi Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_street.webp?v=12.0.2",
+      "text_vi": "Sáng sớm Đà Lạt sương phủ trắng rừng thông, Mia vừa thức dậy đã hắt xì hơi và thấy hơi rát cổ họng vì tối qua chưa quen khí lạnh cao nguyên. Tụi mình ghé ngay tiệm thuốc góc phố ấm cúng của Dược Sĩ Minh để hỏi mua thuốc cảm và học cách hỏi liều dùng chuẩn bản xứ nhé {{call}}!",
+      "next": "b02_mia_throat"
+    },
+    {
+      "id": "b02_mia_throat",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Nhà Thuốc Phố Núi · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_street.webp?v=12.0.2",
+      "text_en": "Achoo! Good morning! I have a sore throat and a mild cold.",
+      "text_vi": "Hắt xì! Chào buổi sáng {{call}}! Họng mình hơi rát và bị cảm nhẹ mất rồi...",
+      "voice_en": "assets/audio/ep06_2/b01_mia_throat.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🤧 Mia Hơi Bị Cảm Nhẹ!",
+      "next": "b03_minh_welcome"
+    },
+    {
+      "id": "b03_minh_welcome",
+      "type": "dialogue",
+      "speaker": "dalat_pharmacist_minh",
+      "speaker_label": "Dược Sĩ Minh · Nhà Thuốc Phố Núi",
+      "location_badge": "Quầy Thuốc & Thảo Mộc · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+      "text_en": "Oh no, Da Lat mornings are chilly! Let me help you with that.",
+      "text_vi": "Ôi, sáng Đà Lạt lạnh lắm {{call}} ạ! Để anh xem và lấy thuốc phù hợp cho bạn ấy nhé.",
+      "voice_en": "assets/audio/ep06_2/b02_minh_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💚 Dược Sĩ Minh Tận Tình",
+      "next": "b03b_choice_ask_med"
+    },
+    {
+      "id": "b03b_choice_ask_med",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi thuốc cảm giúp Mia",
+      "location_badge": "Nhà Thuốc Phố Núi · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+      "prompt": "Mia bị khàn giọng vì trời lạnh rồi! {{call}} hỏi Anh Minh dược sĩ xem có thuốc cảm không nhé:",
+      "options": [
+        {
+          "label": "Do you have medicine for a cold?",
+          "sub": "Anh có thuốc trị cảm lạnh không ạ?",
+          "speak_en": "Do you have medicine for a cold?",
+          "correct": true,
+          "next": "b04_mia_medicine"
+        },
+        {
+          "label": "Drink warm ginger tea and rest.",
+          "sub": "Uống trà gừng ấm và nghỉ ngơi nhé.",
+          "speak_en": "Drink warm ginger tea and rest.",
+          "correct": false,
+          "wrong_msg": "Mình cần hỏi mua thuốc cảm cho Mia trước ('Do you have medicine for a cold?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_mia_medicine",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Quầy Thuốc & Thảo Mộc · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+      "text_en": "Thank you! Do you have medicine for a cold and throat lozenges?",
+      "text_vi": "Cảm ơn anh ạ! Anh có thuốc trị cảm lạnh và viên ngậm đau họng không ạ?",
+      "voice_en": "assets/audio/ep06_2/b03_mia_medicine.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_choice_dosage"
+    },
+    {
+      "id": "b05_choice_dosage",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi liều uống mỗi ngày",
+      "location_badge": "Quầy Thuốc & Thảo Mộc · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+      "prompt": "Dược Sĩ Minh vừa đưa hộp thuốc cảm — {{call}} hỏi giúp Mia xem nên uống thuốc này mấy lần một ngày nhé:",
+      "options": [
+        {
+          "label": "How many times a day should I take it?",
+          "sub": "Mình nên uống thuốc này mấy lần một ngày ạ?",
+          "speak_en": "How many times a day should I take it?",
+          "correct": true,
+          "explain": "Chuẩn y khoa đời sống! Nhớ dùng 'take it' (uống thuốc) chứ không nói 'eat' hay 'drink' nhé.",
+          "next": "b06_minh_dosage"
+        },
+        {
+          "label": "I have a sore throat.",
+          "sub": "Mình bị đau rát cổ họng.",
+          "speak_en": "I have a sore throat.",
+          "correct": false,
+          "wrong_msg": "Mia vừa báo đau họng rồi — giờ mình cần hỏi uống mấy lần một ngày ('How many times a day...') nhé!"
+        },
+        {
+          "label": "Do you have medicine for a cold?",
+          "sub": "Anh có thuốc trị cảm lạnh không ạ?",
+          "speak_en": "Do you have medicine for a cold?",
+          "correct": false,
+          "wrong_msg": "Anh Minh đã đưa thuốc rồi — mình hỏi cách uống mấy lần một ngày nha!"
+        }
+      ]
+    },
+    {
+      "id": "b06_minh_dosage",
+      "type": "dialogue",
+      "speaker": "dalat_pharmacist_minh",
+      "speaker_label": "Dược Sĩ Minh · Nhà Thuốc Phố Núi",
+      "location_badge": "Quầy Thuốc & Thảo Mộc · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+      "text_en": "Yes, take one pill after meals, twice a day. Drink warm ginger tea and rest.",
+      "text_vi": "Được em, uống một viên sau bữa ăn, ngày hai lần nhé. Uống thêm trà gừng ấm và nghỉ ngơi cho mau khỏe.",
+      "voice_en": "assets/audio/ep06_2/b04_minh_dosage.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🫖 Uống Sau Ăn & Trà Gừng Ấm",
+      "next": "b07_choice_confirm"
+    },
+    {
+      "id": "b07_choice_confirm",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} nhắc lại lời dặn cho Mia nhớ",
+      "location_badge": "Quầy Thuốc & Thảo Mộc · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+      "prompt": "Anh Minh vừa dặn xong! {{call}} nhắc lại 1 lời dặn để Mia nhớ kỹ nhé (cả 2 đều đúng):",
+      "options": [
+        {
+          "label": "Take one pill after meals.",
+          "sub": "Uống một viên sau bữa ăn nhé.",
+          "speak_en": "Take one pill after meals.",
+          "correct": true,
+          "next": "b08_mia_thanks"
+        },
+        {
+          "label": "Drink warm ginger tea and rest.",
+          "sub": "Uống trà gừng ấm và nghỉ ngơi nhé.",
+          "speak_en": "Drink warm ginger tea and rest.",
+          "correct": true,
+          "next": "b08_mia_thanks"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b08_mia_thanks",
+      "type": "dialogue",
+      "speaker": "mia_vlogger",
+      "speaker_label": "Mia · Bạn Đồng Hành Season 2",
+      "location_badge": "Nhà Thuốc Phố Núi · Đà Lạt",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_street.webp?v=12.0.2",
+      "text_en": "That sounds so soothing! Thank you so much for your kind help.",
+      "text_vi": "Nghe dễ chịu quá đi! Cảm ơn anh rất nhiều vì đã giúp đỡ tận tình ạ.",
+      "voice_en": "assets/audio/ep06_2/b05_mia_thanks.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌿 Nhẹ Họng Hẳn Rồi!",
+      "next": "b09_stamp"
+    },
+    {
+      "id": "b09_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Đóng Dấu Đà Lạt",
+      "location_badge": "Hoàn Thành Bài 6.2 · Nhà Thuốc Phố Núi",
+      "bg": "assets/images/backgrounds/bg_dalat_pharmacy_counter.webp?v=12.0.2",
+      "text_vi": "Tuyệt vời {{call}} ơi! Đi du lịch xa mà biết nói đau họng, hỏi mua thuốc cảm, hỏi liều dùng mỗi ngày là cực kỳ yên tâm luôn! Nhận ngay Con Dấu Trà Gừng ấm bụng nhé!",
+      "grammar_tip": "Combo nhà thuốc thực chiến: 'I have a sore throat' · 'Do you have medicine for a cold?' · 'How many times a day should I take it?' · 'Take one pill after meals.'",
+      "set_flag": {
+        "completed_ep06_2_dalat_pharmacy": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "I have a sore throat.",
+      "vi": "Mình bị đau rát cổ họng."
+    },
+    {
+      "en": "Do you have medicine for a cold?",
+      "vi": "Anh có thuốc trị cảm lạnh không ạ?"
+    },
+    {
+      "en": "How many times a day should I take it?",
+      "vi": "Mình nên uống thuốc này mấy lần một ngày ạ?"
+    },
+    {
+      "en": "Take one pill after meals.",
+      "vi": "Uống một viên sau bữa ăn nhé."
+    },
+    {
+      "en": "Drink warm ginger tea and rest.",
+      "vi": "Uống trà gừng ấm và nghỉ ngơi nhé."
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_dalat_ginger_tea",
+    "name": "Con Dấu Trà Gừng",
+    "subtitle": "Season 2 · Bài 6.2 Nhà Thuốc Phố Núi"
+  },
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "mia_vlogger",
+      "label": "Mia"
+    },
+    {
+      "id": "dalat_pharmacist_minh",
+      "label": "Anh Minh"
+    }
+  ]
+}

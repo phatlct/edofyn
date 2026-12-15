@@ -1,0 +1,351 @@
+{
+  "id": "ep09_1_ninhbinh_homestay",
+  "city": "Ninh Bình",
+  "title": "Bài 9.1 · Nhận Phòng Homestay",
+  "level": 4,
+  "ambient": "hanoi_morning",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "ninhbinh_host_lan",
+      "label": "Cô Lan"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_ninhbinh_homestay_yard.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_ninhbinh_homestay_yard.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/ninhbinh_host_lan.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "What is the Wi-Fi password?",
+      "phonetic": "Quót iz đơ quai-fai pát-x-quớt?",
+      "vi": "Mật khẩu Wi-Fi là gì ạ?",
+      "tip": "Câu hỏi thực chiến số 1 mỗi khi vừa bước chân tới homestay, khách sạn hay quán cà phê!"
+    },
+    {
+      "en": "What time is breakfast served?",
+      "phonetic": "Quót tai-m iz brék-phớt xơ-vđ?",
+      "vi": "Bữa sáng phục vụ lúc mấy giờ ạ?",
+      "tip": "'Is breakfast served' = bữa sáng được phục vụ lúc nào — dùng chuẩn ở mọi homestay & resort."
+    },
+    {
+      "en": "Could we have extra towels, please?",
+      "phonetic": "Cu-đ qui he-v éc-x-trơ tao-ồz, p-lii-z?",
+      "vi": "Cho tụi cháu xin thêm khăn tắm được không ạ?",
+      "tip": "'Extra towels' = thêm khăn tắm; dùng 'Could we have...' nghe cực kỳ lịch sự và tự nhiên."
+    },
+    {
+      "en": "I prefer a quiet room upstairs.",
+      "phonetic": "Ai pri-phơ ơ quai-ợt ruum ắp-x-te-z.",
+      "vi": "Mình thích phòng yên tĩnh ở tầng trên hơn.",
+      "tip": "'Prefer' = thích hơn; 'upstairs' = tầng trên — dùng để nói gu cá nhân khi chọn phòng."
+    },
+    {
+      "en": "I prefer a garden view room downstairs.",
+      "phonetic": "Ai pri-phơ ơ ga-đừn viu ruum đao-n-x-te-z.",
+      "vi": "Mình thích phòng nhìn ra vườn ở tầng dưới hơn.",
+      "tip": "'Garden view' = tầm nhìn ra vườn; 'downstairs' = tầng dưới."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi giờ phục vụ bữa sáng ở homestay:",
+      "target_en": "What time is breakfast served?",
+      "options": [
+        {
+          "en": "What time is breakfast served?",
+          "vi": "Bữa sáng phục vụ lúc mấy giờ ạ?",
+          "correct": true
+        },
+        {
+          "en": "What is the Wi-Fi password?",
+          "vi": "Mật khẩu Wi-Fi là gì ạ?",
+          "correct": false
+        },
+        {
+          "en": "Could we have extra towels, please?",
+          "vi": "Cho tụi cháu xin thêm khăn tắm được không ạ?",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để xin thêm khăn tắm lịch sự: 'Cho tụi cháu xin thêm khăn tắm được không ạ?'",
+      "target_tokens": [
+        "Could",
+        "we",
+        "have",
+        "extra",
+        "towels,",
+        "please?"
+      ],
+      "distractors": [
+        "upstairs"
+      ],
+      "translation_vi": "Cho tụi cháu xin thêm khăn tắm được không ạ?"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Khởi Hành Season 3",
+      "location_badge": "Season 3 · Homestay Tràng An, Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_yard.webp?v=12.0.2",
+      "text_vi": "Chào mừng {{call}} đến với Season 3 · Sống Thật! Lần này {{call}} là thổ địa dẫn Kenji — anh bạn người Nhật mê du lịch & ẩm thực — về ở homestay nhà Cô Lan tại Ninh Bình. Mọi quyết định và lời hỏi thăm trong cuộc trò chuyện 3 người đều do {{call}} dẫn dắt đó nha!",
+      "next": "b02_lan_welcome"
+    },
+    {
+      "id": "b02_lan_welcome",
+      "type": "dialogue",
+      "speaker": "ninhbinh_host_lan",
+      "speaker_label": "Cô Lan · Chủ Homestay Ninh Bình",
+      "location_badge": "Sân Vườn Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_yard.webp?v=12.0.2",
+      "text_en": "Welcome to Ninh Binh! Come in and have some hot lotus tea.",
+      "text_vi": "Chào mừng hai cháu tới Ninh Bình! Vào nhà uống chén trà sen nóng đã nào.",
+      "voice_en": "assets/audio/ep09_1/b01_lan_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🍵 Trà Sen Nóng!",
+      "next": "b03_kenji_room"
+    },
+    {
+      "id": "b03_kenji_room",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Hỏi Ý Kiến {{call}}",
+      "location_badge": "Sân Vườn Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_yard.webp?v=12.0.2",
+      "text_en": "This wooden homestay is so cozy! Do you want a room upstairs or downstairs?",
+      "text_vi": "Homestay gỗ này ấm cúng quá {{call}} ơi! {{call}} muốn chọn phòng tầng trên hay tầng dưới nhỉ?",
+      "voice_en": "assets/audio/ep09_1/b02_kenji_room.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "💬 Hỏi Ý {{call}}!",
+      "next": "b04_choice_room_style"
+    },
+    {
+      "id": "b04_choice_room_style",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{call}} chọn phòng theo gu của mình",
+      "location_badge": "Hội Thoại 3 Người · Chọn Theo Gu Bạn",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_yard.webp?v=12.0.2",
+      "prompt": "Kenji đang chờ {{call}} chốt phòng cho cả nhóm! Cả 2 câu đều đúng — chọn gu bạn thích để xem Cô Lan phản hồi nhé:",
+      "options": [
+        {
+          "label": "I prefer a quiet room upstairs.",
+          "sub": "Mình thích phòng yên tĩnh ở tầng trên hơn. (Ngắm núi đá vôi)",
+          "speak_en": "I prefer a quiet room upstairs.",
+          "correct": true,
+          "next": "b05a_lan_upstairs"
+        },
+        {
+          "label": "I prefer a garden view room downstairs.",
+          "sub": "Mình thích phòng nhìn ra vườn ở tầng dưới hơn. (Sát đầm sen)",
+          "speak_en": "I prefer a garden view room downstairs.",
+          "correct": true,
+          "next": "b05b_lan_downstairs"
+        }
+      ]
+    },
+    {
+      "id": "b05a_lan_upstairs",
+      "type": "dialogue",
+      "speaker": "ninhbinh_host_lan",
+      "speaker_label": "Cô Lan · Đáp Lời {{call}}",
+      "location_badge": "Phòng Tầng Trên · View Núi Đá Vôi",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "text_en": "Great choice! The upstairs room is very quiet and has a mountain view.",
+      "text_vi": "Cháu {{call}} chọn khéo quá! Phòng tầng trên vừa yên tĩnh vừa nhìn thẳng ra núi đá vôi luôn.",
+      "voice_en": "assets/audio/ep09_1/b03a_lan_upstairs.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "⛰️ View Núi Đỉnh Quá!",
+      "next": "b06_kenji_wifi"
+    },
+    {
+      "id": "b05b_lan_downstairs",
+      "type": "dialogue",
+      "speaker": "ninhbinh_host_lan",
+      "speaker_label": "Cô Lan · Đáp Lời {{call}}",
+      "location_badge": "Phòng Tầng Dưới · View Vườn Sen",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "text_en": "Wonderful! The downstairs room opens right onto our lotus garden.",
+      "text_vi": "Tuyệt lắm cháu {{call}}! Phòng tầng dưới mở cửa ra là chạm ngay vườn sen thơm mát luôn.",
+      "voice_en": "assets/audio/ep09_1/b03b_lan_downstairs.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🪷 Sát Đầm Sen Thơm!",
+      "next": "b06_kenji_wifi"
+    },
+    {
+      "id": "b06_kenji_wifi",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Nhờ {{call}} Hỏi Cô Lan",
+      "location_badge": "Phòng Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "text_en": "I want to send photos to my family! Can you help me ask about the Wi-Fi?",
+      "text_vi": "Mình muốn gửi ảnh về cho gia đình ở Nhật quá! {{call}} hỏi Cô Lan giúp mình vụ Wi-Fi được không?",
+      "voice_en": "assets/audio/ep09_1/b04_kenji_wifi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b07_choice_wifi"
+    },
+    {
+      "id": "b07_choice_wifi",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi Cô Lan giúp Kenji",
+      "location_badge": "Phòng Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "prompt": "{{call}} quay sang hỏi Cô Lan mật khẩu Wi-Fi để Kenji gửi ảnh về nhà nhé:",
+      "options": [
+        {
+          "label": "What is the Wi-Fi password?",
+          "sub": "Mật khẩu Wi-Fi là gì ạ?",
+          "speak_en": "What is the Wi-Fi password?",
+          "correct": true,
+          "next": "b08_choice_breakfast"
+        },
+        {
+          "label": "Could we have extra towels, please?",
+          "sub": "Cho tụi cháu xin thêm khăn tắm được không ạ?",
+          "speak_en": "Could we have extra towels, please?",
+          "correct": false,
+          "wrong_msg": "Kenji đang cần Wi-Fi để gửi ảnh trước — hỏi mật khẩu Wi-Fi ('What is the Wi-Fi password?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b08_choice_breakfast",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} hỏi thêm giờ ăn sáng",
+      "location_badge": "Phòng Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "prompt": "Tiện thể {{call}} hỏi luôn Cô Lan xem sáng mai bữa sáng phục vụ lúc mấy giờ để hai đứa dậy sớm đi Tràng An nha:",
+      "options": [
+        {
+          "label": "What time is breakfast served?",
+          "sub": "Bữa sáng phục vụ lúc mấy giờ ạ?",
+          "speak_en": "What time is breakfast served?",
+          "correct": true,
+          "next": "b09_lan_wifi_breakfast"
+        },
+        {
+          "label": "I prefer a quiet room upstairs.",
+          "sub": "Mình thích phòng yên tĩnh ở tầng trên hơn.",
+          "speak_en": "I prefer a quiet room upstairs.",
+          "correct": false,
+          "wrong_msg": "Mình vừa nhận phòng xong rồi — hỏi giờ ăn sáng ('What time is breakfast served?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b09_lan_wifi_breakfast",
+      "type": "dialogue",
+      "speaker": "ninhbinh_host_lan",
+      "speaker_label": "Cô Lan · Chủ Homestay Ninh Bình",
+      "location_badge": "Phòng Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "text_en": "The Wi-Fi password is on the table. Breakfast is served from seven to nine every morning.",
+      "text_vi": "Mật khẩu Wi-Fi cô ghi sẵn trên bàn kìa. Còn bữa sáng nhà cô dọn từ 7 giờ đến 9 giờ mỗi sáng nhé.",
+      "voice_en": "assets/audio/ep09_1/b05_lan_wifi_breakfast.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🥐 Bữa Sáng 7h – 9h!",
+      "next": "b10_choice_towels"
+    },
+    {
+      "id": "b10_choice_towels",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{call}} xin thêm khăn tắm cho cả nhóm",
+      "location_badge": "Phòng Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "prompt": "Đi đường cả ngày hơi nóng, {{call}} lịch sự xin Cô Lan thêm khăn tắm sạch cho cả nhóm nhé:",
+      "options": [
+        {
+          "label": "Could we have extra towels, please?",
+          "sub": "Cho tụi cháu xin thêm khăn tắm được không ạ?",
+          "speak_en": "Could we have extra towels, please?",
+          "correct": true,
+          "next": "b11_kenji_thanks"
+        },
+        {
+          "label": "What is the Wi-Fi password?",
+          "sub": "Mật khẩu Wi-Fi là gì ạ?",
+          "speak_en": "What is the Wi-Fi password?",
+          "correct": false,
+          "wrong_msg": "Cô Lan vừa chỉ chỗ mật khẩu Wi-Fi rồi — chọn câu xin thêm khăn tắm ('Could we have extra towels, please?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b11_kenji_thanks",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Cảm Ơn Cô Lan & {{call}}",
+      "location_badge": "Phòng Homestay · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "text_en": "Awesome! Thank you so much for hosting us, Auntie Lan! And thank you for being the best local guide!",
+      "text_vi": "Tuyệt vời! Cảm ơn Cô Lan đã đón tiếp tụi cháu! Và cảm ơn {{call}} đã làm hướng dẫn viên bản địa siêu đỉnh nhé!",
+      "voice_en": "assets/audio/ep09_1/b06_kenji_towels.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🤝 Bộ Ba Siêu Ăn Ý!",
+      "next": "b12_stamp"
+    },
+    {
+      "id": "b12_stamp",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Mở Màn Season 3!",
+      "location_badge": "Hoàn Thành Bài 9.1 · Ninh Bình",
+      "bg": "assets/images/backgrounds/bg_ninhbinh_homestay_room.webp?v=12.0.2",
+      "text_vi": "Khởi đầu Season 3 quá mượt! {{call}} vừa tự tay chốt phòng theo gu riêng, vừa kết nối mượt mà giữa Kenji và Cô Lan. Nghỉ ngơi một lát rồi tụi mình ra bến đò Tràng An ở Bài 9.2 nhé!",
+      "grammar_tip": "Bộ câu nhận phòng Homestay: 'I prefer a quiet room upstairs' (Chọn gu phòng) · 'What is the Wi-Fi password?' (Hỏi Wi-Fi) · 'What time is breakfast served?' (Hỏi giờ ăn sáng) · 'Could we have extra towels, please?' (Xin thêm khăn).",
+      "set_flag": {
+        "completed_ep09_1_ninhbinh_homestay": true
+      }
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "What is the Wi-Fi password?",
+      "vi": "Mật khẩu Wi-Fi là gì ạ?"
+    },
+    {
+      "en": "What time is breakfast served?",
+      "vi": "Bữa sáng phục vụ lúc mấy giờ ạ?"
+    },
+    {
+      "en": "Could we have extra towels, please?",
+      "vi": "Cho tụi cháu xin thêm khăn tắm được không ạ?"
+    },
+    {
+      "en": "I prefer a quiet room upstairs.",
+      "vi": "Mình thích phòng yên tĩnh ở tầng trên hơn."
+    },
+    {
+      "en": "I prefer a garden view room downstairs.",
+      "vi": "Mình thích phòng nhìn ra vườn ở tầng dưới hơn."
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_ninhbinh_homestay",
+    "name": "Con Dấu Homestay Tràng An",
+    "subtitle": "Chặng 9 · Ninh Bình (Bài 9.1)"
+  }
+}

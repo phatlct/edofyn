@@ -1,0 +1,400 @@
+{
+  "id": "ep11_2_muine_sunburn",
+  "city": "Mũi Né",
+  "title": "Bài 11.2 · Say Nắng & Chăm Sóc Sức Khỏe",
+  "level": 4,
+  "ambient": "beach_breeze",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "muine_pharmacist_thao",
+      "label": "Chị Thảo"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_muine_sunny_walk.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_muine_sunny_walk.webp?v=12.0.2",
+    "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/muine_pharmacist_thao.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_muine.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Are you feeling dizzy from the sun?",
+      "phonetic": "A diu fii-ling đíz-zi f-rom đơ xăn?",
+      "vi": "Bạn có thấy chóng mặt vì nắng không?",
+      "tip": "Câu hỏi thăm cực tự nhiên khi ai đó có dấu hiệu say nắng: 'feeling dizzy from the sun'."
+    },
+    {
+      "en": "Do you have waterproof sunscreen?",
+      "phonetic": "Đu diu háp quó-tơ-p-ruu-f xăn-x-k-riin?",
+      "vi": "Chị có kem chống nắng chống nước không ạ?",
+      "tip": "'Waterproof sunscreen' = kem chống nắng không bị trôi khi bơi hoặc lướt sóng."
+    },
+    {
+      "en": "Can I get some soothing aloe gel?",
+      "phonetic": "Ken ai ghét xăm xuu-đing á-lâu gieo?",
+      "vi": "Cho em một tuýp gel nha đam làm dịu da nhé?",
+      "tip": "'Soothing aloe gel' là cứu tinh số 1 khi da bị rát đỏ vì cháy nắng."
+    },
+    {
+      "en": "Can I get a cold electrolyte drink?",
+      "phonetic": "Ken ai ghét ơ câu-đ i-léc-t-rơ-lai-t đ-ring-k?",
+      "vi": "Cho em một chai nước bù điện giải lạnh nhé?",
+      "tip": "'Electrolyte drink' = nước bù khoáng & điện giải sau khi vận động ngoài nắng."
+    },
+    {
+      "en": "Remember to drink plenty of water!",
+      "phonetic": "Ri-mém-bơ tu đ-ring-k p-lén-ti ọp quó-tơ!",
+      "vi": "Nhớ uống thật nhiều nước nhé!",
+      "tip": "'Remember to + V' dùng để dặn dò thân tình; 'plenty of' = thật nhiều."
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi thăm khi bạn bị say nắng:",
+      "target_en": "Are you feeling dizzy from the sun?",
+      "options": [
+        {
+          "en": "Are you feeling dizzy from the sun?",
+          "vi": "Bạn có thấy chóng mặt vì nắng không?",
+          "correct": true
+        },
+        {
+          "en": "Do you have waterproof sunscreen?",
+          "vi": "Chị có kem chống nắng chống nước không ạ?",
+          "correct": false
+        },
+        {
+          "en": "Remember to drink plenty of water!",
+          "vi": "Nhớ uống thật nhiều nước nhé!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "build_sentence",
+      "prompt": "Ghép các mảnh chữ để hỏi mua: 'Chị có kem chống nắng chống nước không ạ?'",
+      "target_tokens": [
+        "Do",
+        "you",
+        "have",
+        "waterproof",
+        "sunscreen?"
+      ],
+      "distractors": [
+        "dizzy"
+      ],
+      "translation_vi": "Chị có kem chống nắng chống nước không ạ?"
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe lời dặn dò chăm sóc sức khỏe rồi chọn đáp án đúng:",
+      "target_en": "Remember to drink plenty of water!",
+      "options": [
+        {
+          "en": "Remember to drink plenty of water!",
+          "vi": "Nhớ uống thật nhiều nước nhé!",
+          "correct": true
+        },
+        {
+          "en": "Can I get some soothing aloe gel?",
+          "vi": "Cho em một tuýp gel nha đam làm dịu da nhé?",
+          "correct": false
+        },
+        {
+          "en": "Can I get a cold electrolyte drink?",
+          "vi": "Cho em một chai nước bù điện giải lạnh nhé?",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Are you feeling dizzy from the sun?",
+      "vi": "Bạn có thấy chóng mặt vì nắng không?"
+    },
+    {
+      "en": "Do you have waterproof sunscreen?",
+      "vi": "Chị có kem chống nắng chống nước không ạ?"
+    },
+    {
+      "en": "Can I get some soothing aloe gel?",
+      "vi": "Cho em một tuýp gel nha đam làm dịu da nhé?"
+    },
+    {
+      "en": "Can I get a cold electrolyte drink?",
+      "vi": "Cho em một chai nước bù điện giải lạnh nhé?"
+    },
+    {
+      "en": "Remember to drink plenty of water!",
+      "vi": "Nhớ uống thật nhiều nước nhé!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_muine_sunburn",
+    "name": "Con Dấu Chăm Sóc Sức Khỏe Mũi Né",
+    "subtitle": "Chặng 11 · Mũi Né (Bài 11.2)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Nắng Trưa Phố Biển",
+      "location_badge": "Đường Ven Biển Hàng Dừa · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_sunny_walk.webp?v=12.0.2",
+      "text_vi": "Rời bãi tập lướt sóng khi mặt trời lên cao, nắng trưa Mũi Né rực rỡ chói chang. Dọc con đường ven biển rợp bóng dừa và hoa dâm bụt đỏ, {{call}} thấy Kenji bỗng bước chậm lại, vai đỏ ửng vì nắng...",
+      "next": "b02_kenji_hot"
+    },
+    {
+      "id": "b02_kenji_hot",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Đường Ven Biển Hàng Dừa · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_sunny_walk.webp?v=12.0.2",
+      "text_en": "Phew! The Mui Ne sun is way stronger than I thought! My shoulders feel hot and my head is spinning a bit.",
+      "text_vi": "Phù... Nắng Mũi Né gắt hơn mình tưởng nhiều luôn! Hai vai mình nóng rát mà đầu hơi quay quay rồi...",
+      "voice_en": "assets/audio/ep11_2/b05_kenji_hot.mp3?v=12.0.2",
+      "puppet_fx": "shock_shake",
+      "comic_badge": "☀️ Say Nắng Mất Rồi!",
+      "next": "b03_choice_dizzy"
+    },
+    {
+      "id": "b03_choice_dizzy",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Đường Ven Biển Hàng Dừa · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_sunny_walk.webp?v=12.0.2",
+      "prompt": "Kenji có dấu hiệu say nắng rồi! {{call}} mau hỏi thăm xem cậu ấy có thấy chóng mặt vì nắng không nhé:",
+      "options": [
+        {
+          "label": "Are you feeling dizzy from the sun?",
+          "sub": "Bạn có thấy chóng mặt vì nắng không?",
+          "speak_en": "Are you feeling dizzy from the sun?",
+          "correct": true,
+          "next": "b04_kenji_shade"
+        },
+        {
+          "label": "Do you have waterproof sunscreen?",
+          "sub": "Bạn có kem chống nắng chống nước không?",
+          "speak_en": "Do you have waterproof sunscreen?",
+          "correct": false,
+          "wrong_msg": "Kenji đang mệt ngoài nắng kìa {{call}}, hỏi thăm sức khỏe cậu ấy ('Are you feeling dizzy from the sun?') trước đã nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b04_kenji_shade",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Đường Ven Biển Hàng Dừa · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_sunny_walk.webp?v=12.0.2",
+      "text_en": "A little bit, yeah. I forgot to reapply sunscreen after surfing! Look, there's a cool pharmacy right across the street!",
+      "text_vi": "Hơi hơi đó {{call}}... Mình quên thoa lại kem chống nắng sau khi lướt sóng! Kìa, có một tiệm thuốc mát rượi ngay bên kia đường!",
+      "voice_en": "assets/audio/ep11_2/b06_kenji_shade.mp3?v=12.0.2",
+      "puppet_fx": "curious_tilt",
+      "next": "b05_thao_welcome"
+    },
+    {
+      "id": "b05_thao_welcome",
+      "type": "dialogue",
+      "speaker": "muine_pharmacist_thao",
+      "speaker_label": "Chị Thảo · Dược Sĩ Tiệm Thuốc Biển",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_en": "Welcome in! Come sit by the fan and cool down. Looks like someone got a little too much Mui Ne sunshine today!",
+      "text_vi": "Mời mấy em vào trong! Ngồi ngay dưới quạt cho mát đi nha. Nhìn là biết có bạn vừa tắm nắng Mũi Né hơi quá tay rồi đúng không?",
+      "voice_en": "assets/audio/ep11_2/b01_thao_welcome.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🌿 Tiệm Thuốc Mát Rượi!",
+      "next": "b06_choice_sunscreen"
+    },
+    {
+      "id": "b06_choice_sunscreen",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "prompt": "Để chiều nay ra biển không bị cháy nắng nữa, {{call}} hỏi Chị Thảo mua kem chống nắng chống nước nhé:",
+      "options": [
+        {
+          "label": "Do you have waterproof sunscreen?",
+          "sub": "Chị có kem chống nắng chống nước không ạ?",
+          "speak_en": "Do you have waterproof sunscreen?",
+          "correct": true,
+          "next": "b07_thao_sunscreen"
+        },
+        {
+          "label": "Are you feeling dizzy from the sun?",
+          "sub": "Chị có thấy chóng mặt vì nắng không ạ?",
+          "speak_en": "Are you feeling dizzy from the sun?",
+          "correct": false,
+          "wrong_msg": "Chị Thảo đang ở trong tiệm mát mà {{call}}! Hỏi mua kem chống nắng chống nước ('Do you have waterproof sunscreen?') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_thao_sunscreen",
+      "type": "dialogue",
+      "speaker": "muine_pharmacist_thao",
+      "speaker_label": "Chị Thảo · Dược Sĩ Tiệm Thuốc Biển",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_en": "Right here! This SPF fifty lotion is waterproof and super gentle. Would you also like something to cool down his sunburn or rehydrate right away?",
+      "text_vi": "Có ngay đây em! Loại SPF 50 này chống nước mà siêu dịu nhẹ. Em có muốn lấy thêm đồ làm dịu da cháy nắng hay nước bù khoáng ngay cho bạn ấy không?",
+      "voice_en": "assets/audio/ep11_2/b02_thao_sunscreen.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_dofyn_fan"
+    },
+    {
+      "id": "b08_dofyn_fan",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Y Tá Nhí",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_vi": "Thấy Kenji ngồi phờ phạc, Bé Dofyn lon ton cầm chiếc quạt nan mini quạt phành phạch về phía mặt Kenji rồi chìa bình nước ống hút của bé mời chú uống! Chị Thảo nhìn mà tan chảy, cười khúc khích!",
+      "comic_badge": "👶 Y Tá Nhí Dofyn!",
+      "next": "b09_branch_care"
+    },
+    {
+      "id": "b09_branch_care",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "prompt": "{{call}} chọn mua thêm món chăm sóc ngay cho Kenji nhé (chọn món nào cũng đúng!):",
+      "options": [
+        {
+          "label": "Can I get some soothing aloe gel?",
+          "sub": "Cho em một tuýp gel nha đam làm dịu da nhé?",
+          "speak_en": "Can I get some soothing aloe gel?",
+          "next": "b10a_thao_aloe"
+        },
+        {
+          "label": "Can I get a cold electrolyte drink?",
+          "sub": "Cho em một chai nước bù điện giải lạnh nhé?",
+          "speak_en": "Can I get a cold electrolyte drink?",
+          "next": "b10b_thao_drink"
+        }
+      ],
+      "branch_choice": true
+    },
+    {
+      "id": "b10a_thao_aloe",
+      "type": "dialogue",
+      "speaker": "muine_pharmacist_thao",
+      "speaker_label": "Chị Thảo · Dược Sĩ Tiệm Thuốc Biển",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_en": "Great choice! Keep this aloe gel in the fridge and put a thin layer on his shoulders. It cools sunburn in minutes!",
+      "text_vi": "Chọn chuẩn luôn! Để tuýp gel nha đam này trong tủ lạnh rồi thoa một lớp mỏng lên vai, chỉ vài phút là dịu mát ngay!",
+      "voice_en": "assets/audio/ep11_2/b03a_thao_aloe.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_better"
+    },
+    {
+      "id": "b10b_thao_drink",
+      "type": "dialogue",
+      "speaker": "muine_pharmacist_thao",
+      "speaker_label": "Chị Thảo · Dược Sĩ Tiệm Thuốc Biển",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_en": "Smart pick! This chilled lemon electrolyte drink restores salt and energy super fast after surfing in the heat!",
+      "text_vi": "Quá tinh tế! Chai nước bù điện giải vị chanh ướp lạnh này bù muối và hồi sức cực nhanh sau khi lướt sóng ngoài trời nắng!",
+      "voice_en": "assets/audio/ep11_2/b03b_thao_drink.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_kenji_better"
+    },
+    {
+      "id": "b11_kenji_better",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_en": "Ahh, I already feel ten times better! Thanks for looking out for me. I promise I won't skip sun care again!",
+      "text_vi": "Ài, thấy khỏe hơn gấp mười lần rồi! Cảm ơn {{call}} đã chăm sóc mình nha. Mình hứa từ nay không dám lười chống nắng nữa đâu!",
+      "voice_en": "assets/audio/ep11_2/b07_kenji_better.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b12_choice_water"
+    },
+    {
+      "id": "b12_choice_water",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "prompt": "Trước khi ra ngoài nắng lại, {{call}} dặn dò Kenji nhớ uống thật nhiều nước nhé:",
+      "options": [
+        {
+          "label": "Remember to drink plenty of water!",
+          "sub": "Nhớ uống thật nhiều nước nhé!",
+          "speak_en": "Remember to drink plenty of water!",
+          "correct": true,
+          "next": "b13_thao_gift"
+        },
+        {
+          "label": "Can I get some soothing aloe gel?",
+          "sub": "Cho em một tuýp gel nha đam làm dịu da nhé?",
+          "speak_en": "Can I get some soothing aloe gel?",
+          "correct": false,
+          "wrong_msg": "Mình mua xong đồ rồi {{call}} ơi! Dặn Kenji nhớ uống nhiều nước ('Remember to drink plenty of water!') nha!"
+        }
+      ]
+    },
+    {
+      "id": "b13_thao_gift",
+      "type": "dialogue",
+      "speaker": "muine_pharmacist_thao",
+      "speaker_label": "Chị Thảo · Dược Sĩ Tiệm Thuốc Biển",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_en": "Exactly right! And because you guys are taking such good care of each other, my sister's beach boutique next door sent over these matching Mui Ne sun-safe surf outfits as a gift!",
+      "text_vi": "Chuẩn không cần chỉnh! Mà thấy cả nhóm chăm nhau dễ thương quá, tiệm đồ biển của em gái chị ngay kế bên gửi tặng {{call}} và Bé Dofyn Bộ Đồ Biển Nắng Gió Mũi Né chống nắng siêu xinh này nè!",
+      "voice_en": "assets/audio/ep11_2/b04_thao_gift.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "comic_badge": "🎁 Quà Trang Phục Mũi Né!",
+      "next": "b14_dofyn_outfit"
+    },
+    {
+      "id": "b14_dofyn_outfit",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Thời Trang Biển Mũi Né",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_vi": "Bé Dofyn thích mê, xỏ ngay bộ đồ biển chống nắng Mũi Né kèm chiếc mũ rộng vành họa tiết sóng xanh và ôm tấm ván mini xoay một vòng khoe {{call}}! Vào Tủ Đồ là có thể mặc ngay cho cả bạn và Bé Dofyn rồi đó!",
+      "next": "b15_outro"
+    },
+    {
+      "id": "b15_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Hoàn Thành Bài 11.2",
+      "location_badge": "Tiệm Thuốc Mát Lành · Mũi Né",
+      "bg": "assets/images/backgrounds/bg_muine_pharmacy_cool.webp?v=12.0.2",
+      "text_vi": "Xuất sắc quá {{call}} ơi! {{call}} đã nhận Con Dấu Chăm Sóc Sức Khỏe Mũi Né và mở khóa Bộ Đồ Biển Nắng Gió Mũi Né độc quyền Chặng 11! Giờ mình cùng ôn nhanh 5 câu thực chiến nha!"
+    }
+  ],
+  "reward_items": [
+    "outfit_muine_surfer"
+  ]
+}

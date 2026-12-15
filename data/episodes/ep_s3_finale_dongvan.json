@@ -1,0 +1,392 @@
+{
+  "id": "ep_s3_finale_dongvan",
+  "city": "Phố Cổ Đồng Văn",
+  "title": "Phụ Bản Kết S3 · Bữa Sáng Đồng Văn & Lời Mời Sang Season 4",
+  "level": 3,
+  "ambient": "hanoi_morning",
+  "trio_cast": [
+    {
+      "id": "player",
+      "label": "Bạn"
+    },
+    {
+      "id": "kenji_traveler",
+      "label": "Kenji"
+    },
+    {
+      "id": "chloe_photographer",
+      "label": "Chloe"
+    },
+    {
+      "id": "hagiang_host_may",
+      "label": "Chị Mây"
+    }
+  ],
+  "background_image": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+  "preload_images": [
+    "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+    "assets/images/npcs/kenji_traveler.webp?v=12.0.2",
+    "assets/images/npcs/chloe_photographer.webp?v=12.0.2",
+    "assets/images/npcs/hagiang_host_may.webp?v=12.0.2",
+    "assets/images/dofyn/dofyn_main.webp?v=12.0.2"
+  ],
+  "learn_cards": [
+    {
+      "en": "Could we get two bowls of hot pho and ginger tea?",
+      "phonetic": "Cút qui gét tuu bâu-lz ợp hót phở én din-giơ ti?",
+      "vi": "Cho tụi mình hai bát phở nóng và trà gừng nhé?",
+      "tip": "'Could we get...?' là cách gọi món cực kỳ lịch sự và tự nhiên trong quán ăn.",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p01_pho_tea.mp3?v=12.0.2"
+    },
+    {
+      "en": "My friend Chloe just invited us to Cao Bang!",
+      "phonetic": "Mai fren Clâu-i giất-xt in-vai-tịt ớt-x tu Cao Bằng!",
+      "vi": "Bạn mình là Chloe vừa rủ tụi mình sang Cao Bằng đấy!",
+      "tip": "'Just invited us to...' = vừa mới mời tụi mình tới đâu đó — dùng rất nhiều khi rủ nhau đi chơi.",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p02_invited.mp3?v=12.0.2"
+    },
+    {
+      "en": "Count us in! That sounds like an amazing adventure.",
+      "phonetic": "Cao-nt ớt-x in! Đát sao-ndz lai-k ân ơ-mây-ding ợt-ven-chơ.",
+      "vi": "Cho tụi mình tham gia với! Nghe như một chuyến phiêu lưu tuyệt vời vậy.",
+      "tip": "'Count us in!' = Tính tụi mình một suất nhé / Cho tụi mình đi với — câu nói rất bản xứ!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p03_count_in.mp3?v=12.0.2"
+    },
+    {
+      "en": "Should we pack rain jackets and hiking shoes?",
+      "phonetic": "Sút qui péc rên dác-kịt-x én hai-king su-z?",
+      "vi": "Tụi mình có nên mang theo áo khoác đi mưa và giày leo núi không?",
+      "tip": "'Should we pack...?' = Tụi mình có nên xếp/mang theo đồ gì không — hữu ích trước mọi chuyến đi.",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p04_pack.mp3?v=12.0.2"
+    },
+    {
+      "en": "I can't wait to explore more of Vietnam together!",
+      "phonetic": "Ai ken-t quây-t tu íc-x-plo mo ợp Việt Nam tơ-ghe-đơ!",
+      "vi": "Mình nóng lòng được cùng nhau khám phá thêm Việt Nam quá!",
+      "tip": "'I can't wait to + V' = Mình háo hức/nóng lòng không chờ nổi để làm gì đó.",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p05_cant_wait.mp3?v=12.0.2"
+    }
+  ],
+  "practice_drills": [
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu gọi hai bát phở nóng và trà gừng:",
+      "target_en": "Could we get two bowls of hot pho and ginger tea?",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p01_pho_tea.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Could we get two bowls of hot pho and ginger tea?",
+          "vi": "Cho tụi mình hai bát phở nóng và trà gừng nhé?",
+          "correct": true
+        },
+        {
+          "en": "Should we pack rain jackets and hiking shoes?",
+          "vi": "Tụi mình có nên mang áo khoác đi mưa và giày leo núi không?",
+          "correct": false
+        },
+        {
+          "en": "My friend Chloe just invited us to Cao Bang!",
+          "vi": "Bạn mình là Chloe vừa rủ tụi mình sang Cao Bằng đấy!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu nhận lời rủ đi chơi cực tự nhiên:",
+      "target_en": "Count us in! That sounds like an amazing adventure.",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p03_count_in.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Count us in! That sounds like an amazing adventure.",
+          "vi": "Cho tụi mình tham gia với! Nghe như một chuyến phiêu lưu tuyệt vời vậy.",
+          "correct": true
+        },
+        {
+          "en": "Could we get two bowls of hot pho and ginger tea?",
+          "vi": "Cho tụi mình hai bát phở nóng và trà gừng nhé?",
+          "correct": false
+        },
+        {
+          "en": "I can't wait to explore more of Vietnam together!",
+          "vi": "Mình nóng lòng được cùng nhau khám phá thêm Việt Nam quá!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu hỏi đồ cần mang theo:",
+      "target_en": "Should we pack rain jackets and hiking shoes?",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p04_pack.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "Should we pack rain jackets and hiking shoes?",
+          "vi": "Tụi mình có nên mang theo áo khoác đi mưa và giày leo núi không?",
+          "correct": true
+        },
+        {
+          "en": "Count us in! That sounds like an amazing adventure.",
+          "vi": "Cho tụi mình tham gia với! Nghe như một chuyến phiêu lưu tuyệt vời vậy.",
+          "correct": false
+        },
+        {
+          "en": "My friend Chloe just invited us to Cao Bang!",
+          "vi": "Bạn mình là Chloe vừa rủ tụi mình sang Cao Bằng đấy!",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "listen_pick",
+      "prompt": "Nghe giọng đọc rồi chọn đúng câu bày tỏ sự háo hức tiếp tục khám phá Việt Nam:",
+      "target_en": "I can't wait to explore more of Vietnam together!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/p05_cant_wait.mp3?v=12.0.2",
+      "options": [
+        {
+          "en": "I can't wait to explore more of Vietnam together!",
+          "vi": "Mình nóng lòng được cùng nhau khám phá thêm Việt Nam quá!",
+          "correct": true
+        },
+        {
+          "en": "Should we pack rain jackets and hiking shoes?",
+          "vi": "Tụi mình có nên mang theo áo khoác đi mưa và giày leo núi không?",
+          "correct": false
+        },
+        {
+          "en": "Could we get two bowls of hot pho and ginger tea?",
+          "vi": "Cho tụi mình hai bát phở nóng và trà gừng nhé?",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "phrasebook": [
+    {
+      "en": "Could we get two bowls of hot pho and ginger tea?",
+      "vi": "Cho tụi mình hai bát phở nóng và trà gừng nhé?"
+    },
+    {
+      "en": "My friend Chloe just invited us to Cao Bang!",
+      "vi": "Bạn mình là Chloe vừa rủ tụi mình sang Cao Bằng đấy!"
+    },
+    {
+      "en": "Count us in! That sounds like an amazing adventure.",
+      "vi": "Cho tụi mình tham gia với! Nghe như một chuyến phiêu lưu tuyệt vời vậy."
+    },
+    {
+      "en": "Should we pack rain jackets and hiking shoes?",
+      "vi": "Tụi mình có nên mang theo áo khoác đi mưa và giày leo núi không?"
+    },
+    {
+      "en": "I can't wait to explore more of Vietnam together!",
+      "vi": "Mình nóng lòng được cùng nhau khám phá thêm Việt Nam quá!"
+    }
+  ],
+  "reward_stamp": {
+    "id": "stamp_s3_finale_dongvan",
+    "name": "Con Dấu Bình Minh Đồng Văn · Hẹn Gặp Season 4",
+    "subtitle": "Phụ Bản Kết Season 3 · Đội Hình 4 Người (Bạn, Dofyn, Kenji & Chloe)"
+  },
+  "beats": [
+    {
+      "id": "b01_intro",
+      "type": "narration",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Sáng Sớm Phố Cổ Đồng Văn",
+      "location_badge": "Quán Phở Sáng Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_vi": "Sáng hôm sau đêm lửa trại, sương núi vẫn bảng lảng trên mái ngói âm dương Phố Cổ Đồng Văn. Trước lúc trả xe máy, {{call}}, Kenji và Bé Dofyn ghé quán phở bò quen của Chị Mây để làm bữa sáng nóng hổi và nhấp ngụm trà gừng ấm bụng!",
+      "next": "b02_kenji_morning"
+    },
+    {
+      "id": "b02_kenji_morning",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Quán Phở Sáng Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "Good morning! Nothing beats hot pho and ginger tea in this chilly mountain air.",
+      "text_vi": "Chào buổi sáng! Giữa tiết trời núi cao se lạnh thế này thì không gì tuyệt bằng phở nóng và trà gừng cả.",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b02_kenji_morning.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b03_choice_order"
+    },
+    {
+      "id": "b03_choice_order",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quán Phở Sáng Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "prompt": "Chị Mây đang đứng bên nồi nước dùng nghi ngút khói! {{call}} gọi hai bát phở nóng và trà gừng bằng tiếng Anh nhé:",
+      "options": [
+        {
+          "label": "Could we get two bowls of hot pho and ginger tea?",
+          "sub": "Cho tụi mình hai bát phở nóng và trà gừng nhé?",
+          "speak_en": "Could we get two bowls of hot pho and ginger tea?",
+          "correct": true,
+          "next": "b03_may_serve"
+        },
+        {
+          "label": "Should we pack rain jackets and hiking shoes?",
+          "sub": "Tụi mình có nên mang theo áo khoác đi mưa và giày leo núi không?",
+          "speak_en": "Should we pack rain jackets and hiking shoes?",
+          "correct": false,
+          "wrong_msg": "Khoan hỏi chuyện xếp đồ đã — mình đang gọi bữa sáng nóng hổi mà! Chọn 'Could we get two bowls of hot pho and ginger tea?' nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b03_may_serve",
+      "type": "dialogue",
+      "speaker": "hagiang_host_may",
+      "speaker_label": "Chị Mây · Chủ Quán Đồng Văn",
+      "location_badge": "Quán Phở Sáng Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "Here are two steaming bowls of pho and hot ginger tea. Eat up before your next trip!",
+      "text_vi": "Hai bát phở bốc khói và trà gừng nóng của mọi người đây. Ăn cho chắc bụng trước chuyến đi tiếp theo nhé!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b03_may_serve.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b04_kenji_ping"
+    },
+    {
+      "id": "b04_kenji_ping",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Quán Phở Sáng Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "Wait, my phone just buzzed! My friend Chloe just invited us to Cao Bang! She is calling on video right now!",
+      "text_vi": "Khoan đã, điện thoại mình vừa rung! Cô bạn Chloe vừa rủ tụi mình sang Cao Bằng đấy! Cậu ấy đang gọi video ngay lúc này luôn!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b04_kenji_ping.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b05_chloe_hi"
+    },
+    {
+      "id": "b05_chloe_hi",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên (Video Call)",
+      "location_badge": "Kết Nối Video · Thác Bản Giốc, Cao Bằng",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "Hey everyone! Look behind me, Ban Gioc Waterfall in Cao Bang! Want to join my road trip to Vietnam's hidden gems?",
+      "text_vi": "Chào cả nhà! Nhìn phía sau mình này — Thác Bản Giốc ở Cao Bằng đấy! Mọi người có muốn nhập đoàn đi khám phá những viên ngọc ẩn của Việt Nam cùng mình không?",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b05_chloe_hi.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b06_choice_accept"
+    },
+    {
+      "id": "b06_choice_accept",
+      "type": "choice",
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quán Phở Sáng Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "prompt": "Cao Bằng nằm ngay sát vách Hà Giang, lại có cả cô bạn Chloe vui tính rủ nhập đoàn! {{call}} hưởng ứng ngay nhé:",
+      "options": [
+        {
+          "label": "Count us in! That sounds like an amazing adventure.",
+          "sub": "Cho tụi mình tham gia với! Nghe như một chuyến phiêu lưu tuyệt vời vậy.",
+          "speak_en": "Count us in! That sounds like an amazing adventure.",
+          "correct": true,
+          "next": "b07_chloe_route"
+        },
+        {
+          "label": "Could we get two bowls of hot pho and ginger tea?",
+          "sub": "Cho tụi mình hai bát phở nóng và trà gừng nhé?",
+          "speak_en": "Could we get two bowls of hot pho and ginger tea?",
+          "correct": false,
+          "wrong_msg": "Phở đã bưng ra bàn rồi! Mình chọn câu nhận lời tham gia chuyến đi cùng Chloe ('Count us in! That sounds like an amazing adventure.') nhé!"
+        }
+      ]
+    },
+    {
+      "id": "b07_chloe_route",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên (Video Call)",
+      "location_badge": "Lộ Trình Season 4 · 4 Viên Ngọc Ẩn Việt Nam",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "Awesome! After Cao Bang, we are heading to Phong Nha Caves, the Central Highlands for fresh coffee, and Con Dao Island to see sea turtles!",
+      "text_vi": "Tuyệt vời! Sau Cao Bằng, tụi mình sẽ đi Hang Động Phong Nha, lên Tây Nguyên uống cà phê tươi, rồi ra Đảo Côn Đảo xem rùa biển đấy!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b07_chloe_route.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b08_branch_prep"
+    },
+    {
+      "id": "b08_branch_prep",
+      "type": "choice",
+      "branch_choice": true,
+      "speaker": "player",
+      "speaker_label": "{{name}}",
+      "location_badge": "Quán Phở Sáng Phố Cổ Đồng Văn · Hà Giang",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "prompt": "Nghe lộ trình Season 4 (Cao Bằng → Phong Nha → Tây Nguyên → Côn Đảo) đã thấy mê rồi! {{call}} muốn hỏi Chloe điều gì trước? (Cả 2 lựa chọn đều chuẩn):",
+      "options": [
+        {
+          "label": "Should we pack rain jackets and hiking shoes?",
+          "sub": "Tụi mình có nên mang theo áo khoác đi mưa và giày leo núi không?",
+          "speak_en": "Should we pack rain jackets and hiking shoes?",
+          "correct": true,
+          "next": "b09a_chloe_pack"
+        },
+        {
+          "label": "I can't wait to explore more of Vietnam together!",
+          "sub": "Mình nóng lòng được cùng nhau khám phá thêm Việt Nam quá!",
+          "speak_en": "I can't wait to explore more of Vietnam together!",
+          "correct": true,
+          "next": "b09b_kenji_excited"
+        }
+      ]
+    },
+    {
+      "id": "b09a_chloe_pack",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Chuẩn Bị Hành Trang · Season 4",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "Definitely! Pack light rain jackets, hiking shoes, and a reusable water bottle. I will meet you and Kenji at the Cao Bang bus station!",
+      "text_vi": "Chắc chắn rồi! Mang áo khoác đi mưa nhẹ, giày leo núi và bình nước cá nhân nhé. Mình sẽ đón bạn và Kenji ở bến xe Cao Bằng!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b09a_chloe_pack.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b09b_kenji_excited"
+    },
+    {
+      "id": "b09b_kenji_excited",
+      "type": "dialogue",
+      "speaker": "kenji_traveler",
+      "speaker_label": "Kenji · Bạn Đồng Hành",
+      "location_badge": "Đội Hình 4 Người · Season 4 Sắp Mở",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "Now we are a team of four, you, baby Dofyn, Chloe, and me! Our Vietnam adventure is just getting started!",
+      "text_vi": "Giờ tụi mình thành đội hình 4 người luôn rồi — bạn, bé Dofyn, Chloe và mình! Hành trình khám phá Việt Nam của tụi mình mới chỉ bắt đầu thôi!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b09b_kenji_excited.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b11_chloe_seeyou"
+    },
+    {
+      "id": "b11_chloe_seeyou",
+      "type": "dialogue",
+      "speaker": "chloe_photographer",
+      "speaker_label": "Chloe · Nhiếp Ảnh Gia Thiên Nhiên",
+      "location_badge": "Hẹn Gặp Tại Cao Bằng · Season 4",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_en": "See you all in Cao Bang soon! Bring your biggest smiles!",
+      "text_vi": "Hẹn sớm gặp cả nhà ở Cao Bằng nhé! Nhớ mang theo nụ cười thật tươi đấy!",
+      "voice_en": "assets/audio/ep_s3_finale_dongvan/b11_chloe_seeyou.mp3?v=12.0.2",
+      "puppet_fx": "happy_bounce",
+      "next": "b12_outro"
+    },
+    {
+      "id": "b12_outro",
+      "type": "stamp_reward",
+      "speaker": "dofyn",
+      "speaker_label": "Bé Dofyn · Ôm Balo Đòi Đi Cao Bằng Ngay!",
+      "location_badge": "Phụ Bản Kết Season 3 · Hẹn Gặp Season 4",
+      "bg": "assets/images/backgrounds/bg_dongvan_morning_pho.webp?v=12.0.2",
+      "text_vi": "Vừa nghe cô Chloe nhắc tới Thác Bản Giốc, hang động Phong Nha và rùa biển Côn Đảo, Bé Dofyn vỗ tay rào rào rồi ôm chặt chiếc balo nhỏ xíu đòi xuất phát ngay! Chúc mừng {{call}} hoàn thành trọn vẹn Phụ Bản Kết Season 3 — đội hình 4 người (Bạn, Bé Dofyn, Kenji & Chloe) đã sẵn sàng cho Season 4 tại Việt Nam!"
+    }
+  ]
+}
